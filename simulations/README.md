@@ -43,3 +43,16 @@ Run `python check.py ising_echo orbit_channel phase_action`. No random draws or 
 
 The optional external coefficient calculation is in [T11](../theorems/ising-records.md).
 The primary simulations and proofs are independent of that paper.
+
+## O02 and the O01c comparison
+
+Run `python check.py autonomous_clock clock_tradeoff tapered_mode`.
+Deterministic double precision with one BLAS thread. The last two
+scripts reuse definitions in autonomous_clock.py. Default absolute
+tolerance 3e-10. Scripts also check separate stated inequalities.
+
+| File | Evidence |
+|---|---|
+| [autonomous_clock.py](autonomous_clock.py) | Symbolic clock cubics, dimer swap and false fifth-moment control. Full 192-state propagation on the four-site path, inverse scales 8 to 1024. Tests pointer eigeninputs, free phases, energy balance, clock, RMS interaction, stopped and detuned controls. |
+| [clock_tradeoff.py](clock_tradeoff.py) | 128-state branched tree including memory. Exact Hamiltonian evolution numerically at 8 through 1024 clock cycles. Gap grouping at 1e-9. Checks pinched resonant pair and full second-moment inequality. |
+| [tapered_mode.py](tapered_mode.py) | Dense unitary check for 2 through 8 spins, including mean source gain and operator norm. For 16 through 4096 spins only the coefficient recurrence and bound. |
