@@ -29,3 +29,16 @@ For four cyclic points define D as the sum of squared diagonals minus the sum of
 ## T06 · Constraint classification (provisional, A08–10)
 
 Assume the normal-normal bracket generates a tangential displacement β(N dM−M dN) and the tangential brackets act geometrically. The mixed Jacobi identity then tests the Lie transformation of β. At β=I the symmetric gradients span six shifts. The [symbol calculation](../simulations/overlap_gravity.py) tests ranks 6/6, 18/18 and 30/36. In the minimal rotationally invariant ansatz the trace reversal in three dimensions follows by inverting X ↦ X−I tr X, whose inverse is Y ↦ Y−I tr Y/2. Deriving the ansatz, excluding extra modes and proving nonlinear closure remain open. A rank count cannot establish a propagating graviton.
+
+## T07–T10 · Local energy recovery (conditional, A01–03 and A13–15)
+
+| ID | Result | Evidence |
+|---|---|---|
+| [T07](patch-energy.md) | The ready-battery corner of the generated patch algebra equals the record span. The largest within-block energy diameter is the exact ambiguity. A proper tensor boundary misses independent interior energy. | Finite proof and dual states |
+| [T08](patch-energy.md) | Battery improvement requires repeated gaps. Excluded shift fibers bound the penalty. The sharp uniform width cap is twice the spectral diameter for a fixed start, once for selectable starts. | Finite proof, T09 sharpness, conditional integer prefix lemma in Lean |
+| [T09](../models/patch-energy.md) | Sharp level threshold for four interacting qubits. Full pulses return the battery, while weak pulses can give ill-conditioned means. | Proof, exact matrix search, dense pulse check, reduced integer gap in Lean |
+| [T10](weak-port.md) | A local perturbation at unchanged spectrum makes an energy term invisible. A matching order of contact defect restores contrast. | Finite proof and numerical checks |
+
+The full quantum proofs await independent review. [Lean](../formal-proofs/)
+covers only the listed fragments. [Prior art](../literature/patch-energy.md)
+and [the next test](../open-problems/P02.md).
