@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [P09b](open-problems/P04.md) · **Parallel** P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
+**Active** [P09c](open-problems/P09.md) · **Parallel** P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
 
 ## 2026-12-30 · R00–R02
 
@@ -166,3 +166,36 @@ The analytic proofs await review. Next [P09b](open-problems/P04.md)
 tests whether the symmetry protecting a long-range field suppresses
 its source or readout vertex. P04b keeps the autonomous clock question
 separate. P02b and O02c remain open.
+
+## 2026-12-30 · P09b · Can conservation protect a universal field?
+
+From [95f661d](https://github.com/ad1269/observer-gravity/commit/95f661d9516ce88c265a7d32cc2dc424aa69fef5)
+rechecked T19 cut accounting and the T20 cubic bias. Both previous
+geometry scripts and the Lean baseline passed. T21 left the pole
+and its energy coupling as inputs.
+
+[T22](theorems/shift-gain.md) resolves the regular acoustic conjecture.
+The response gain vanishes even with an exact shift. A bending control
+restores the pole with divergent one-dimensional energy cost.
+[T23](theorems/energy-copy.md) bounds local Ising copy errors sharply.
+Exact independent copies forbid bare matter currents.
+[T24](theorems/charge-motion.md) gives a regular band obstruction and
+gauge controls with and without a gap.
+
+[T25](theorems/constraint-gain.md) changes the field content explicitly.
+Four linear vacuum constraints rule out a tensor mass. The second
+source conservation law and a rich reaction menu yield a common
+energy gain for tested packets. Reaction offsets survive without
+number-changing data. The prescribed-source tests pass at tensor
+speeds 1/2, 1 and 2 in common matter units. A26–27 are inputs, not
+a microscopic derivation. No full self-coupling or A11.
+
+**Checks.** Python 3.12.16, pinned packages. All 27 scripts passed
+**python check.py** in a clean staged code export. Targeted checks
+**python check.py shift_gain energy_copy charge_motion constraint_gain**
+passed separately. Clean Lean 4.19.0 **lake build** passed. Inspected
+96 axiom reports, 18 new. [Lean scope](formal-proofs/) ·
+[Calculations](simulations/). Analytic arguments await independent
+review. Next [P09c](open-problems/P09.md) asks whether a tensor wave
+must contribute its own energy and share the matter speed. Keep P04b,
+P02b and O02c open.

@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. Begin with [P09b](open-problems/P04.md). Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
+Checkboxes refer to the stated evidence only. Begin with [P09c](open-problems/P09.md). Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
 
 ## M0 · Baseline
 
@@ -39,7 +39,8 @@ Checkboxes refer to the stated evidence only. Begin with [P09b](open-problems/P0
 - [ ] P08 Independently review the Ward argument with material reference fields present.
 - [ ] P09 Show the same energy-to-curvature gain across carriers and frames without fitting each separately.
   - [x] P09a Test calibrated time reversal and static loading. Opposite responses in [a finite cell](theorems/observation-cost.md) and [a smooth family](theorems/cost-curvature.md). [Conditional static criterion](theorems/static-response.md).
-  - [ ] P09b Derive source and readout vertices together. Test whether a protected soft mode retains a nonzero common coupling.
+  - [x] P09b Compare source and readout in [specified models](open-problems/P09.md). Resolve the acoustic shift conjecture. Quantify the independent copy obstruction and test conditional tensor response.
+  - [ ] P09c Include tensor wave energy and dynamical matter. Test speed equality and universal boundary charge at first nonlinear order.
 
 ## M3 · Restricted theorem
 
