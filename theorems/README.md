@@ -90,3 +90,16 @@ None of these results discharge A11.
 
 [Next test](../open-problems/P09.md) · [Lean scope](../formal-proofs/).
 A26 is an input. A11 and the microscopic gravitational mechanism remain open.
+
+## T26–T29 · P09c and the microscopic test
+
+| ID | Result | Evidence |
+|---|---|---|
+| [T26](retarded.md) | A26–28. Prescribed exchange is retarded at arbitrary tensor speed. A separate cubic conservation test fixes charge and speed. | Wave equations, tidal pulse quadrature, trilinear polynomial certificate |
+| [T27](wave-charge.md) | A26 vacuum plus A29. Weak closure on corrected data forces equal quadratic flux per unit free energy and equal vacuum speeds. | Analytic necessity argument, exact finite transfers, reduced coefficient proof in Lean |
+| [T28](band-shift.md) | A25, A30. Two slope tests imply quadratic dispersion. A full periodic shift misses the second test by RMS at least one. | Matrix and refinement checks, analytic bounds and integer cycle in Lean |
+| [T29](mixed-shift.md) | A30–31. Reversing the mixed leg detects stress. A local factorization requires six responses in 3D. Temporal averaging suppresses pair leakage. | Exact endpoint, rank and scaling arguments, finite sums and stress variation |
+
+[Review and decisions](../open-problems/P09-review.md) ·
+[Bottom-up experiment](../open-problems/P09.md).
+No derivation of the number of generators or uniqueness of GR.
