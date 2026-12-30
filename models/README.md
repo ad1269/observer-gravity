@@ -19,3 +19,10 @@ The [fixed](../simulations/closed_observers.py) and [mobile](../simulations/mobi
 ## Arithmetic comparison
 
 On a 3 by 4 rectangle the cut family in [the calculation](../simulations/correspondence_checks.py) gives four-party costs 6+t for 0≤t≤1 at fixed lower-order prices. Requiring an exact midpoint extension in the specified cut class selects 7. The physical analogue would quantify over realizable extensions with bounded resources. Spec(ℤ), prime clocks and Langlands correspondences supply comparisons for reconstruction. No identification between primes and spacetime events is assumed.
+
+## P01 · Conserving contacts
+
+[Two-site witness and four-site battery model](patch-energy.md).
+[Weak noncommuting perturbation](../theorems/weak-port.md).
+All source states are retained. The battery threshold is relative
+to a fixed physical partition and a fixed initial energy.
