@@ -42,6 +42,10 @@ Each proposed implication should be tested against these cases. A stronger premi
 | Every conserved energy current is a translation | [T28](../theorems/band-shift.md) a centered lattice derivative passes the current test while the normalized mixed RMS error is at least one | Test the entire periodic band including its wrapping edge |
 | Both uniform tests in T28 suffice | [T29](../theorems/mixed-shift.md) reversing the uniform leg leaves a stress term even on a continuum band | Check what changes when material and background generators act together |
 | All equivalent energy partitions cost the same to operate | [T29](../theorems/mixed-shift.md) sharp-time vacuum pair norm squared per volume grows linearly versus cubically with inverse spacing in 3D | Same uniform energy and soft slopes, external clock. A finite time window controls this norm |
+| Small final disturbance implies each generator preserves the recorded sector | [T30](../theorems/reference-bound.md) gives a sharp four-state commuting lift. [T31](../theorems/slot-reference.md) has small loop leakage and divergent single-shift leakage | Compare the two ordered paths through the complement |
+| Any mobile reference supplies the correct stress | [T31](../theorems/slot-reference.md) fixed bright strength fails. A fixed amplitude per pair doubles the original error | Keep the uniform unloaded transfer calibrated |
+| Correct response on packets suffices for the full shift | [T31](../theorems/slot-reference.md) all clock rates commute with each slot allocation. The shift changes it | Read the apparatus itself. A fixed reference gap also causes divergent reverse leakage |
+| Measuring the loop implies cancellation | [T32](../theorems/reader-history.md) the three-cell meter resolves a nonzero reverse bracket | The small chain has no long-wavelength bulk |
 
 ## Resource bounds
 
