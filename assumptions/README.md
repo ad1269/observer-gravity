@@ -14,5 +14,13 @@
 | A10 | Minimal six-pair sector, time reversal and no competing leading source | Add scalar or vector modes. Test stability. |
 | A11 | Common energy gain, rotation covariance and intrinsic small-sphere sufficiency | Central unresolved premise. Never assume this in P01. |
 | A12 | Common cyclic separating state and half-sided modular inclusion | Proper finite-dimensional examples fail. Control the limit. |
+| A13 | Each contact is supported on one fixed patch plus apparatus and commutes with the **full** source plus apparatus Hamiltonian. Common drift only | Stronger than aggregate conservation. T10 tests a norm defect. Externally controlled global waiting would add a new probe. |
+| A14 | One known independent battery eigenstate per setting, with the same initial energy across the menu. All additional charged levels count. Blank neutral memory and joint records allowed | Varying the ready level halves the sharp universal width cap. Record memory, resets and scheduling are ideal inputs. |
+| A15 | All local conserving contacts, their inverses and coherent neutral controls are available. Arbitrary finite protocols, exact means and all source states | Restricted gate sets can lose the T08 norm test. Partial pulses test conditioning. A proper code changes the extremal states. |
 
 An independent derivation must discharge A08 and A11 or explicitly retain them in the conclusion. Never count the gravitational field equations, a fixed area–energy conversion, or exclusion of hidden-energy states by fiat as an operational mechanism.
+
+A13–15 define one test class. They are not asserted of every physical
+reader. The battery is included in the input energy. For a changed ready
+level compare source energies only after subtracting the known offset.
+The strict gate model does not pay for an autonomous clock or pulse source.
