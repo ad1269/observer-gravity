@@ -16,3 +16,17 @@ Run `python check.py` from the root or pass one or more filename fragments. Exit
 | 16 | [mobile_observers.py](mobile_observers.py) | 40,320-state translation reduction and energy tests |
 | 17 | [overlap_gravity.py](overlap_gravity.py) | Four spins, support obstruction and deformation symbols |
 | 18 | [correspondence_checks.py](correspondence_checks.py) | Cut extensions, phase data, curvature and partial swap |
+
+## P01
+
+Run `python check.py patch_energy level_budget weak_port`. All three scripts are deterministic.
+
+| File | Evidence and controls |
+|---|---|
+| [patch_energy.py](patch_energy.py) | Exact SymPy nullspaces of local commutator constraints and closure of the reachable columns. Rational primal and dual checks on 21 uniform starts, four deleted ports, a detuned ladder and 80 subladder/start cases including overlaps. Dense 80-dimensional pulse and intertwining checks at absolute tolerance 2e-12. |
+| [level_budget.py](level_budget.py) | Integer graph check for two cells. Enumerates 256 candidate spectra and retains a resonant triangle that violates the distinct-subset-sum premise. |
+| [weak_port.py](weak_port.py) | Independent invariant-subspace SVD on four ports and direct 80-dimensional circuit checks. Seven cases, including two isospectral rotations. Absolute tolerance 2e-10 and singular-value cutoff 1e-10 with a guard band. Ranks close to zero perturbation require the analytic argument. |
+
+The exact diagonal character comparison in patch_energy.py uses the
+nondegenerate test spectrum. A degenerate spectrum needs the block
+calculation in T07. The two matrix scripts use site order A,D,B,C.
