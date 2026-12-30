@@ -32,6 +32,11 @@ Each proposed implication should be tested against these cases. A stronger premi
 | A positive local energy density must produce positive optical curvature | [T20](../theorems/cost-curvature.md) uniform loading is flat and a radial load permits either sign | The response function and profile both matter |
 | A common leading metric fixes the measured four-point limit | [T20](../theorems/cost-curvature.md) switching delay proportional to the cube of separation | Even subtraction of unloaded readings misses this bias |
 | Equal self responses imply a universal static gain | [T21](../theorems/static-response.md) symmetric diagonal 10 and cross gain 6 | Test probes against independent sources |
+| A gapless scalar and exchange symmetry ensure long-range curvature | [T22](../theorems/shift-gain.md) the measured residue vanishes. The conversion term also splits the probe sensitivities | Regular vertices and linear acoustic dispersion |
+| A commuting field can exactly track local energy operators | [T23](../theorems/energy-copy.md) minimum worst RMS is 1/√2 on every unit Ising path with at least two sites | Fixed term partition. Even perfect noncommuting copies erase bare currents |
+| A gauge charge must track kinetic energy | [T24](../theorems/charge-motion.md) converting bands with equal charge and different dispersions | A compensating field separately opens a gap |
+| Preserving a tensor constraint always selects energy | [T25](../theorems/constraint-gain.md) Galilean mass and momentum pass the two conservation laws | Reactions must remove independent species offsets |
+| One matter speed forces the tensor speed at linear order | [T25](../theorems/constraint-gain.md) speeds 1/2, 1 and 2 all preserve the constraints | Prescribed external sources, no self-coupling test |
 
 ## Resource bounds
 
