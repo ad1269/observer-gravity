@@ -85,3 +85,26 @@ include choice. The Schrödinger inequality, physical implementation,
 Regge angles, continuum estimates and static susceptibility are
 analytic arguments. See [T18–19](../theorems/observation-cost.md),
 [T20](../theorems/cost-curvature.md) and [T21](../theorems/static-response.md).
+
+## P09b
+
+* [CopyBound.lean](ObserverGravity/CopyBound.lean) solves the scalar
+  relaxation of T23, including the equality cases, stronger residual
+  bounds and witnesses, on a common rational grid for the square root
+  of the commutator parameter, second moment and correlation.
+* [Charge.lean](ObserverGravity/Charge.lean) proves the integer matrix
+  element relation under endpoint eigenvalue rules, constancy along
+  nonzero transitions when the maps commute, a bandwidth inequality
+  and the finite affine reaction test of T25.
+* [Tensor.lean](ObserverGravity/Tensor.lean) proves the vacuum scalar,
+  mixed, longitudinal and trace coefficient eliminations for integer
+  representatives. It preserves a free wave stiffness and a trace
+  improvement and exhibits a false one-radius solution.
+
+Lean 4.19.0 printed 96 axiom reports on the clean build. Of the 18 new
+ones, three use no axioms, two use propext, ten use propext and
+Quot.sound, and three additionally use Classical.choice. The
+Hilbert space estimates, continuum limits, collision lemma, field
+equations and physical reading of the coefficients remain outside
+Lean. See [T23](../theorems/energy-copy.md), [T24](../theorems/charge-motion.md)
+and [T25](../theorems/constraint-gain.md).

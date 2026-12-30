@@ -11,6 +11,9 @@ import ObserverGravity.Relay
 import ObserverGravity.Hinge
 import ObserverGravity.Doublet
 import ObserverGravity.Response
+import ObserverGravity.Charge
+import ObserverGravity.CopyBound
+import ObserverGravity.Tensor
 
 namespace ObserverGravity
 
