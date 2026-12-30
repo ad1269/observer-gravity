@@ -15,6 +15,8 @@ import ObserverGravity.Charge
 import ObserverGravity.CopyBound
 import ObserverGravity.Tensor
 import ObserverGravity.WaveCharge
+import ObserverGravity.Reference
+import ObserverGravity.Slot
 
 namespace ObserverGravity
 

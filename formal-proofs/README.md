@@ -130,3 +130,22 @@ Of 105 clean-build axiom reports, nine are new. The gain inference
 and the two unequal-speed controls use no axioms. The witness,
 nonnegative squares and sharpness use propext. The other three
 use propext and Quot.sound. No custom axioms or proof placeholders.
+
+## P09d.1 · Leakage and the moving reference
+
+* [Reference.lean](ObserverGravity/Reference.lean) proves [T30](../theorems/reference-bound.md)
+  after representing the real products as integer channels. Endpoint
+  decomposition from the two given contractions, finite sum inequalities,
+  a product bound, positive-signal exclusion and an exactly commuting
+  four-state witness saturating the sum bound. Energy and shift scales
+  must be cleared consistently, with product units for tolerance.
+* [Slot.lean](ObserverGravity/Slot.lean) verifies [T31](../theorems/slot-reference.md)'s
+  three-link flip amplitudes, count transport, the telescoping count
+  identity, the first bond variation and a fixed-strength control.
+  The ready state is an unnormalized constant in the link X basis.
+  This calculation uses real matrix entries for the generator iY.
+
+Clean Lean 4.19.0 build with 119 printed axiom reports. All 14 added
+reports use propext and Quot.sound. Complex norms, slot normalization,
+nonlinear remainders, limits, clock synthesis and terminal readout
+remain outside these proofs.
