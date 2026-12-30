@@ -30,3 +30,16 @@ Run `python check.py patch_energy level_budget weak_port`. All three scripts are
 The exact diagonal character comparison in patch_energy.py uses the
 nondegenerate test spectrum. A degenerate spectrum needs the block
 calculation in T07. The two matrix scripts use site order A,D,B,C.
+
+## P02a and O01
+
+Run `python check.py ising_echo orbit_channel phase_action`. No random draws or external files.
+
+| File | Evidence and controls |
+|---|---|
+| [ising_echo.py](ising_echo.py) | Exact cube ranks, torus neighborhoods and partial traces. Four-site chain transfers, order, aliasing, coherent reset and evolution at 3e-12. |
+| [orbit_channel.py](orbit_channel.py) | Rational tree projections and integer square exchange. Dense spin spectrum, flag swap and inverse from level probabilities at 2e-10. Gap grouping at 1e-9 applies only to this instance. |
+| [phase_action.py](phase_action.py) | Six loop counts with and without memory, 80 and 160 dimensions. Continuous pulse peak and final isometry at 2e-10, direct joint-pulse control. |
+
+The optional external coefficient calculation is in [T11](../theorems/ising-records.md).
+The primary simulations and proofs are independent of that paper.
