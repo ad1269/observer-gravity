@@ -103,3 +103,14 @@ A26 is an input. A11 and the microscopic gravitational mechanism remain open.
 [Review and decisions](../open-problems/P09-review.md) ·
 [Bottom-up experiment](../open-problems/P09.md).
 No derivation of the number of generators or uniqueness of GR.
+
+## T30–T32 · P09d.1 · A reference that carries stress
+
+| ID | Result | Evidence |
+|---|---|---|
+| [T30](reference-bound.md) | A32. Correcting a reverse stress signal requires a product of off-sector amplitudes. Four states saturate the bound. | Analytic inequality and finite integer Lean proofs |
+| [T31](slot-reference.md) | A33. A finite reference supplies the stress on prepared packets. Two varying rates pass on walker outputs but cannot move the whole apparatus. | Stencil proof, finite-count identity, open-chain calculations, local Lean identities |
+| [T32](reader-history.md) | A34. A history clock reads the loops. Coherent repetition gives an asymptotic pointer distinction at high cost. | Analytic control bounds, dense finite evolution and packet error estimates |
+
+[Next test](../open-problems/P09.md) · [Referee log](../open-problems/P09d-review.md).
+A successful mixed response does not establish the full algebra.
