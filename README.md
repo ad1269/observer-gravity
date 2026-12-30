@@ -8,15 +8,15 @@ An open research program on quantum information and gravity. The immediate probl
 
 [Roadmap](ROADMAP.md) · [Progress](PROGRESS.md) · [P02](open-problems/P02.md) · [O01](open-problems/O01.md) · [Results](theorems/README.md) · [Session prompt](NEXT.md)
 
-**Latest results.** [Ising models with identical pressure](theorems/ising-records.md)
-can differ extensively in the energy hidden from local readers.
-[Battery-resolved histories](theorems/operator-history.md) recover the
-interaction graph and dynamics given verified flips. On a
-[transverse-field Ising tree](theorems/orbit-channel.md), every
-exactly conserving contact that omits a site preserves the battery
-energy separately. A four-site cycle evades this. In parallel,
-[the protected phase test](theorems/phase-action.md) shows how one
-temporary memory bit changes the optimal control cost.
+**Latest results.** A finite clock, a two-level battery and one bit can
+[read a transition through one spin](theorems/clock-tradeoff.md) on
+any finite transverse Ising tree with nonzero couplings and fields.
+[Exact clock return](theorems/autonomous-reset.md) can forbid exchange
+even at a single instant. Allowing a small return error gives a sharp
+time cost for one reader architecture. The [worked example](theorems/clock-reader.md)
+tracks interaction energy and a [separate gate test](theorems/tapered-mode.md)
+isolates the cost of restricting contact size. Next [O02c](open-problems/O02.md)
+tests two simultaneous couplings.
 
 ## Objectives
 
@@ -65,6 +65,7 @@ python -m pip install -r requirements.txt
 python check.py correspondence overlap_gravity
 python check.py patch_energy weak_port
 python check.py ising_echo orbit_channel phase_action
+python check.py autonomous_clock clock_tradeoff tapered_mode
 python check.py
 cd formal-proofs
 lake build

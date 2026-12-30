@@ -1,21 +1,20 @@
 # Next research session
 
 Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md, assumptions/README.md
-and the active open problems. Reproduce the current examples with
-`python check.py patch_energy ising_echo orbit_channel phase_action`
-and `cd formal-proofs && lake build`. Inspect the axiom reports.
+and [O02c](open-problems/O02.md). Run
+`python check.py autonomous_clock clock_tradeoff tapered_mode`
+and `cd formal-proofs && lake build`. Inspect axiom reports.
 
-Work on [P02b](open-problems/P02.md) and [O01c](open-problems/O01.md)
-in parallel. For P02b fix one Bell sign in T09 and compare the record
-span with code-preserving synthesis on the original ports and a
-proper boundary. Audit T13's mixed phase lower bound. For O01c
-test the cost of breaking exact energy conservation on a path. Use
-the T14 square as a control. Seek a size-dependent proof or a sequence
-of explicit protocols. Do not grant a calibrated inversion gate
-without accounting for its support and battery spectrum.
+First audit the fifth-moment obstruction in T15 and the fixed-hardware
+scaling in T16. For O02c keep the finite apparatus and add a second
+coupling axis to the same source spin. Test the two-spin active
+column against compressed energy moments before a time search. Compare
+exact clock return, battery discharge, pointer contrast and persistence.
+Do not silently replace a local interaction by a local final unitary.
 
-Keep conditional arguments, numerical checks and Lean results distinct.
-Update the ledger, retained counterexamples and assumptions. Commit
-focused changes and leave the smallest next test. No finite example
-here establishes gravitational response, continuum locality or
-dimension selection.
+[P02b](open-problems/P02.md) remains the parallel proper-code test.
+Use the T09 ports, fix one Bell sign and compare the record span with
+code-preserving synthesis on a proper boundary. Keep the original
+gate model separate from O02. Distinguish proofs from simulations,
+audit prior work, update the ledgers and commit a focused change.
+These models do not imply A11 or dimension selection.

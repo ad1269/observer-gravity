@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. Work on [P02b](open-problems/P02.md) and [O01c](open-problems/O01.md) in parallel.
+Checkboxes refer to the stated evidence only. Work on [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
 
 ## M0 · Baseline
 
@@ -22,7 +22,10 @@ Checkboxes refer to the stated evidence only. Work on [P02b](open-problems/P02.m
   - [ ] P02b Determine synthesis cost and support on a proper code. Test the disjoint interior obstruction.
 - [x] O01a Separate scalar pressure and patch access. Check the [four-spin witness](formal-proofs/ObserverGravity/Ising.lean) in Lean.
 - [x] O01b Construct [ordered energy records](theorems/operator-history.md) and test [noncommuting dynamics](theorems/orbit-channel.md). Finite, model-dependent results.
-- [ ] O01c Bound the conservation defect needed for a proper patch to exchange energy. Compare paths, trees and cycles.
+- [x] O01c Resolve the unit path infimum question. [A growing proper patch](theorems/tapered-mode.md) evades a uniform lower bound. Bounded patches do not. Other graphs remain open.
+- [x] O02a Derive the [exact-return obstruction](theorems/autonomous-reset.md) for a leaf with one product interaction.
+- [x] O02b Construct a [finite clock and battery reader](theorems/clock-tradeoff.md), bound its runtime and test [one-period readout](theorems/clock-reader.md).
+- [ ] O02c Add an independent trigger at fixed contact site. Test exact return, signal contrast and storage time.
 - [ ] P03 Formalize the resulting finite generator lemma and its smallest negative control in Lean.
 
 ## M2 · Common geometry

@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [P02a](open-problems/P02.md) · **Parallel** R04 · **Last baseline** 2026-12-30
+**Active** [O02c](open-problems/O02.md) · **Parallel** [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
 
 ## 2026-12-30 · R00–R02
 
@@ -96,3 +96,42 @@ theorems are analytic arguments for review.
 code. [O01c](open-problems/O01.md) tests the summed defect needed for
 energy exchange on long paths. Exact local conservation may be too
 restrictive for the microscopic model. Keep A11 open.
+
+## 2026-12-30 · O02a–b and O01c · Autonomous local readers
+
+**Prior and change.** [da9ee87](https://github.com/ad1269/observer-gravity/commit/da9ee87fcc490024b2d0186abf3ecb80c5116a57)
+proved T14 for proper gates conserving free energy. Replace that
+gate rule by A17–18 for the autonomous experiment. Keep locality
+of the interaction and conserve total energy including the trigger.
+No external schedule. Charge the initial clock state and specify
+the readout time. Automatic stopping and repeated use remain open.
+
+**Results.** [T15](theorems/autonomous-reset.md) extracts a second
+compressed observable from fifth moments. Returning the clock
+exactly for every source input forbids battery exchange for the
+stated leaf coupling. [T16](theorems/clock-tradeoff.md) gives a
+positive result at approximate return. On a fixed finite transverse
+Ising tree a calibrated qubit clock can mark absorption at one leaf,
+with optimal time Θ(1/η) for clock leakage amplitude η within the
+specified hardware family. At 1024 cycles on a four-spin star, ground
+miss probability was 1.125e-8 and clock failure 1.277e-7. The
+[three-state construction](theorems/clock-reader.md) gives an exact
+dimer sector swap and approximate mode readout through one spin
+on a full path. The clock never supplies the order-one source gain
+in the weak-coupling limit.
+
+**Separate question.** [T17](theorems/tapered-mode.md) resolves
+the original O01c unit path question by an explicit one-gate
+construction. The summed defect can vanish with growing support.
+Uniformly bounded patches give a positive lower bound even with
+arbitrary neutral memory. The defect is not a work budget.
+
+**Checks.** Clean staged export, Python 3.12.16 with pinned packages,
+`python check.py` passed all 21 scripts. Lean 4.19.0 `lake build`
+passed, 54 printed axiom reports inspected. The [new fragments](formal-proofs/)
+cover endpoint transport, fifth-order compression, a kernel argument,
+clock roots and parity. The physical instantiation and norm bounds
+are analytic, pending independent review. [Calculation index](simulations/).
+Next [O02c](open-problems/O02.md) changes only the single-trigger
+restriction. The [proper code test](open-problems/P02.md) is open.
+No implication to A11 or continuum gravity is claimed.
