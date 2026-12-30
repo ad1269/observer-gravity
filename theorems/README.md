@@ -1,0 +1,31 @@
+# Results ledger
+
+The register [A01–A12](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
+
+## T01 · Energy ambiguity (finite, A01–02)
+
+On all density matrices let V be the real span of measured Hermitian observables and identity. The maximum absolute energy difference between states with identical means is twice the operator-norm distance of H from V.
+
+Subtract any element of V from H. The trace norm of a state difference is at most two, giving the upper bound. For positive distance, take a norming dual functional on the quotient. Its Hermitian representative has trace norm one and trace zero since identity belongs to V. Its positive and negative parts each have trace one half. Doubling each gives states attaining the bound. For zero distance take identical states. Restricted state families can invalidate attainment. Lean proves the underlying decoder criterion for functions.
+
+## T02 · Disjoint implementations (Lean, A02)
+
+If commuting physical actions intertwine two logical actions through the same injective encoding, their logical actions commute. Push both compositions through the encoding, exchange the physical actions and use injectivity. Compression alone loses the intermediate-code premise. This matters when assigning noncommuting charges to disjoint patches.
+
+## T03 · Exchange and response (conditional, A05–07)
+
+For sector divergences J and −J, conservation gives (w₁−w₂)J = 0. Independent nonzero exchanges on a spanning tree equate all constant weights. This leaves a normalization and separately conserved improvements.
+
+For null k,p set q=k+p and S=k⊗p+p⊗k−g(k·p). Contraction gives q·S=0. Assuming the mixed high-frequency source isolates q·L(S) parallel to q for L the stress derivative of the trace-free Ricci response, the [exact calculation](../simulations/stress_checks.py) gives rank 89 on 90 coefficients. Trace-free projection satisfies every row and spans the kernel. On a connected open stress domain, mixed partials force its scalar multiplier to be constant because the projection has rank greater than one. Covariance with metric alone removes a stress-independent trace-free term. Conservation and Bianchi then give a cosmological integration constant. Realizability through second order and isolation under backreaction require separate proofs.
+
+## T04 · Phase data (conditional)
+
+For finitely many spanning rays, absolute overlaps and oriented cycle products fix the Gram matrix up to rephasing. Make nonzero spanning-tree entries positive, then each remaining edge closes a known cycle. Equal Gram matrices induce an isometry on the spans. To identify evolution, calibrate all times in a common frame. Unitaries agreeing on a spanning connected family of rays differ by a single phase by preservation of overlaps. Two incommensurate times generate a dense subgroup. Continuity then fixes a time-independent Hamiltonian up to a scalar. Unknown clocks or disconnected overlap graphs weaken this conclusion.
+
+## T05 · Four-point curvature (conditional, A04–05)
+
+For four cyclic points define D as the sum of squared diagonals minus the sum of squared sides. In Hilbert space D is minus the squared norm of the alternating sum. For intrinsic distances between exponential images of ±r along two orthogonal axes, the normal-coordinate expansion gives D = 4Kr⁴/3 + O(r⁵), where K is sectional curvature. Positive curvature distinguishes these distance rules. At vanishing extrinsic curvature in three spatial dimensions, summing over three coordinate planes gives G(U,U) = (3/4) lim ΣD/r⁴ by Gauss contraction. This reconstructs a geometric quantity. Equating it to a matter energy requires an additional law.
+
+## T06 · Constraint classification (provisional, A08–10)
+
+Assume the normal-normal bracket generates a tangential displacement β(N dM−M dN) and the tangential brackets act geometrically. The mixed Jacobi identity then tests the Lie transformation of β. At β=I the symmetric gradients span six shifts. The [symbol calculation](../simulations/overlap_gravity.py) tests ranks 6/6, 18/18 and 30/36. In the minimal rotationally invariant ansatz the trace reversal in three dimensions follows by inverting X ↦ X−I tr X, whose inverse is Y ↦ Y−I tr Y/2. Deriving the ansatz, excluding extra modes and proving nonlinear closure remain open. A rank count cannot establish a propagating graviton.
