@@ -1,6 +1,6 @@
 # Results ledger
 
-The register [A01–A18](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
+The register [A01–A22](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
 
 ## T01 · Energy ambiguity (finite, A01–02)
 
@@ -66,3 +66,15 @@ independent review. [P02b](../open-problems/P02.md) and
 
 These are model-specific results. [Lean scope](../formal-proofs/) ·
 [Next experiment](../open-problems/O02.md).
+
+## T18–T21 · Cost geometry and response
+
+| ID | Result | Evidence |
+|---|---|---|
+| [T18](observation-cost.md) | A19. The perfect local bit cost equals a shortest-path metric for scaled-unitary links, even with coherent control. | Cut-angle proof. Serial metric and comparison lemmas in Lean. |
+| [T19](observation-cost.md) | A19–20. One Kramers doublet gives common times. Two allow opposite deficit changes in an irreducible network. | Singular vector proof, rational cuts, propagators and conditional Lean bounds. |
+| [T20](cost-curvature.md) | A04, A19, A21. Smooth optical limit, opposite sectional signs and a cubic conversion bias. | Analytic error bounds, symbolic coefficients, finite paths in three planes. |
+| [T21](static-response.md) | A05, A22. The spatial constraint requires a pole. In a reciprocal static model the massless projections decide universality. | Linearized argument, numerical controls, integer Gram criterion in Lean. |
+
+[Next tests](../open-problems/P04.md) · [Formal boundaries](../formal-proofs/).
+None of these results discharge A11.
