@@ -18,3 +18,19 @@ exactGap use propext and Quot.sound. The remaining printed new
 declarations additionally use Classical.choice. These proofs do not
 formalize the quantum algebra, the general minimax bound, T10 or
 the proposed P02 leakage estimate.
+
+## O01
+
+| File | Formal content | External steps |
+|---|---|---|
+| [Ising](ObserverGravity/Ising.lean) | Four-spin path at cosine 3/5 and sine 4/5. Scaled orthogonality, magnetization, eigenbasis, seam entry 576, singleton contact restriction, finite pullback histories, indistinguishable extremal columns of energies −3 and +3, bare copy. | Apparatus-block laws abstracted with a consistency witness. The necessary entry equation follows from conservation. No complex matrix library instantiation, thermodynamic limit or cubic lattice theorem. |
+| [Echo](ObserverGravity/Echo.lean) | Integer balance, matched lift on unrestricted ticks, path integration up to constants, mixed difference and neighbor dependence | Choosing available levels, quantum gate realization, exponentials and error bounds are analytic |
+| [Shell](ObserverGravity/Shell.lean) | Central-coefficient polynomials in double commutators, induction extracting separate battery conservation, concrete noncommuting integer matrix certificate | T14 supplies the layer certificate on each tree analytically |
+
+Lean 4.19.0 prints 43 reports in the full clean build. In Ising,
+dimer, orthogonal, seam, extremal and bareReader need no axioms.
+All other Ising reports and all Echo reports except liftInv use
+propext and Quot.sound. liftInv also uses Classical.choice.
+Shell.polynomialComm and Shell.batteryComm use propext, the two
+matrix checks also use Classical.choice and Quot.sound. No proof
+placeholders. The T13 action bounds have no Lean formalization.

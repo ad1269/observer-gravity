@@ -1,4 +1,7 @@
 import Std
+import ObserverGravity.Ising
+import ObserverGravity.Echo
+import ObserverGravity.Shell
 import ObserverGravity.Excursion
 import ObserverGravity.Port
 import ObserverGravity.Ladder
