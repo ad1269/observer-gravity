@@ -1,0 +1,6 @@
+name = "ObserverGravity"
+version = "0.1.0"
+defaultTargets = ["ObserverGravity"]
+
+[[lean_lib]]
+name = "ObserverGravity"
