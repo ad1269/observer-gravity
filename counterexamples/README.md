@@ -27,6 +27,11 @@ Each proposed implication should be tested against these cases. A stronger premi
 | Four compressed energy moments certify clean return | [T15 false map](../theorems/autonomous-reset.md) passes orders one through four and fails five | The neutral tag in this control is untouched by the trigger |
 | Arbitrarily accurate transfer implies an exact zero-error endpoint at fixed hardware | [T16](../theorems/clock-tradeoff.md) weakens the coupling as time increases | The exact limit cannot be reached at finite time in this design |
 | Any sequence of proper contacts needs a size-independent defect for finite discharge | [T17](../theorems/tapered-mode.md) one tapered mode on a growing patch | With fixed maximum patch size a uniform obstruction returns |
+| Optimal observation always uses a shortest path of individual swap times | [T19](../theorems/observation-cost.md) independent spoke controls transfer in 5/√3 instead of 6 | A19 uses one global budget |
+| Calibrated probes with time reversal and mixing must see one curvature | [T19](../theorems/observation-cost.md) one source excitation gives opposite deficits despite identical boundary costs | Two Kramers pairs, no free onsite conversion |
+| A positive local energy density must produce positive optical curvature | [T20](../theorems/cost-curvature.md) uniform loading is flat and a radial load permits either sign | The response function and profile both matter |
+| A common leading metric fixes the measured four-point limit | [T20](../theorems/cost-curvature.md) switching delay proportional to the cube of separation | Even subtraction of unloaded readings misses this bias |
+| Equal self responses imply a universal static gain | [T21](../theorems/static-response.md) symmetric diagonal 10 and cross gain 6 | Test probes against independent sources |
 
 ## Resource bounds
 
