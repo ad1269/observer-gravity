@@ -56,3 +56,26 @@ tolerance 3e-10. Scripts also check separate stated inequalities.
 | [autonomous_clock.py](autonomous_clock.py) | Symbolic clock cubics, dimer swap and false fifth-moment control. Full 192-state propagation on the four-site path, inverse scales 8 to 1024. Tests pointer eigeninputs, free phases, energy balance, clock, RMS interaction, stopped and detuned controls. |
 | [clock_tradeoff.py](clock_tradeoff.py) | 128-state branched tree including memory. Exact Hamiltonian evolution numerically at 8 through 1024 clock cycles. Gap grouping at 1e-9. Checks pinched resonant pair and full second-moment inequality. |
 | [tapered_mode.py](tapered_mode.py) | Dense unitary check for 2 through 8 spins, including mean source gain and operator norm. For 16 through 4096 spins only the coefficient recurrence and bound. |
+
+## P04 and P09
+
+Run **python check.py observation_cost cost_curvature**. Both scripts
+are deterministic. No sampling or optimization over random pulses.
+
+* [observation_cost.py](observation_cost.py) checks all 56 directed
+  nontrivial pairs for each load and launch orbital. Rational crossing
+  integrals, symbolic time reversal, scalar Gram and commutant rank.
+  Dense propagators use one rail with 32 states or 64 including both
+  source sectors. Tolerance 4e-12. Tests arrival probabilities 0.5,
+  0.98 and 1 for direct edges and the parallel-spoke control.
+* [cost_curvature.py](cost_curvature.py) checks coefficients symbolically
+  and computes three four-point estimates from sparse shortest paths
+  at 1, 4, 8, 16, 32, 64 and 128 subdivisions. Marked radii are
+  min(1/4,1/m). Layer costs agree with the switching formula to 1e-12.
+  Plane agreement and flat controls use 1e-8 because of cancellation.
+  Includes five nonzero wave numbers from 1/2 to 1/512 in a separate
+  static response test. The asymptotic bounds are derived in the
+  notes, independent of the regression tolerances.
+
+See [T18–19](../theorems/observation-cost.md), [T20](../theorems/cost-curvature.md)
+and [T21](../theorems/static-response.md).
