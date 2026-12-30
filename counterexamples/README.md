@@ -14,6 +14,10 @@ Each proposed implication should be tested against these cases. A stronger premi
 | Pair records determine all energy | [Four-spin current](../models/) | Static pair means omit Y |
 | State metric and conservation imply gravitational response | [Partial swap](../models/) | Fails at the initial slice |
 | Deformation brackets alone imply dynamical gravity | Parametrized matter on a fixed metric | Embedding variables can carry gauge transformations |
+| A coupled spectator must reveal its energy | [Two binary sites](../models/patch-energy.md) hide w+g for every strictly local conserved contact history | Nonzero diagonal interaction, energy exchange across the cut forbidden by the contact rule |
+| Battery height alone controls ambiguity | [T09](../models/patch-energy.md) with the ready state at the bottom hides 3/4 at every height | Fixed initial energy across settings |
+| Equal Bohr gaps imply equal local recoverability | [T10](../theorems/weak-port.md) rotates eigenspaces at fixed spectrum, changing the ambiguity from zero to 1/4 | Strict per-contact conservation, fixed ports. Small contact defects can restore contrast |
+| Three battery levels resolve at most two different flip costs with selectable starts | [T09 resonant triangle](../models/patch-energy.md#more-than-one-cell) has differences 1, 2 and 3 | Remove distinct subset sums |
 
 ## Resource bounds
 
