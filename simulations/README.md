@@ -112,3 +112,16 @@ All five are deterministic.
 See [T26](../theorems/retarded.md), [T27](../theorems/wave-charge.md),
 [T28](../theorems/band-shift.md) and [T29](../theorems/mixed-shift.md)
 for analytic claims, units, exact tests and limits.
+
+## P09d.1 · The moving reference
+
+Run **python check.py port_count slot_reference reader_history loop_signal**.
+Deterministic examples, no random sampling. See [T31](../theorems/slot-reference.md)
+and [T32](../theorems/reader-history.md) for assumptions and scales.
+
+| File | Checks |
+|---|---|
+| [port_count.py](port_count.py) | Bright and dark contact action for 3, 4 and 7 slots per cell on average, symbolic finite-count coefficient, 2–5 link gap control. |
+| [slot_reference.py](slot_reference.py) | Open-chain commutator actions at five refinements, four input families, three transfer pairs and three negative controls. Enumerates the 64 link assignments per row. Compares to a full seven-cell central row at 1e-12 and direct small-chain norms at 1e-11. |
+| [reader_history.py](reader_history.py) | Exact matrix construction and double-precision propagation in 240 dimensions. Five settings, two probes, three pulse areas, three clock rates. No-drift and always-on-source comparison. |
+| [loop_signal.py](loop_signal.py) | Imports the previous two scripts. Tests 65,536 small-chain loop repetitions and evaluates a two-spinor error bound on a narrower bulk packet. The large amplified history path is not simulated. |
