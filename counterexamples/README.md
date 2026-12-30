@@ -37,6 +37,11 @@ Each proposed implication should be tested against these cases. A stronger premi
 | A gauge charge must track kinetic energy | [T24](../theorems/charge-motion.md) converting bands with equal charge and different dispersions | A compensating field separately opens a gap |
 | Preserving a tensor constraint always selects energy | [T25](../theorems/constraint-gain.md) Galilean mass and momentum pass the two conservation laws | Reactions must remove independent species offsets |
 | One matter speed forces the tensor speed at linear order | [T25](../theorems/constraint-gain.md) speeds 1/2, 1 and 2 all preserve the constraints | Prescribed external sources, no self-coupling test |
+| Retarded tensor exchange fixes the vacuum matter speed | [T26](../theorems/retarded.md) causal tidal pulses at three different speeds | Prescribed conserved stresses, no autonomous emission |
+| Equal charge and energy weights alone set the propagation cone | [T27](../theorems/wave-charge.md) unequal-speed reduced charges pass the normal tests and fail the mixed one | Algebraic controls only. Rolling k-essence also separates cones on a different background |
+| Every conserved energy current is a translation | [T28](../theorems/band-shift.md) a centered lattice derivative passes the current test while the normalized mixed RMS error is at least one | Test the entire periodic band including its wrapping edge |
+| Both uniform tests in T28 suffice | [T29](../theorems/mixed-shift.md) reversing the uniform leg leaves a stress term even on a continuum band | Check what changes when material and background generators act together |
+| All equivalent energy partitions cost the same to operate | [T29](../theorems/mixed-shift.md) sharp-time vacuum pair norm squared per volume grows linearly versus cubically with inverse spacing in 3D | Same uniform energy and soft slopes, external clock. A finite time window controls this norm |
 
 ## Resource bounds
 
