@@ -95,3 +95,20 @@ independently and contains assertions.
 
 The mode calculations do not simulate full nonlinear gravity or
 a dynamical scattering amplitude.
+
+## P09c · Charge, speed and the shift test
+
+Run **python check.py retarded wave_charge band_shift mixed_shift pair_leakage**.
+All five are deterministic.
+
+| File | Checks |
+|---|---|
+| [retarded.py](retarded.py) | Exact linear equations, curvature, mixed resonances and cubic remainders. Retarded pulse at two distances and three speeds, adaptive versus 384-node quadrature to absolute tolerance 1e-8. |
+| [wave_charge.py](wave_charge.py) | Exact moment symbols, transfer interpolation on 27 momenta with two nonparallel modes, omitted cubic controls, five-ratio bound, Gaussian flux and rolling scalar. |
+| [band_shift.py](band_shift.py) | Two slopes, three bond splits on rings of 8–128 sites, matrix checks at 2e-10 and refinement in 1–5 dimensions. |
+| [mixed_shift.py](mixed_shift.py) | Exact stress cancellation, six-probe rank, reverse bracket on the massive band. |
+| [pair_leakage.py](pair_leakage.py) | Direct site contractions at 2e-12 and vacuum pair sums on 8–128 sites per axis for 1–3 dimensions. Finite convergence diagnostics with a time window of duration three. |
+
+See [T26](../theorems/retarded.md), [T27](../theorems/wave-charge.md),
+[T28](../theorems/band-shift.md) and [T29](../theorems/mixed-shift.md)
+for analytic claims, units, exact tests and limits.
