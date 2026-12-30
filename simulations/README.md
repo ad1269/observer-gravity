@@ -79,3 +79,19 @@ are deterministic. No sampling or optimization over random pulses.
 
 See [T18–19](../theorems/observation-cost.md), [T20](../theorems/cost-curvature.md)
 and [T21](../theorems/static-response.md).
+
+## P09b
+
+Run **python check.py shift_gain energy_copy charge_motion constraint_gain**.
+The notes contain model assumptions and proofs. Each test below runs
+independently and contains assertions.
+
+| File | Checks |
+|---|---|
+| [shift_gain.py](shift_gain.py) | Symbolic limits and ranks. Two-band derivatives at 3e-9, 24-cell matrix elements, projected acoustic and bending solves on 8–128 cells at 2e-7. |
+| [energy_copy.py](energy_copy.py) | Exact polynomial relations. Dense 2–4 site Ising mirrors, kernels, eight commutator budgets and 64 complex qutrit controls using seed 904. Tolerance 3e-11. |
+| [charge_motion.py](charge_motion.py) | Symbolic band derivative, three energy partitions on 16–128 sites, two-orbital lattice covariance and 3D Maxwell and screened Fourier blocks through linear size 512. Tolerance 5e-11. |
+| [constraint_gain.py](constraint_gain.py) | Exact vacuum symbol and three reaction tests, 13-amplitude moving-source propagation at speeds 1/2, 1 and 2 through time 2, tolerances 1e-11 for drift and 1e-9 for the frequency derivative. |
+
+The mode calculations do not simulate full nonlinear gravity or
+a dynamical scattering amplitude.
