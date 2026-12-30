@@ -1,6 +1,6 @@
 # Results ledger
 
-The register [A01–A16](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
+The register [A01–A18](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
 
 ## T01 · Energy ambiguity (finite, A01–02)
 
@@ -54,4 +54,15 @@ and [the next test](../open-problems/P02.md).
 
 Each note includes prior work and limits. The general arguments await
 independent review. [P02b](../open-problems/P02.md) and
-[O01c](../open-problems/O01.md) remain open.
+[O02c](../open-problems/O02.md) remain open.
+
+## T15–T17 · Finite clocks and gate defects
+
+| ID | Result | Evidence |
+|---|---|---|
+| [T15](autonomous-reset.md) | A17. Exact all-input clock return forbids exchange through a single specified leaf interaction. | Endpoint proof, conditional Lean lemmas, fifth-moment control |
+| [T16](clock-tradeoff.md) | A17–18. Approximate readout on every fixed nontrivial transverse Ising tree. Sharp inverse-amplitude time exponent for a calibrated qubit clock. | Analytic bounds, dense four-site star, [separate three-state clock](clock-reader.md) |
+| [T17](tapered-mode.md) | O01c. With A13 relaxed to a commutator budget, the unit path admits vanishing defect through a growing patch. Bounded patches retain a positive threshold. | Analytic, dense through eight spins and coefficient tests to 4096 |
+
+These are model-specific results. [Lean scope](../formal-proofs/) ·
+[Next experiment](../open-problems/O02.md).
