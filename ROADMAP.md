@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. The active scientific task is P01. Parallel formalization may proceed independently.
+Checkboxes refer to the stated evidence only. The active scientific task is [P02a](open-problems/P02.md). Parallel formalization may proceed independently.
 
 ## M0 · Baseline
 
@@ -12,11 +12,13 @@ Checkboxes refer to the stated evidence only. The active scientific task is P01.
 
 ## M1 · Energy and admissibility
 
-- [ ] P01a Specify an operational extension class with an independent energy observable. Exhibit one nontrivial admissible model.
-- [ ] P01b Search for equal records with unequal energy. Report the exact ambiguity or a certified bound.
-- [ ] P01c Prove or refute a sufficient extension condition. Remove each requirement separately and retain witnesses.
+- [x] P01a Specify an operational extension class with an independent energy observable. Exhibit one nontrivial admissible model.
+- [x] P01b Search for equal records with unequal energy. Report the exact ambiguity or a certified bound.
+- [x] P01c Prove or refute a sufficient extension condition. Remove each requirement separately and retain witnesses.
+  Evidence for P01a–c is limited to the [specified contact class](theorems/patch-energy.md),
+  [finite witnesses](models/patch-energy.md) and [defect test](theorems/weak-port.md).
 - [ ] P02 Upgrade mean reconstruction to code-preserving generators, quantify leakage and support.
-- [ ] P03 Formalize the resulting finite lemma and its smallest negative control in Lean.
+- [ ] P03 Formalize the resulting finite generator lemma and its smallest negative control in Lean.
 
 ## M2 · Common geometry
 
