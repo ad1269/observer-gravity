@@ -1,6 +1,6 @@
 # Results ledger
 
-The register [A01–A12](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
+The register [A01–A16](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
 
 ## T01 · Energy ambiguity (finite, A01–02)
 
@@ -42,3 +42,16 @@ Assume the normal-normal bracket generates a tangential displacement β(N dM−M
 The full quantum proofs await independent review. [Lean](../formal-proofs/)
 covers only the listed fragments. [Prior art](../literature/patch-energy.md)
 and [the next test](../open-problems/P02.md).
+
+## T11–T14 · Ordered records and dynamics (finite, A01–03, A13–15)
+
+| ID | Claim and scope | Evidence |
+|---|---|---|
+| [T11](ising-records.md) | Uniform-field Ising thermodynamics leaves a volume-sized singleton ambiguity. Two-site access identifies the rotation pairs. Conditional error-function crossover for the Li et al. series. | Analytic argument, integer cube, four-spin Lean witness |
+| [T12](operator-history.md) | With A16, signed jumps determine the diagonal generator modulo component constants. Cubic flip needs 12 sites and 7 energies. | Analytic proof, signed path and torus checks, discrete Lean lemmas |
+| [T13](phase-action.md) | In T09 one temporary bit reduces the total action exponent from two to one under a battery amplitude cap. | Analytic lower bounds and exact pulse construction, numerical peak checks |
+| [T14](orbit-channel.md) | Orbit support, energy levels and reset criterion for time-averaged channels. No exchange by proper contacts on transverse Ising trees. A square evades it. | Analytic proof, exact shell and square checks, numerical inversion, conditional Lean induction |
+
+Each note includes prior work and limits. The general arguments await
+independent review. [P02b](../open-problems/P02.md) and
+[O01c](../open-problems/O01.md) remain open.
