@@ -14,6 +14,7 @@ import ObserverGravity.Response
 import ObserverGravity.Charge
 import ObserverGravity.CopyBound
 import ObserverGravity.Tensor
+import ObserverGravity.WaveCharge
 
 namespace ObserverGravity
 

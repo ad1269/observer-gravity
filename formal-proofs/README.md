@@ -108,3 +108,25 @@ Hilbert space estimates, continuum limits, collision lemma, field
 equations and physical reading of the coefficients remain outside
 Lean. See [T23](../theorems/energy-copy.md), [T24](../theorems/charge-motion.md)
 and [T25](../theorems/constraint-gain.md).
+
+## P09c and the band test
+
+[WaveCharge.lean](ObserverGravity/WaveCharge.lean) has two parts.
+
+* For [T27](../theorems/wave-charge.md), **commonGain** proves the
+  last coefficient inference in any type with the stated left unit
+  and right cancellation at nonzero factors. The inputs include the
+  reduced identities and kinetic coefficient test. **consistent**
+  supplies an integer witness. **neutralControl** and **mixedControl**
+  separately omit the kinetic and tensor mixed tests at squared speed
+  four. These controls are algebraic, without interacting Hamiltonians.
+* For [T28](../theorems/band-shift.md), **Ring.telescoping** keeps the
+  end correction for the sum and squares. **Ring.ringBounds** gives
+  the cleared mean, worst-edge and RMS bounds on a common integer
+  grid. **Ring.sharp** attains them. Form factors, Hilbert spaces
+  and continuum analysis are outside the formalization.
+
+Of 105 clean-build axiom reports, nine are new. The gain inference
+and the two unequal-speed controls use no axioms. The witness,
+nonnegative squares and sharpness use propext. The other three
+use propext and Quot.sound. No custom axioms or proof placeholders.
