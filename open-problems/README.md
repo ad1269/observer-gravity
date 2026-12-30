@@ -1,6 +1,6 @@
 # Research queue
 
-Begin with [P02a](P02.md). [P01](P01.md) has a finite-class resolution. The [roadmap](../ROADMAP.md) is authoritative for status.
+Begin with [P02b](P02.md) and pursue [O01c](O01.md) in parallel. [P01](P01.md) has a finite-class resolution. The [roadmap](../ROADMAP.md) is authoritative for status.
 
 - P02–03. Bound the minimum support and leakage for overlapping energy moments. Formalize finite-code equalities and separate them from norm estimates.
 - P04–05. Recover intrinsic length via realizable paths. Compare different carriers, including a reversible birefringent channel. Measure the waveform and the principal cone independently.
