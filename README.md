@@ -8,7 +8,16 @@ An open research program on quantum information and gravity. The immediate probl
 
 [Roadmap](ROADMAP.md) · [Progress](PROGRESS.md) · [P02](open-problems/P02.md) · [O01](open-problems/O01.md) · [Results](theorems/README.md) · [Session prompt](NEXT.md)
 
-**Latest results.** A finite clock, a two-level battery and one bit can
+**Latest results.** [Minimum time to read a bit](theorems/observation-cost.md)
+gives a path metric under a shared interaction budget. Time reversal
+protects agreement for a single pair of internal states. Two pairs
+can infer opposite curvature changes from the same source excitation.
+A [smooth limit](theorems/cost-curvature.md) separates this effect
+from a timing bias. The [static response test](theorems/static-response.md)
+identifies what the long-range coupling must accomplish.
+[Next experiment](open-problems/P04.md) · [Assumptions](assumptions/).
+
+**Autonomous readers.** A finite clock, a two-level battery and one bit can
 [read a transition through one spin](theorems/clock-tradeoff.md) on
 any finite transverse Ising tree with nonzero couplings and fields.
 [Exact clock return](theorems/autonomous-reset.md) can forbid exchange
@@ -66,6 +75,7 @@ python check.py correspondence overlap_gravity
 python check.py patch_energy weak_port
 python check.py ising_echo orbit_channel phase_action
 python check.py autonomous_clock clock_tradeoff tapered_mode
+python check.py observation_cost cost_curvature
 python check.py
 cd formal-proofs
 lake build

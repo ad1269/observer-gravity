@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. Work on [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
+Checkboxes refer to the stated evidence only. Begin with [P09b](open-problems/P04.md). Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
 
 ## M0 · Baseline
 
@@ -31,11 +31,15 @@ Checkboxes refer to the stated evidence only. Work on [P02b](open-problems/P02.m
 ## M2 · Common geometry
 
 - [ ] P04 Derive a physical path composition rule. Bound errors below cubic order in separation.
+  - [x] P04a Derive the [controlled cost metric](theorems/observation-cost.md) and [subcubic refinement bound](theorems/cost-curvature.md) in A19 and A21.
+  - [ ] P04b Price autonomous timing and switching on a refining family.
 - [ ] P05 Derive a common wavefront or construct a stable interacting countermodel including backreaction.
 - [ ] P06 Match modular and relative boost actions on the same probes, controlling cutoff leakage.
 - [ ] P07 Derive the clock-loop assumptions without importing the target deformation algebra.
 - [ ] P08 Independently review the Ward argument with material reference fields present.
 - [ ] P09 Show the same energy-to-curvature gain across carriers and frames without fitting each separately.
+  - [x] P09a Test calibrated time reversal and static loading. Opposite responses in [a finite cell](theorems/observation-cost.md) and [a smooth family](theorems/cost-curvature.md). [Conditional static criterion](theorems/static-response.md).
+  - [ ] P09b Derive source and readout vertices together. Test whether a protected soft mode retains a nonzero common coupling.
 
 ## M3 · Restricted theorem
 

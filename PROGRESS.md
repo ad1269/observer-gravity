@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [O02c](open-problems/O02.md) · **Parallel** [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
+**Active** [P09b](open-problems/P04.md) · **Parallel** P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
 
 ## 2026-12-30 · R00–R02
 
@@ -135,3 +135,34 @@ are analytic, pending independent review. [Calculation index](simulations/).
 Next [O02c](open-problems/O02.md) changes only the single-trigger
 restriction. The [proper code test](open-problems/P02.md) is open.
 No implication to A11 or continuum gravity is claimed.
+
+## 2026-12-30 · P04a and P09a · Cost, curvature and coupling
+
+Tested whether calibrated agreement survives one source excitation.
+[T18–19](theorems/observation-cost.md) give a shortest-path theorem
+under one shared hopping budget and a counterexample with all 28
+unloaded distances identical. The two loaded orbital preparations
+give deficits +0.411984 and −0.851067 radians. The commutant on a
+fixed rail and source sector is scalar once the port projectors are
+included. One Kramers pair protects agreement. Removing the shared
+budget separately permits a faster parallel route.
+
+[T20](theorems/cost-curvature.md) derives a smooth cost metric under
+A21 and quantifies the effect of conversion. At 128 subdivisions
+the fast and slow readings with fixed conversion cost were −1.249923
+and +0.749955, against exact limits −1.25 and +0.75. Cubic conversion
+delay produces a finite bias even with a common leading metric.
+[T21](theorems/static-response.md) replaces a local density law by
+a static field and derives a cross-response test. Equal projected
+couplings in the positive example are inputs. No dynamical gravity,
+physical clock at refinement, or moving-frame universality follows.
+
+**Checks.** Clean staged code export, Python 3.12.16 with pinned
+packages. All 23 scripts passed **python check.py**. Targeted rerun
+with **python check.py observation_cost cost_curvature**. Lean 4.19.0
+**lake build** passed, 78 axiom reports inspected including 24 new
+ones. [Lean scope](formal-proofs/) · [Calculation index](simulations/).
+The analytic proofs await review. Next [P09b](open-problems/P04.md)
+tests whether the symmetry protecting a long-range field suppresses
+its source or readout vertex. P04b keeps the autonomous clock question
+separate. P02b and O02c remain open.
