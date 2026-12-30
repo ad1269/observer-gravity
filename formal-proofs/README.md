@@ -59,3 +59,29 @@ The other eight report no axioms. The Pauli substitution, instantiation
 on complex Hilbert spaces, matrix exponentials, asymptotic estimates
 and T17 are outside these proofs. See [T15](../theorems/autonomous-reset.md)
 and [T16](../theorems/clock-tradeoff.md).
+
+## P04 and P09
+
+* [Relay.lean](ObserverGravity/Relay.lean) checks attainment, metric
+  laws, a sharp potential certificate, two-menu comparison and a
+  surviving-minimizer test for connected reciprocal integer steps.
+* [Hinge.lean](ObserverGravity/Hinge.lean) checks the orbital cuts,
+  widths, timing penalty and equality case given the two angular
+  inequalities. Times are in eighths with a common denominator.
+  The direct schedule attains the relaxation. The final two lemmas
+  check rational cosine ranges and signs relative to one half.
+* [Doublet.lean](ObserverGravity/Doublet.lean) proves the scalar Gram
+  identity from conjugate column relations and elementary scalar
+  laws, with an integer instance.
+* [Response.lean](ObserverGravity/Response.lean) proves the pairwise
+  Gram contrast, zero criterion and equal-gain equivalence for any
+  finite list of integer mode pairs. A concrete witness separates
+  diagonal agreement from equality of all entries.
+
+Lean 4.19.0 printed 78 reports in a clean build. Of the 24 new reports,
+seven are axiom-free. The others use subsets of propext, Quot.sound
+and Classical.choice. All ten Relay reports and Hinge.time_bound
+include choice. The Schrödinger inequality, physical implementation,
+Regge angles, continuum estimates and static susceptibility are
+analytic arguments. See [T18–19](../theorems/observation-cost.md),
+[T20](../theorems/cost-curvature.md) and [T21](../theorems/static-response.md).
