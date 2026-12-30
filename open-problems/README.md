@@ -1,0 +1,9 @@
+# Research queue
+
+Begin with [P01](P01.md). The [roadmap](../ROADMAP.md) is authoritative for status.
+
+- P02–03. Bound the minimum support and leakage for overlapping energy moments. Formalize finite-code equalities and separate them from norm estimates.
+- P04–05. Recover intrinsic length via realizable paths. Compare different carriers, including a reversible birefringent channel. Measure the waveform and the principal cone independently.
+- P06. Model nested cuts with cross-cut correlators. Compare geometric rapidity to modular parameter without fitting both sides to a common action.
+- P07–09. Derive which operations act as lapse and shift. Include material clocks, test the mixed brackets and compare the curvature response for independent source changes.
+- P10 onward. Establish the restricted result before claiming a continuum construction. Search dimensions and matter sectors only with explicit equivalence criteria.
