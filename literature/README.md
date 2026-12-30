@@ -16,3 +16,8 @@ Selected leads from the research log. Check versions and hypotheses before invok
 ## Review queue
 
 Reconcile Longo’s localization hypotheses with the decoder algebra. Compare Weinberg’s soft argument with constant exchange weights and Callan–Coleman–Jackiw improvements. Check the scalar probe argument against nonlinear inverse problems. Review [the additional preprint](https://arxiv.org/abs/2611.31411) before using it as evidence.
+
+## P01
+
+[Source-by-source comparison and novelty assessment](patch-energy.md)
+for the finite battery criterion, threshold and isospectral obstruction.
