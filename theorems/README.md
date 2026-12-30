@@ -1,6 +1,6 @@
 # Results ledger
 
-The register [A01–A22](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
+The register [A01–A27](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
 
 ## T01 · Energy ambiguity (finite, A01–02)
 
@@ -78,3 +78,15 @@ These are model-specific results. [Lean scope](../formal-proofs/) ·
 
 [Next tests](../open-problems/P04.md) · [Formal boundaries](../formal-proofs/).
 None of these results discharge A11.
+
+## T22–T25 · P09b · Conservation and long-range response
+
+| ID | Result | Evidence |
+|---|---|---|
+| [T22](shift-gain.md) | A23. Derivative vertices cancel the acoustic pole. Three forward band tests leave a basis rotation. | Analytic proof, exact rank, oscillator and band calculations |
+| [T23](energy-copy.md) | A24. Sharp minimum error for copying Ising energies under a commutator bound. Exact independent copies erase bare currents. | Analytic proof, dense witnesses, scalar optimization in Lean |
+| [T24](charge-motion.md) | A25. A commuting charge is constant along connected transitions. Screening preserves a gauge redundancy. | Form factors, exact and numerical mode controls, discrete Lean lemmas |
+| [T25](constraint-gain.md) | A26–27. Tensor constraints forbid a mass term. Collision tests select energy on participating packets. Linear closure leaves a free tensor speed. | Conditional derivation, symbolic tests, numerical source propagation, finite Lean reductions |
+
+[Next test](../open-problems/P09.md) · [Lean scope](../formal-proofs/).
+A26 is an input. A11 and the microscopic gravitational mechanism remain open.
