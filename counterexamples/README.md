@@ -18,6 +18,11 @@ Each proposed implication should be tested against these cases. A stronger premi
 | Battery height alone controls ambiguity | [T09](../models/patch-energy.md) with the ready state at the bottom hides 3/4 at every height | Fixed initial energy across settings |
 | Equal Bohr gaps imply equal local recoverability | [T10](../theorems/weak-port.md) rotates eigenspaces at fixed spectrum, changing the ambiguity from zero to 1/4 | Strict per-contact conservation, fixed ports. Small contact defects can restore contrast |
 | Three battery levels resolve at most two different flip costs with selectable starts | [T09 resonant triangle](../models/patch-energy.md#more-than-one-cell) has differences 1, 2 and 3 | Remove distinct subset sums |
+| Uniform-field pressure fixes local records | [T11](../theorems/ising-records.md) preserves every joint energy and magnetization multiplicity but hides the whole zero-field diameter from singleton readers | Fixed tensor factors, larger commuting model class |
+| Arbitrary common delays reveal drift | [T12](../theorems/operator-history.md) cancels them in every neutral history | Controlled branch-dependent waiting changes A13 |
+| A measured jump distribution gives a reversible phase | [T14](../theorems/orbit-channel.md) transverse-field edge spin has nonzero echo leakage | The pinching criterion tests this particular echo |
+| Any connected transverse-field Ising graph forbids local exchange | [T14](../theorems/orbit-channel.md) four-cycle permits a three-site swap through a singlet sector | The tree argument needs one parent per child |
+| Temporary neutral storage cannot change the action exponent | [T13](../theorems/phase-action.md) saves one inverse power of the leakage amplitude with one bit | A joint three-site pulse removes the lower bounds |
 
 ## Resource bounds
 
