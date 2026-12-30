@@ -23,6 +23,10 @@ Each proposed implication should be tested against these cases. A stronger premi
 | A measured jump distribution gives a reversible phase | [T14](../theorems/orbit-channel.md) transverse-field edge spin has nonzero echo leakage | The pinching criterion tests this particular echo |
 | Any connected transverse-field Ising graph forbids local exchange | [T14](../theorems/orbit-channel.md) four-cycle permits a three-site swap through a singlet sector | The tree argument needs one parent per child |
 | Temporary neutral storage cannot change the action exponent | [T13](../theorems/phase-action.md) saves one inverse power of the leakage amplitude with one bit | A joint three-site pulse removes the lower bounds |
+| T14 forbids exchange with every local autonomous Hamiltonian | [Resonant dimer](../theorems/clock-reader.md) swaps a battery quantum and restores the clock | Two-column sector, X coupling, one source contact site. The complete propagator is not a proper contact |
+| Four compressed energy moments certify clean return | [T15 false map](../theorems/autonomous-reset.md) passes orders one through four and fails five | The neutral tag in this control is untouched by the trigger |
+| Arbitrarily accurate transfer implies an exact zero-error endpoint at fixed hardware | [T16](../theorems/clock-tradeoff.md) weakens the coupling as time increases | The exact limit cannot be reached at finite time in this design |
+| Any sequence of proper contacts needs a size-independent defect for finite discharge | [T17](../theorems/tapered-mode.md) one tapered mode on a growing patch | With fixed maximum patch size a uniform obstruction returns |
 
 ## Resource bounds
 
