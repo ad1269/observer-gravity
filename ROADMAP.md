@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. Begin with [P09c](open-problems/P09.md). Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
+Checkboxes refer to the stated evidence only. Begin with [P09d](open-problems/P09.md). Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
 
 ## M0 · Baseline
 
@@ -40,7 +40,9 @@ Checkboxes refer to the stated evidence only. Begin with [P09c](open-problems/P0
 - [ ] P09 Show the same energy-to-curvature gain across carriers and frames without fitting each separately.
   - [x] P09a Test calibrated time reversal and static loading. Opposite responses in [a finite cell](theorems/observation-cost.md) and [a smooth family](theorems/cost-curvature.md). [Conditional static criterion](theorems/static-response.md).
   - [x] P09b Compare source and readout in [specified models](open-problems/P09.md). Resolve the acoustic shift conjecture. Quantify the independent copy obstruction and test conditional tensor response.
-  - [ ] P09c Include tensor wave energy and dynamical matter. Test speed equality and universal boundary charge at first nonlinear order.
+  - [x] P09c Derive necessary boundary and speed identities under A26 and A29 through quadratic order. Check [detectors](theorems/retarded.md), [weak closure](theorems/wave-charge.md), a standard completion and the limits of the result.
+  - [ ] P09d Generate a compensating spatial response from independent clock and displacement operations. Test the [mixed bracket](theorems/mixed-shift.md) on common dressed records, leakage and the number of observable generators.
+
 
 ## M3 · Restricted theorem
 

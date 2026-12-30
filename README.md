@@ -8,14 +8,19 @@ An open research program on quantum information and gravity. The immediate probl
 
 [Roadmap](ROADMAP.md) · [Progress](PROGRESS.md) · [P02](open-problems/P02.md) · [O01](open-problems/O01.md) · [Results](theorems/README.md) · [Session prompt](NEXT.md)
 
-**Latest results.** [Local energy copies](theorems/energy-copy.md)
-can erase the currents they aim to describe. A [gapless scalar](theorems/shift-gain.md)
-or [local gauge charge](theorems/charge-motion.md) need not measure
-energy. In a [restricted tensor model](theorems/constraint-gain.md)
-constraint preservation forbids a mass term, and sufficiently rich
-reactions select a common response to packet energy. The tensor sector
-is assumed and its speed remains free. [Next test](open-problems/P09.md)
-asks whether the field's own energy must gravitate.
+**Latest results.** [Retarded forces](theorems/retarded.md) allow
+different tensor and matter speeds for prescribed sources. With
+dynamical matter, [weak constraint closure](theorems/wave-charge.md)
+requires equal boundary charge per unit energy and a shared vacuum
+wavefront speed in the specified tensor class. The field content
+and four constraints are inputs. The proof is conditional and
+awaits external review.
+
+**Microscopic test.** A [lattice current](theorems/band-shift.md)
+can mimic a translation at long wavelengths. [Reversing the mixed
+bracket](theorems/mixed-shift.md) measures the missing stress.
+The [next experiment](open-problems/P09.md) seeks its cancellation
+on the same quantum records. [Research and review log](open-problems/P09-review.md).
 
 **Cost geometry.** [Minimum time to read a bit](theorems/observation-cost.md)
 gives a path metric under a shared interaction budget. Time reversal
@@ -86,6 +91,7 @@ python check.py ising_echo orbit_channel phase_action
 python check.py autonomous_clock clock_tradeoff tapered_mode
 python check.py observation_cost cost_curvature
 python check.py shift_gain energy_copy charge_motion constraint_gain
+python check.py retarded wave_charge band_shift mixed_shift pair_leakage
 python check.py
 cd formal-proofs
 lake build

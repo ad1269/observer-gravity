@@ -1,28 +1,26 @@
 # Next research session
 
-Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md and the
-[assumption register](assumptions/README.md). Start with
-[P09c](open-problems/P09.md). Run
-**python check.py shift_gain energy_copy charge_motion constraint_gain**
-and **cd formal-proofs && lake build**. Inspect the axiom reports
-and [proof boundaries](formal-proofs/README.md).
+Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md, the
+[assumptions](assumptions/) and [P09d](open-problems/P09.md).
+Read the [referee and decision log](open-problems/P09-review.md).
+Run **python check.py retarded wave_charge band_shift mixed_shift pair_leakage**
+and **cd formal-proofs && lake build**. Inspect the axiom reports and
+[formal boundaries](formal-proofs/README.md).
 
-Audit [T25](theorems/constraint-gain.md) from the Hamiltonian. Recover
-the trace improvement and the sign of the scalar and vector sources.
-Two massless tensor polarizations and a positive matter gain are
-conditional on A26–27. Test whether a tensor wave's own quadratic
-energy enters the same boundary charge as dynamical matter. Retain
-$ab$ as an unknown. Do not assume a shared propagation speed or the
-nonlinear deformation algebra.
+**Start bottom-up.** Reverse the uniform leg as in [T29](theorems/mixed-shift.md).
+Try to supply the stress term on one dressed one-dimensional reader.
+Measure both actions on the same records and price the temporal window.
+An exact uniform energy eigenband with regular shifts cannot pass as
+a local normal constraint. Preserve that failure as a control.
 
-Parallel tests remain open.
+**Return top-down** once the microscopic action is explicit. Test
+two varying smearings and extra modes. [T27](theorems/wave-charge.md)
+is a conditional necessary test. The number of constraints, isolated
+tensor sector and continuum vacuum are inputs. Never use its conclusion
+as the test data.
 
-* [P04b](open-problems/P04.md) prices a physical clock on a refining
-  route. A cubic timing bias can survive a common leading metric.
-* [O02c](open-problems/O02.md) adds a second trigger on the same spin.
-  Audit the fifth moment of T15 before a time search.
-* [P02b](open-problems/P02.md) compares records to code-preserving
-  synthesis on a proper boundary using T09.
-
-Check the nearest literature, retain falsifying controls and weak
-closures, update the ledgers and commit focused results.
+Use a fresh referee for the derivation and a separate regression pass
+for the report. Record hypotheses, observable, falsifier, revisions
+and next author decision. Keep [P04b](open-problems/P04.md),
+[O02c](open-problems/O02.md) and [P02b](open-problems/P02.md) open.
+Update ledgers and commit focused results.

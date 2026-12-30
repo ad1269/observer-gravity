@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [P09c](open-problems/P09.md) · **Parallel** P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
+**Active** [P09d](open-problems/P09.md) · **Parallel** P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
 
 ## 2026-12-30 · R00–R02
 
@@ -199,3 +199,35 @@ passed separately. Clean Lean 4.19.0 **lake build** passed. Inspected
 review. Next [P09c](open-problems/P09.md) asks whether a tensor wave
 must contribute its own energy and share the matter speed. Keep P04b,
 P02b and O02c open.
+
+## 2026-12-30 · P09c · Boundary energy and vacuum speed
+
+**Prior.** At [4c5d602](https://github.com/ad1269/observer-gravity/commit/4c5d60204f343ec9be819a43b2f2e7d4864c70bf)
+the T25 linear constraint test left tensor speed free.
+
+**Results.** [T26](theorems/retarded.md) gives retarded signals
+at all three speeds and a separate cubic conservation obstruction.
+[T27](theorems/wave-charge.md) allows independent quadratic sources
+and imposes weak closure and propagation through second order on
+corrected data. In A29 the tensor and KG field must have identical
+integrated charge per free energy and equal vacuum wavefront speeds.
+A nonzero matter monopole and the A26 vacuum constraints are inputs.
+No uniqueness or general causal cone follows.
+
+**Bottom-up turn.** [T28](theorems/band-shift.md) separates energy
+current from displacement and tests a controlled window in any
+dimension. [T29](theorems/mixed-shift.md) finds the missing stress
+by reversing the mixed bracket. A finite-duration filter controls
+pair creation. A physical clock implementing it remains open.
+
+**Checks.** Python 3.12.16, pinned packages, all 32 scripts passed
+**python check.py** from a clean staged code export. The five new
+tests are indexed in [simulations](simulations/). A clean Lean
+4.19.0 **lake build** passed. Inspected 105 axiom reports including
+nine new ones for [coefficient and cycle proofs](formal-proofs/).
+Continuum work is analytic. [Internal review, source comparisons and
+revisions](open-problems/P09-review.md). No external peer review.
+
+**Decision.** Switch to [P09d](open-problems/P09.md) on one
+microscopic dressed reader. Look for the missing term without assuming
+metric variables. Retain P04b, O02c, P02b and R04.
