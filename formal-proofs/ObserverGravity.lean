@@ -1,4 +1,6 @@
 import Std
+import ObserverGravity.Autonomous
+import ObserverGravity.ClockBounds
 import ObserverGravity.Ising
 import ObserverGravity.Echo
 import ObserverGravity.Shell

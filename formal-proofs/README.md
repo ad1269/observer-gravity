@@ -27,10 +27,35 @@ the proposed P02 leakage estimate.
 | [Echo](ObserverGravity/Echo.lean) | Integer balance, matched lift on unrestricted ticks, path integration up to constants, mixed difference and neighbor dependence | Choosing available levels, quantum gate realization, exponentials and error bounds are analytic |
 | [Shell](ObserverGravity/Shell.lean) | Central-coefficient polynomials in double commutators, induction extracting separate battery conservation, concrete noncommuting integer matrix certificate | T14 supplies the layer certificate on each tree analytically |
 
-Lean 4.19.0 prints 43 reports in the full clean build. In Ising,
+The O01 build printed 43 reports. In Ising,
 dimer, orthogonal, seam, extremal and bareReader need no axioms.
 All other Ising reports and all Echo reports except liftInv use
 propext and Quot.sound. liftInv also uses Classical.choice.
 Shell.polynomialComm and Shell.batteryComm use propext, the two
 matrix checks also use Classical.choice and Quot.sound. No proof
 placeholders. The T13 action bounds have no Lean formalization.
+
+## O02
+
+[Autonomous.lean](ObserverGravity/Autonomous.lean) proves firstMoment,
+secondMoment, intertwine, clockStep, derivativeContact and offLevel
+from explicit endpoint identities. The first derivative argument is
+used to obtain equal trigger compressions. The separate fifthMoment
+lemma assumes zero trigger-axis compression on both branches, free
+intertwining, tensor and involution laws and a cancellable clock
+coefficient. It transports the second column and expands its energy
+matrix elements. Example.ticking instantiates the basic flight
+assumptions on an integer two-state clock.
+
+[ClockBounds.lean](ObserverGravity/ClockBounds.lean) verifies the
+integer revival obstruction, the roots of the three tridiagonal
+determinants (scale 40, quadratic coordinates), and the noDischarge
+kernel argument conditional on saturation, positivity, the leaf block
+being onto and the discharged block intertwining.
+
+The clean Lean 4.19.0 build printed 54 reports. Of the 11 additions,
+fifthMoment, Example.ticking and qubitParity use propext and Quot.sound.
+The other eight report no axioms. The Pauli substitution, instantiation
+on complex Hilbert spaces, matrix exponentials, asymptotic estimates
+and T17 are outside these proofs. See [T15](../theorems/autonomous-reset.md)
+and [T16](../theorems/clock-tradeoff.md).
