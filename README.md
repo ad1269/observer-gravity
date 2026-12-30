@@ -6,13 +6,17 @@ An open research program on quantum information and gravity. The immediate probl
 
 **Status** · Finite examples and conditional arguments. A derivation of general relativity from quantum information remains open. No claim of priority. AI-assisted research, pending independent review.
 
-[Roadmap](ROADMAP.md) · [Progress](PROGRESS.md) · [Current problem](open-problems/P02.md) · [Results](theorems/README.md) · [Session prompt](NEXT.md)
+[Roadmap](ROADMAP.md) · [Progress](PROGRESS.md) · [P02](open-problems/P02.md) · [O01](open-problems/O01.md) · [Results](theorems/README.md) · [Session prompt](NEXT.md)
 
-**Latest result.** [Finite energy recovery](theorems/patch-energy.md)
-has an exact test for overlapping local readers. [Four qubits](models/patch-energy.md)
-show a sharp battery threshold. [An isospectral perturbation](theorems/weak-port.md)
-defeats recovery under exact local conservation. The next step is the
-cost of implementing a recovered generator.
+**Latest results.** [Ising models with identical pressure](theorems/ising-records.md)
+can differ extensively in the energy hidden from local readers.
+[Battery-resolved histories](theorems/operator-history.md) recover the
+interaction graph and dynamics given verified flips. On a
+[transverse-field Ising tree](theorems/orbit-channel.md), every
+exactly conserving contact that omits a site preserves the battery
+energy separately. A four-site cycle evades this. In parallel,
+[the protected phase test](theorems/phase-action.md) shows how one
+temporary memory bit changes the optimal control cost.
 
 ## Objectives
 
@@ -60,6 +64,7 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 python check.py correspondence overlap_gravity
 python check.py patch_energy weak_port
+python check.py ising_echo orbit_channel phase_action
 python check.py
 cd formal-proofs
 lake build

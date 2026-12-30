@@ -1,17 +1,21 @@
 # Next research session
 
 Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md, assumptions/README.md
-and the active open problem. Start at P02a unless the roadmap has moved.
+and the active open problems. Reproduce the current examples with
+`python check.py patch_energy ising_echo orbit_channel phase_action`
+and `cd formal-proofs && lake build`. Inspect the axiom reports.
 
-Reproduce python check.py patch_energy level_budget weak_port and the Lean build.
-Read the P01 proofs and four-site model. Audit the proposed action
-lower bound in open-problems/P02.md, then try to saturate it with
-a continuous local pulse sequence. Compare peak leakage, final error,
-support, control action and time. Include a failure control. Keep the
-original drift out of the additional gate target.
+Work on [P02b](open-problems/P02.md) and [O01c](open-problems/O01.md)
+in parallel. For P02b fix one Bell sign in T09 and compare the record
+span with code-preserving synthesis on the original ports and a
+proper boundary. Audit T13's mixed phase lower bound. For O01c
+test the cost of breaking exact energy conservation on a path. Use
+the T14 square as a control. Seek a size-dependent proof or a sequence
+of explicit protocols. Do not grant a calibrated inversion gate
+without accounting for its support and battery spectrum.
 
-Separate algebraic identities, simulation, conditional proofs and
-kernel-checked results. Check prior work, preserve counterexamples,
-update the ledger and commit a focused change. Leave one concrete
-next test. Do not infer a gravitational boundary law from a finite
-operator reconstruction.
+Keep conditional arguments, numerical checks and Lean results distinct.
+Update the ledger, retained counterexamples and assumptions. Commit
+focused changes and leave the smallest next test. No finite example
+here establishes gravitational response, continuum locality or
+dimension selection.

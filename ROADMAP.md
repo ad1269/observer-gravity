@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. The active scientific task is [P02a](open-problems/P02.md). Parallel formalization may proceed independently.
+Checkboxes refer to the stated evidence only. Work on [P02b](open-problems/P02.md) and [O01c](open-problems/O01.md) in parallel.
 
 ## M0 · Baseline
 
@@ -18,6 +18,11 @@ Checkboxes refer to the stated evidence only. The active scientific task is [P02
   Evidence for P01a–c is limited to the [specified contact class](theorems/patch-energy.md),
   [finite witnesses](models/patch-energy.md) and [defect test](theorems/weak-port.md).
 - [ ] P02 Upgrade mean reconstruction to code-preserving generators, quantify leakage and support.
+  - [x] P02a Match leakage and action exponents for the [four-site phase](theorems/phase-action.md), with and without temporary memory.
+  - [ ] P02b Determine synthesis cost and support on a proper code. Test the disjoint interior obstruction.
+- [x] O01a Separate scalar pressure and patch access. Check the [four-spin witness](formal-proofs/ObserverGravity/Ising.lean) in Lean.
+- [x] O01b Construct [ordered energy records](theorems/operator-history.md) and test [noncommuting dynamics](theorems/orbit-channel.md). Finite, model-dependent results.
+- [ ] O01c Bound the conservation defect needed for a proper patch to exchange energy. Compare paths, trees and cycles.
 - [ ] P03 Formalize the resulting finite generator lemma and its smallest negative control in Lean.
 
 ## M2 · Common geometry

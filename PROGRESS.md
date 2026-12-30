@@ -52,3 +52,47 @@ boundary still misses energy changes by independent interior unitaries.
 A11, physical control, the code and any gravitational interpretation
 remain open. Next [P02a](open-problems/P02.md) tests the least exchange
 action needed to return a parity phase with small peak leakage.
+
+## 2026-12-30 · O01a–b and P02a · Local probes and protected dynamics
+
+**Baseline.** [039ea71](https://github.com/ad1269/observer-gravity/commit/039ea71f8e678e68c8561c4a1d1c2cb623327079).
+Keep A13–15. Add A16 only for inversion from verified sign flips.
+Every note gives its prior work, assumptions and limitations.
+
+**O01.** [T11](theorems/ising-records.md) preserves every uniform-field
+partition function and changes the singleton ambiguity from zero to
+the full spectral diameter. It includes a separate conditional
+error-function limit for the Li et al. pressure series. Common waits
+give no new neutral records. [T12](theorems/operator-history.md)
+instead resolves signed energy transfers between ordered histories.
+A dressed cubic flip requires twelve physical spins and seven energies.
+At the rational rotation, omitting any required spin costs at least
+9/50 average failure. In a commuting model verified flips recover
+the generator and provide an exact echo.
+
+[T14](theorems/orbit-channel.md) gives an orbit-support criterion
+and a reset obstruction for general time-averaged channels. Every
+proper contact on a transverse Ising tree conserves battery energy
+separately. Changing the omitted site does not help. A four-cycle
+defeats the extension to connected graphs. A full-chain edge probe
+requires 2n+1 levels and its ideal level distribution identifies
+all coupling magnitudes in the assumed open-chain family.
+
+**P02a.** [T13](theorems/phase-action.md) establishes matching action
+exponents for the T09 phase. Under a peak amplitude cap ℓ, exchange
+action is Θ(1/ℓ). Total action is Θ(1/ℓ) with one usable neutral bit,
+Θ(1/ℓ²) if memory must also stay within ℓ of blank. Exact final
+restoration, interaction picture, unlimited switching. P02b remains open.
+
+**Evidence.** In a clean staged export, Python 3.12.16 with pinned
+packages completed all 18 scripts. The [index](simulations/) separates
+exact and numerical tests. Lean 4.19.0 built cleanly with all 43
+printed axiom reports inspected. The [new proofs](formal-proofs/)
+cover the four-spin counterexample, discrete energy identities and
+conditional commutator induction. The lattice, channel and action
+theorems are analytic arguments for review.
+
+**Next.** [P02b](open-problems/P02.md) tests synthesis on a proper
+code. [O01c](open-problems/O01.md) tests the summed defect needed for
+energy exchange on long paths. Exact local conservation may be too
+restrictive for the microscopic model. Keep A11 open.
