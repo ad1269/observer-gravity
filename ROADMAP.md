@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. Begin with [P09d.10](open-problems/P09.md) and [R1h/R3h](open-problems/Relational.md). Retain R2d.2 and the loaded-propagation problem in P09d.4. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
+Checkboxes refer to the stated evidence only. Begin with [P09d.11](open-problems/P09.md) and [R1i/R3i](open-problems/Relational.md). Retain R2d.2 and the loaded-propagation problem in P09d.4. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
 
 ## M0 · Baseline
 
@@ -23,7 +23,8 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
 - [x] R1f Bound [local conversion time](theorems/permanent-record.md) with a uniform energy budget and prescribed background.
 - [x] R1g.1 Separate [collective work, a global hard ceiling and strictly supported gates](theorems/charge-crossing.md) under A68.
 - [ ] R1g Price the prepared reference, local capture and battery size together.
-- [ ] R1h Build an internal timed receiver with local evolving couplings, recording its cost and disturbance.
+- [x] R1h Construct an autonomous flux reader for stationary enclosed charge with local magnetic control. Track time, battery, equipment and disturbance (T68).
+- [ ] R1i Use a physical clock and memory to compare energy transfers through a cut. Allow a crossing current and measure the apparatus cost.
 - [x] R3a Test [record transfer by a commutator](theorems/modular-route.md), [pulse limits](theorems/modular-defect.md) and [action cost](theorems/modular-words.md). Finite routing within a supplied factorization.
 - [x] R2a Test [two overlapping clocks](theorems/modular-gluing.md) and derive the [many-copy threshold](theorems/modular-degree.md). Separate marginal compatibility from predictions after writing.
 - [x] R2b Rule out [one global modular clock](theorems/global-clock.md) matching both equal-sign triples at any fixed positive calibration. Exact and finite-window obstructions under A45.
@@ -38,7 +39,8 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
 - [x] R3f Derive the [perfect readout criterion](theorems/permanent-record.md) for arbitrary masks in the distant box.
 - [x] R3g.1 Compare [regular exteriors](theorems/regular-charge.md), [crossings](theorems/charge-crossing.md) and [dimensions](theorems/dimension-wave.md) under A67–69.
 - [ ] R3g Test local collective capture with fixed work.
-- [ ] R3h Test whether a conserved flux supplies the record without an imposed permanence demand. Compare radiative waves and constrained fields.
+- [x] R3h Compare waves and constrained flux. T67 defeats dimension selection with ideal cuts and characterizes incomplete noisy snapshots. T68 prices one coherent implementation.
+- [ ] R3i Compare nested readings of a moving excitation with charge and energy accounting. Vary detector distance, clock rate and delay independently.
 - [x] R4a Bound [dimension inference](theorems/record-dimension.md) from finite transcripts at fixed contact degree. Distinguish deterministic and independently seeded backgrounds.
 - [x] R4b Test a [conditional dimension filter](theorems/wave-vacuum.md) for Gaussian records with two supplied dispersions. The full wave model fails the energy test.
 - [ ] R4 Recover locality and dimension without a preassigned chart.
@@ -88,7 +90,8 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
     - [x] P09d.7 Test the first two [occupied levels](theorems/boundary-load.md) under imposed common scaling. Original trap lost. [Quantum clock](theorems/quantum-load.md) and [equal-energy](theorems/removal-sum.md) failures.
     - [x] P09d.8 Exclude fast local conversion for the [equal-energy counterexample](theorems/permanent-record.md).
     - [x] P09d.9 Match noncommuting sources. Prove [regular conversion](theorems/regular-charge.md) in the stated control class and [failure at a crossing](theorems/charge-crossing.md).
-    - [ ] P09d.10 Separate a constrained charge from a propagating scalar. Test the exterior observable and universal energy coupling independently.
+    - [x] P09d.10 Test the dimension filter and universal sourcing in Abelian models (T67–69). Both implications fail. A conditional conversion bound identifies an extra premise.
+    - [ ] P09d.11 Test energy exchange against a common physical reference, including the carrier, interaction, residual charge and any boundary dressing.
 
 ## M3 · Restricted theorem
 

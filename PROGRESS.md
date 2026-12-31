@@ -465,3 +465,15 @@ backreaction remain open. Alternate with [P09d.4](open-problems/P09.md).
 **Checks.** Clean export with Python 3.12.16. The 72-script suite and the additional dimension_wave check passed, 73 in all. Lean 4.19.0 clean build passed with 312 reports including 20 new finite checks. [Proof limits](formal-proofs/README.md) and [scripts](simulations/README.md). Internal review only. The large-volume and analytic perturbation claims need independent scrutiny. No priority claim.
 
 **Next.** [P09d.10](open-problems/P09.md) and [R1h/R3h](open-problems/Relational.md) ask what changes when a constraint supplies the flux and a finite observer must collect it. A constraint that merely relabels energy assumes the target. Independent spatial curvature and common dynamical propagation remain open.
+
+## 2026-12-31 · P09d.10 and R1h/R3h · What does a Gauss boundary measure?
+
+**Dimension.** [T67](theorems/gauss-record.md) defeats extending T66 to arbitrary linear waves. Enforced Gauss flux gives an exact record at finite field cost for all d ≥ 3. With a mean transverse energy budget an effective resistance gives a necessary and sufficient test for reliable noisy snapshots. One missing link and a growing stack of punctured cuts behave differently.
+
+**Observer.** [T68](theorems/flux-reader.md) gives a time-independent finite clock, hard battery and local magnetic compensation. The scan returns a conserved charge bit with the field on its free trajectory. On a regulated square the joint success probability falls to .27230 in one uncompensated control. There is no hard transient Maxwell work bound. Fresh offsets and persistent calibration errors have different costs.
+
+**Gravity.** [T69](theorems/neutral-energy.md) hides positive energy from every exterior history by a removable interaction. Changing to exchange gives a strip with a complete end history but exponential detection time for a bounded linear force. Conversion against a common standard would force a charge-to-energy ratio if all remainders are sublinear. Ordinary electric charge obstructs that conversion.
+
+**Checks.** Clean export, Python 3.12.16. The 75-script run and the separate neutral_energy check passed, 76 scripts total. Lean 4.19.0 clean build passed with 331 axiom reports including 19 new finite statements. [Proof limits](formal-proofs/README.md) and [calculations](simulations/README.md). Internal review clarified the simulation energy origin and the cost of an initially loaded residual port. Quantum dynamics and asymptotic bounds remain analytic, pending independent review. No priority claim.
+
+**Next.** [P09d.11](open-problems/P09.md) and [R1i/R3i](open-problems/Relational.md) compare imported energy with a local battery transfer using a physical boundary clock. Keep the timing, energy and dimension questions separate.
