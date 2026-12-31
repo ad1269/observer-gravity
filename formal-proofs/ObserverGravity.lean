@@ -39,6 +39,7 @@ import ObserverGravity.HarmonicBinding
 import ObserverGravity.SurfaceReader
 import ObserverGravity.BoundaryLoad
 import ObserverGravity.MatchedLoad
+import ObserverGravity.GaussRecord
 
 namespace ObserverGravity
 

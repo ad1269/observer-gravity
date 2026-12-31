@@ -267,3 +267,7 @@ T51, T52b and T54 have no standalone Lean formalization. See the [result ledger]
 ## T63–65 · Finite estimates
 
 [MatchedLoad](ObserverGravity/MatchedLoad.lean) adds 20 axiom reports. Fifteen use propext and Quot.sound, four use propext alone and one uses neither. Clean total 312. Integer formulas with denominators cleared cover the spectral resolvent bound and cutoff weight, cancellation of a common source, and a local transition bound from projection onto a common exterior reference with finite real amplitudes. A separate example has equal means and disjoint supports. The proofs do not construct the interacting ground states, establish the thermodynamic estimates, implement a controller or prove T66.
+
+## T67 and T69 · Finite identities
+
+[GaussRecord](ObserverGravity/GaussRecord.lean) adds 19 axiom reports. Three use propext alone and sixteen also use Quot.sound. Clean total 331. Integer proofs cover discrete summation by parts and measured charge, the weighted minimum given a potential certificate, the cleared estimator identity, square costs and one-link ambiguity. The finite gap and leakage identities include an explicit three-state example where compression loses a commutator. They do not construct the gauge Hilbert space, derive the statistical or large-box estimates, verify T68 dynamics, or prove the neutral strip and conversion bounds.
