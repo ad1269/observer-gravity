@@ -50,6 +50,11 @@ Each proposed implication should be tested against these cases. A stronger premi
 | A common translation explains every apparatus error | [T33](../theorems/mobile-clock.md) a relative count slope separates the operations on a four-site ring | Includes marker drift. Three sites admit an accidental signed-gap cancellation on the uniform input |
 | Closing the coordinate brackets forces a single speed in the rods | [T34](../theorems/material-reference.md) explicit local completion of interacting scalars at speeds 1 and 2 | Spatial quotient and positive time evolution only. The completion can lose smoothness away from the constraint surface |
 | The same relative clock loop means all backgrounds have a common wavefront | [T34](../theorems/material-reference.md) scalar Born–Infeld plus a free field | The copied-pattern bound concerns linearization about rest |
+| Preserving interaction coincidences enforces one carrier speed | [T35](../theorems/interaction-events.md) both markers record the same collisions while the exchanged echo ratio is 5/4 | Tagged transport and fastest available path differ |
+| A single local decoder requires all copies to follow the same clock loop | [T35](../theorems/interaction-events.md) a phase pattern has quartic error with a quadratic separation | Fixed patch, externally controlled pulses. Independent repetition lowers error further |
+| One mixed echo pair suffices without parity | [T36](../theorems/echo-geometry.md) intervals [−2,2] and [−8,3] agree at 0,1 | Add a third distinct velocity |
+| Any common causal front is Lorentzian | [T36](../theorems/echo-geometry.md) square grid returns at ages 24 and 18 | Three observers test shape independently of equality across carriers |
+| A common cone fixes microscopic propagation | [T37](../theorems/incidence-front.md) distinct link graphs give the same reliable cone but squared frequencies 4 and 3.5 at one momentum | A single changed coupling spoils the comparison. Detuning can even destroy the ellipsoid |
 
 ## Resource bounds
 
