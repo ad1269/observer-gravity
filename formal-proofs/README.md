@@ -205,3 +205,14 @@ with Classical.choice additionally in substitute and two. No custom
 axioms. Matrix logarithms, the general discrimination argument,
 modular transport bounds, entropy and the spin reduction remain
 analytic. Symbolic Python checks have separate status.
+
+### R2b
+
+[GlobalClock](ObserverGravity/GlobalClock.lean) proves the power induction
+given compression, a faithful norm splitting and matching moments, then
+a common functional and an explicit contradiction for opposite bit values.
+The [T42](../theorems/global-clock.md) application derives the inputs
+analytically. The spectral calculation, rate, interpolation, matrix
+certificate and robust estimates are outside Lean. Clean Lean 4.19.0
+build with 179 reports including three new ones. The induction uses
+no axioms. The two consequences use Quot.sound.

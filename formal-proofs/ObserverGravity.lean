@@ -25,6 +25,7 @@ import ObserverGravity.Incidence
 import ObserverGravity.ModularClock
 import ObserverGravity.ModularRoute
 import ObserverGravity.ModularDegree
+import ObserverGravity.GlobalClock
 
 namespace ObserverGravity
 
