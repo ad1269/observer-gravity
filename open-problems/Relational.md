@@ -1,4 +1,4 @@
-# Relational foundations · R1k and R3k
+# Relational foundations · R1l and R3l
 
 **Program.** Can a quantum state and its accessible subalgebras support clocks and spatial transport without assumed spacetime? Start with finite tensor factors. Their identification, allowed comparisons and internal symmetry are substantial inputs. The target omits external geometry and time. Distinguish that target from the supplied generator in the R1b dynamics. Use [A41–57](../assumptions/). R1–R5 refer to this track, separate from the old R00–R04 baseline.
 
@@ -112,9 +112,19 @@ Use the same edge hardware for carriers with different speeds. Can both recover 
 
 **Result.** [T76](../theorems/junction-clock.md) stops a clock on conversion and discriminates two free delays. Its physical time record is reversible. Recoil needs an extra transport mark on the excited head. Five supplied contacts survive on joint events across carriers. Independent origin of time, persistent reset and identification of contacts are still open.
 
-## R1k/R3k · Active · Can the observer identify motion itself?
+## R1k/R3k · Restricted resolution · Can the observer identify motion itself?
 
 1. **Time.** Compare the two internal energies of the moving head at fixed momentum. Build the preparation and final phase comparison into one experiment. Include the phase reference and use one analyzer across inputs. Report joint and conditional accuracy, failures, time window, aliasing and disturbance. Challenge the gap prediction in [T77](../theorems/energy-current.md) with momentum spread, bound branches and a clock whose reference recoils too.
 2. **Space.** Give observers two independently writable and readable record algebras but hide the contact labels. Construct two realizations with identical allowed record histories in which one hop is respectively internal or crosses a boundary. Then add one comparison operation, such as a local reversible tag controlled by one independently addressable memory. Characterize which cuts become identifiable up to relabeling. A protocol that presupposes all edge switches fails this stronger test.
 
 Pair with [P09d.13](P09.md). Test whether the releasing split preserving parity still lets the observer read a separation on one launch. No dimensional selection follows from a one-dimensional regulator.
+
+**Result.** [T79](../theorems/ramsey-motion.md) uses one finite analyzer with supplied pairing and recoil. [T80](../theorems/record-cuts.md) breaks the two-memory ambiguity with one extra binary operation and recovers a ring given addressable reaction inputs. [T81](../theorems/reciprocal-records.md) reconstructs a Lorentzian form on reciprocal scores. [T82](../theorems/collision-kinematics.md) gives a false positive for actual motion.
+
+## R1l/R3l · Active · How can a reference change be physical?
+
+1. **Time.** Replace the logical mode exchange in T79 by interactions that act only when records meet. Track reference depletion, failed preparations and shared phases. Compare bare and loaded clocks with a single apparatus, and bound the accuracy of identifying inverse mode pairs using the measured histories.
+2. **Space.** Find two realizations with the same T81 inter-observer readings, one using internal rotations and one translating a record between independently addressable algebras. Identify a minimal further experiment sensitive to the translation action. In the T80 ring, require the putative translation to shift the independently acquired coincidence records of every species. Challenge the identification by local re-encodings, dark sectors and higher-dimensional graphs.
+3. **Composition.** Compare pooling two streams and keeping both qubits. Test whether one can preserve the scalar comparison law and local correlations under a physical compression with a priced discarded register. A filter with an unrecorded failure branch is insufficient.
+
+Pair with [P09d.14](P09.md). The central issue is whether the same transformation acts on the reference, the traveling excitation and the observed transition probabilities.
