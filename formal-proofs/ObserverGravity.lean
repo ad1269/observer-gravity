@@ -26,6 +26,8 @@ import ObserverGravity.ModularClock
 import ObserverGravity.ModularRoute
 import ObserverGravity.ModularDegree
 import ObserverGravity.GlobalClock
+import ObserverGravity.ClassicalBits
+import ObserverGravity.ClassicalSpectrum
 
 namespace ObserverGravity
 

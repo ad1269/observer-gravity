@@ -216,3 +216,23 @@ analytically. The spectral calculation, rate, interpolation, matrix
 certificate and robust estimates are outside Lean. Clean Lean 4.19.0
 build with 179 reports including three new ones. The induction uses
 no axioms. The two consequences use Quot.sound.
+
+### R2c
+
+* [ClassicalBits](ObserverGravity/ClassicalBits.lean) verifies the
+  bit-count and shifted projectors on joint eigenspaces, the selected
+  branch and dephasing coefficients of [T43](../theorems/classical-clock.md).
+  For [T44](../theorems/classical-history.md) it checks both diagonal
+  marginals after clearing denominators, flag decoding and induction
+  over arbitrary branch sequences given one-step intertwining and closure.
+* [ClassicalSpectrum](ObserverGravity/ClassicalSpectrum.lean) proves that
+  three complete spectral resolutions with the bandwidth in T43 §5
+  have common orthogonal layers and decomposes each energy level.
+  Orthogonal projection onto the stated spans is an explicit input.
+
+Clean Lean 4.19.0 build with 191 reports. Of the 12 new reports, eight
+use no axioms. The diagonal marginal identity and the three spectral
+reports use propext and Quot.sound. No custom axioms. The operator
+inferences from sharp data, moment argument, rate, thermal weights,
+trace-norm bound and quantum realization of the history hypotheses
+remain analytic.
