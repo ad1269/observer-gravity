@@ -1,6 +1,6 @@
 # Results ledger
 
-The register [A01–A40](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
+The register [A01–A44](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
 
 ## T01 · Energy ambiguity (finite, A01–02)
 
@@ -135,3 +135,17 @@ The continuum example is independent of the quantum mechanism.
 
 [Review](../open-problems/P09d3-review.md) · [Next experiment](../open-problems/P09.md).
 The observer operations and the propagation medium have separate constructions.
+
+## T38–T41 · Relational foundations · R1, R3 and R2a
+
+| ID | Result | Evidence |
+|---|---|---|
+| [T38](modular-clock.md) | A41. Conditional modular clock accuracy has a sharp spectral bound, with generic obstruction and noisy variant. The marginal alone is stationary. | Analytic, finite discrimination checks, Lean telescoping and ordered sums |
+| [T39](modular-route.md) | A42. An overlapping commutator cycles qubits. Exact alignment with the total generator selects chiral states. All pairs together miss the orientation. | Analytic, matrix tests, Lean permutations and cubic |
+| [T40](modular-defect.md) | A43. Information bounds a compensated comparison on typical probes. Rare probes can signal. The corrected bracket costs bandwidth to the power 3/2 in the RMS estimate. | Analytic, quadrature and high precision |
+| [T40b](modular-words.md) | A43. Uniformly faithful qubit families have sharp minimum action exponents 1/6 in general and 1/4 with a commuting overlap, for fixed signaling contrast. | Analytic all-word estimate, symbolic series and finite pulse tests |
+| [T41](modular-gluing.md) | A44. Two overlapping triple clocks can lack a joint state despite agreeing on every shared measurement. Opposite orientation repairs existence but fails a reset test. | Analytic and exact symbolic matrices |
+| [T41b](modular-degree.md) | A44. Exact number-of-copies criterion at fixed handed correlation around one common pair. | Analytic spin reduction, finite spectra, Lean rational elimination |
+
+[R2b experiment](../open-problems/Relational.md) · [Internal review](../open-problems/Relational-review.md).
+These results distinguish conditional readings, active gates and genuine histories. No paid autonomous modular clock or independent spatial translation has been derived.
