@@ -239,3 +239,12 @@ Run **python3 check.py releasing ramsey_motion record_cuts reference_cone** at t
 * [ramsey_motion.py](ramsey_motion.py) checks [T79](../theorems/ramsey-motion.md) with two copies, an autonomous finite analyzer, momentum spread, bound eigenvectors and an exact interval sign for a 128-site determinant.
 * [record_cuts.py](record_cuts.py) checks [T80](../theorems/record-cuts.md) with two indistinguishable port models, a binary tag and permuted elementary records using the T78 transition rules.
 * [reference_cone.py](reference_cone.py) checks [T81](../theorems/reciprocal-records.md) and [T82](../theorems/collision-kinematics.md) with algebraic matrices, finite filter cycles, a second reference on T78 and a Galilean continuum control.
+
+### Switching observers
+
+Run **python3 check.py role_exchange local_clock record_transport exchange_loops**.
+
+* [role_exchange.py](role_exchange.py) compares the [T83](../theorems/role-exchange.md) two-rail amplitudes and flux-normalized probabilities. Includes wave packet subtraction, independent principal values and finite matrix checks of the bound poles and moving interaction.
+* [local_clock.py](local_clock.py) computes [T84](../theorems/local-clock.md) contact resolvents, pole overlaps and the timing signal of a shared load with all failed branches.
+* [record_transport.py](record_transport.py) tests [T85](../theorems/record-transport.md) on shuffled carrier slots, full three-site operators, rational commutants in all six calibration orders, a twisted square torus and a two-qubit pooling channel.
+* [exchange_loops.py](exchange_loops.py) enumerates [T86](../theorems/exchange-loops.md) equal-occupation comparisons and exact total variation through eight channels.
