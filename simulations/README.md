@@ -203,3 +203,8 @@ Run **python3 check.py boundary_load deadline quantum_load removal_sum**. No mea
 * [deadline.py](deadline.py) checks [T60](../theorems/deadline.md) with wave covariances, coherent routing, number blocks and a bound-state kernel.
 * [quantum_load.py](quantum_load.py) checks [T61](../theorems/quantum-load.md) with Hermite and Laguerre bases, boundary forces and virial residuals.
 * [removal_sum.py](removal_sum.py) checks [T62](../theorems/removal-sum.md) with displaced Fock cutoffs, seed 62, two-site spectra, weak-coupling scaling, a four-site equal-energy bit and constants for the volume-independent proof.
+
+* [matched_load.py](matched_load.py) checks [T63](../theorems/matched-load.md) with a five-site cutoff, profile matching, endpoint fidelity and constant mixer.
+* [soft_charge.py](soft_charge.py) checks [T64](../theorems/regular-charge.md) and [T65](../theorems/charge-crossing.md) constants, spectral symmetry, crossing, cubic dimension dependence and pointer accounting.
+* [dimension_wave.py](dimension_wave.py) evaluates [T66](../theorems/dimension-wave.md) in dimensions 1–5 and correlated cubical readings in three dimensions.
+* [closed_light.py](closed_light.py) checks [round quotient characters, expansion and a finite record count](../theorems/closed-light.md).
