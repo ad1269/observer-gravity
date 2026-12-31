@@ -293,3 +293,15 @@ No Lean statement proves the autonomous quantum dynamics, detector performance, 
 * T77. Equal scaled energy and momentum, opposite scaled outgoing currents for supplied mirror data.
 
 The dispersion, scattering, visibility as a detector statistic, bound spectrum, locality of the physical marks, stability integral and continuum argument are outside Lean. The opposite-flip repair is checked separately by integer matrices.
+
+## T78–82 · Reference comparisons and motion
+
+[RelationalMotion](ObserverGravity/RelationalMotion.lean) and [FilterMotion](ObserverGravity/FilterMotion.lean) add 35 axiom reports. Five use none, four use propext, 23 use propext and Quot.sound, and three also use Classical.choice. Clean total 405.
+
+* T78. Releasing and parity offset equations plus scaled arithmetic for the surviving mirror channel.
+* T79. Reference subtraction, fixed-projection clock gap, shifted balance and the three-row determinant implication. The physical determinant sign uses Python integer intervals.
+* T80. Intertwining of all operation words and the tag contrast given the spin weights.
+* T81. Integer bilinear batches, calibrated crossed ratios, extension to signed directions, strict negativity after removing the invisible subspace, a passing model and a failing three-standard example. Filter cycle necessity, diagonal identity and flatness given the spectral lower bound.
+* T82. Equal-norm midpoint rigidity, the Galilean identity, cancellation of the energy coefficient and a dispersion reduction for two inferred components.
+
+No formalized operator Schur complement, scattering support, real signature theorem, packet propagation, leakage bound or spacetime derivation. The integer statements use exact data after clearing common denominators where applicable.
