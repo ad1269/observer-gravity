@@ -1,4 +1,4 @@
-# Relational foundations · R1h and R3h
+# Relational foundations · R1i and R3i
 
 **Program.** Can a quantum state and its accessible subalgebras support clocks and spatial transport without assumed spacetime? Start with finite tensor factors. Their identification, allowed comparisons and internal symmetry are substantial inputs. The target omits external geometry and time. Distinguish that target from the supplied generator in the R1b dynamics. Use [A41–57](../assumptions/). R1–R5 refer to this track, separate from the old R00–R04 baseline.
 
@@ -89,6 +89,15 @@ Compare [P09d.9](P09.md) alternatives on the same distant masks. Estimate the re
 
 **Result.** [T64](../theorems/regular-charge.md) controls the total displaced exterior occupation. [T65](../theorems/charge-crossing.md) distinguishes a cheap collective pointer from a global spectral operation and proves a strict support obstruction. [T66](../theorems/dimension-wave.md) prices the static field and derives a conditional dimensional filter. A physical finite receiver has additional costs.
 
-## R1h/R3h · Active · Can a finite observer actually measure the flux?
+## R1h/R3h · Restricted resolution · Can a finite observer actually measure the flux?
 
 Use [P09d.10](P09.md). Start with one plaquette, two matter sites and a compensating boundary. Can gauge-invariant probes at each link transfer the flux sum to a degenerate memory with a finite clock and hard battery while leaving the state close enough for the next reader? Give the time to return a bit. Then remove one link or impose fixed imprecision per reading, and compare cumulative noise to T66's correlated shells. Explain which physical principle would make the entire exterior record necessary. As an independent geometry control, compare the first echoes for the two [closed spaces](../theorems/closed-light.md) at equal clock calibration.
+
+**Result.** [T68](../theorems/flux-reader.md) works with no crossing current and engineered magnetic terms. It has a finite battery but no hard bound on transient bare Maxwell work. [T67](../theorems/gauss-record.md) characterizes incomplete snapshot access. The permanence requirement remains a choice. The independent [closed-light comparison](../theorems/closed-light.md) distinguishes the two first returns at the same radius.
+
+## R1i/R3i · Active · Can an observer record a transfer through its cut?
+
+Pair with [P09d.11](P09.md). Begin with T68's square. Let a carrier cross between the two contacts in a coherent superposition of arrival times. The old phase need no longer commute with free evolution. Specify whether the desired bit is initial charge, final charge or net transfer. A measurement of trajectory can itself destroy interference.
+
+1. **Time.** Build a finite, autonomous two-reading memory. Measure return probability, battery change, clock resolution and disturbance against the freely evolved state for each specified input class. Start with sharp endpoint sectors. Test whether a superposition requires dephasing or an explicit reference.
+2. **Space.** Repeat with two nested cuts and compare their clock readings. Send a neutral excitation as well as a charge. Test distance estimates against an adjustable dwell time or a localized mode as in [T69](../theorems/neutral-energy.md). Distinguish detection delay from propagation. Derive any claimed invariant from the records. The lattice dimension is still supplied.
