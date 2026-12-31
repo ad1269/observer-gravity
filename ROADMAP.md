@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. Begin with [R2b](open-problems/Relational.md). Retain [P09d.4](open-problems/P09.md) as the parallel top-down comparison. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
+Checkboxes refer to the stated evidence only. Begin with [R2c](open-problems/Relational.md). Retain [P09d.4](open-problems/P09.md) as the parallel top-down comparison. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
 
 ## M0 · Baseline
 
@@ -18,7 +18,8 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
 - [ ] R1b Explain sequential records and implementation of a modular step using only physical subsystems.
 - [x] R3a Test [record transfer by a commutator](theorems/modular-route.md), [pulse limits](theorems/modular-defect.md) and [action cost](theorems/modular-words.md). Finite routing within a supplied factorization.
 - [x] R2a Test [two overlapping clocks](theorems/modular-gluing.md) and derive the [many-copy threshold](theorems/modular-degree.md). Separate marginal compatibility from predictions after writing.
-- [ ] R2b Match the overlap responses with the actual global modular action, with independent checks for extra directions.
+- [x] R2b Rule out [one global modular clock](theorems/global-clock.md) matching both equal-sign triples at any fixed positive calibration. Exact and finite-window obstructions under A45.
+- [ ] R2c Retain only classical writes and readouts on the shared pair. Test the same global clock with hidden coherences.
 - [ ] R3b Generate a spatial displacement independent of clock flow on observable records and test both mixed brackets.
 - [ ] R4 Recover locality and dimension without a preassigned chart.
 - [ ] R5 Reproduce the two echo tests of P09d.3 with internal observers and compare loaded responses with P09d.4.

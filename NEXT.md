@@ -1,17 +1,18 @@
 # Next research session
 
-Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md, [A41–44](assumptions/),
-the [relational results and R2b brief](open-problems/Relational.md)
+Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md, [A41–45](assumptions/),
+the [relational results and R2c brief](open-problems/Relational.md)
 and [review](open-problems/Relational-review.md). Run **python check.py modular_**
 and **cd formal-proofs && lake build**. Inspect [proof boundaries](formal-proofs/README.md).
 
-**Does a common state give a common dynamics?** Start with the
-[positive four-qubit extension](theorems/modular-gluing.md) at $h=1$.
-Reset $B$, read $C$, and compare the global modular action with the
-two agreeing triple predictions under one shared positive calibration.
-Use the independent intervention and the finite cycle, not just
-expectations on the original stationary state. Test whether an
-independent displacement survives on the same probes.
+**Are classical records alone inconsistent?** Read [T42](theorems/global-clock.md).
+It rules out exact global agreement for the specified chiral triples
+after a bit reset and two coherent turns. Keep the same state class,
+global modular flow and positive rate. Restrict access to stochastic
+writes of classical bits and their joint readout. Test the sharp
+transfer at the cycle and the full response between transfers.
+Check the operator lift and finite-window constants in T42 afresh.
+The earlier review covers only the results through R2a.
 
 Separate the restricted derivation, microscopic implementation and
 selection. Preserve the distinction between a conditional history

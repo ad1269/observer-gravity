@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [R2b](open-problems/Relational.md) · **Parallel** [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
+**Active** [R2c](open-problems/Relational.md) · **Parallel** [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
 
 ## 2026-12-30 · R00–R02
 
@@ -345,3 +345,30 @@ entropy and spin estimates are analytic. No priority claim.
 **Next.** [R2b](open-problems/Relational.md) compares an actual global
 modular flow with local predictions at a shared pair. Alternate with
 [P09d.4](open-problems/P09.md). Keep P02b, P04b, O02c and R04 visible.
+
+## 2026-12-30 · R2b · Global modular time after a write
+
+**Result.** [T42](theorems/global-clock.md) rules out equality under A44–45.
+The same-sign T41 triples at $h=1$ admit a faithful extension and predict
+identical overlap responses. A global reset and two rotations would force
+unit calibration and make the readout at $2T$ equal to each of two
+distinct outer bits. This works for all feasible $h>0$ even with extra
+finite spectators. With just one triple a product spectator works.
+
+**Stability.** At $h=1$ on four qubits either the mean transfer error
+exceeds $1/25000$ or the mean kick contrast differs by more than
+$10^{-5}$ somewhere in $[0,2\pi/3+3]$. Continuous window, no lower
+bound on eigenvalues. The derivation uses an analytic Fisher information
+gap, symbolic positive matrices and scalar interval estimates. Two
+extensions give different numerical errors at equal rates.
+
+**Verification.** Python 3.12.16 **python check.py** passed 48 scripts,
+including [modular_global.py](simulations/modular_global.py). Rechecked
+the added dimension-dependent interval bounds with **python check.py
+modular_global**. Clean Lean 4.19.0 **lake build** passed 179 axiom
+reports. [Scope](formal-proofs/README.md). No independent review yet.
+
+**Next.** [R2c](open-problems/Relational.md) removes coherent control
+from the observer. The global obstruction leaves physical succession,
+independent displacement and gravitational backreaction open. Retain
+[P09d.4](open-problems/P09.md) for the alternating comparison.

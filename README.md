@@ -17,7 +17,10 @@ orientations and a stationary midpoint with no such global cycle.
 active transport. Even perfect agreement on the shared pair can
 [fail to extend](theorems/modular-gluing.md) to a common state.
 The [many-copy test](theorems/modular-degree.md) quantifies this
-obstruction. Neither autonomous succession nor an independent
+obstruction. Even when the triples share a state, [no global modular
+clock](theorems/global-clock.md) matches both local predictions after
+fresh writes in the equal-sign chiral model.
+Neither autonomous succession nor an independent
 spatial direction follows.
 [Next experiment](open-problems/Relational.md) · [Review](open-problems/Relational-review.md).
 
