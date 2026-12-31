@@ -8,6 +8,10 @@ An open research program on quantum information and gravity. The immediate probl
 
 [Roadmap](ROADMAP.md) · [Progress](PROGRESS.md) · [P02](open-problems/P02.md) · [O01](open-problems/O01.md) · [Results](theorems/README.md) · [Session prompt](NEXT.md)
 
+**A finite reader and a propagating field.** In a [controlled oscillator model](theorems/local-reader.md), preparing a nontrivial redistribution at zero net contact energy in bounded time selects the static binding law. An isolated battery defeats this inference. [Distant detectors](theorems/surface-reader.md) can read charge through one classical statistic if given enough sites and suitable references.
+
+A [single scalar wave](theorems/wave-kinetic.md) retains a vacuum discrepancy even when its kinetic and bond energy respond. [Two waves and a filled fermion band](theorems/paired-wave.md) cancel it exactly and admit a calibrated local clock experiment. **A trapped quantum still adds energy without changing the distant monopole.** [Nested measurement regions](theorems/wave-shell.md) reveal how a field average depends on access. The lattice, dynamics and spectral pairing are supplied. The next test is the trapped quantum.
+
 **From records to a static field.** A [later reader](theorems/route-reader.md)
 can distinguish a real carrier route from a change of schedule. Four
 [mixed echoes](theorems/incidence-load.md) select a common pinned response
