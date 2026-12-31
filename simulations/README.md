@@ -172,3 +172,15 @@ Run **python check.py relational_echo record_brackets record_dimension**. No sam
 * [relational_echo.py](relational_echo.py) checks [T45](../theorems/relational-echo.md) by exact wave and tape arithmetic for connected graphs of 2–5 sites and all legal-cut edges on two lines. Matrix exponentials and the modular identity use absolute tolerance 3e-10. Also checks the earliest coefficient, reflection and matched load controls.
 * [record_brackets.py](record_brackets.py) checks [T46](../theorems/record-brackets.md) on 12 ring and source combinations. Exact signed products, receipt projections and symbolic two-bit diamond ranks.
 * [record_dimension.py](record_dimension.py) checks [T47](../theorems/record-dimension.md) with fixed valence eight, periods 5, 7, 9 and zero to four unwrapped directions. Explicit integer waves, ball counts and an independent-bit comparison at period 8. Displayed logarithms are numerical.
+
+## R1c/R3c and P09d.4–5
+
+Run **python check.py route_reader incidence_load recoil_readout dressed_source record_force relative_beat harmonic_binding**. Deterministic checks, no sampling. Tolerances and limits are given in the linked notes.
+
+* [route_reader.py](route_reader.py) checks [T48](../theorems/route-reader.md) by exact signed products, mixer tests and a 48-state autonomous route.
+* [incidence_load.py](incidence_load.py) checks [T49](../theorems/incidence-load.md) by slot spectroscopy, variational identities, six-direction returns and reverse stress.
+* [recoil_readout.py](recoil_readout.py) checks [T50](../theorems/recoil-readout.md) with a mobile source, two-bit record permutation and clock. Imports contacts from dressed_source.
+* [dressed_source.py](dressed_source.py) checks [T51](../theorems/dressed-source.md) with exact comparison minors and full source sectors on two finite quotients.
+* [record_force.py](record_force.py) checks [T52](../theorems/record-force.md) by diagonalization, mixed energy differences, a three-contact comparison and heat integrals.
+* [relative_beat.py](relative_beat.py) checks [T52b](../theorems/relative-beat.md) by clock overlaps, spin torque, a two-defect solve and bulk quadrature. Imports the ring from record_force.
+* [harmonic_binding.py](harmonic_binding.py) checks [T53](../theorems/harmonic-binding.md) and [T54](../theorems/wave-vacuum.md) by coherent displacement, occupation cutoffs, energy-matched visibility and the vacuum Hessian. The dimension test checks radial integrals with assumed exponents.
