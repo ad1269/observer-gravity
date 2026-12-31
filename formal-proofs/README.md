@@ -244,3 +244,15 @@ remain analytic.
 * [RecordDimension](ObserverGravity/RecordDimension.lean) checks 11 statements including short return, periodic lifting, the deterministic root history, classifier failure and a translating witness. The channel argument and volume exponent in [T47](../theorems/record-dimension.md) are outside Lean.
 
 Clean Lean 4.19.0 build with 220 axiom reports. Of 29 additions six use no axioms. The others use only propext, Quot.sound and Classical.choice in subsets. No custom axioms or proof holes.
+
+## T48–54 · Relative records and static response
+
+Lean 4.19.0, Std, clean build with 252 axiom reports. Of the 32 additions, three are axiom-free and the rest use subsets of propext, Quot.sound and Classical.choice.
+
+* [RouteReader](ObserverGravity/RouteReader.lean), six reports. Two-reader block commutant and the two lag residuals in cleared components. The operational reduction, probabilities and paid runner are external.
+* [IncidenceLoad](ObserverGravity/IncidenceLoad.lean), seven. Cleared integer two-load identity and row rigidity, shared incidence, one-load failure and flat variational minimum. The four experimental comparisons and matrix proof are analytic.
+* [RecoilReadout](ObserverGravity/RecoilReadout.lean), seven. Integer weighted pair variance, equality criterion, reconstruction and a blind example. The quantum measurement and norm bound are analytic.
+* [ClockCharge](ObserverGravity/ClockCharge.lean), five. Calibrated connected increments, interaction contrast, parity cancellation and feedback tuning. Spectral response, resolvents and torque remain analytic.
+* [HarmonicBinding](ObserverGravity/HarmonicBinding.lean), seven. Scalar energy defect, tuning, comparison necessity, square response and the graph product rule. The oscillator ground state, infrared visibility and choice of comparison menu remain analytic.
+
+T51, T52b and T54 have no standalone Lean formalization. See the [result ledger](../theorems/README.md) for the evidence boundaries.
