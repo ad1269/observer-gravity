@@ -36,6 +36,7 @@ import ObserverGravity.IncidenceLoad
 import ObserverGravity.RecoilReadout
 import ObserverGravity.ClockCharge
 import ObserverGravity.HarmonicBinding
+import ObserverGravity.SurfaceReader
 
 namespace ObserverGravity
 

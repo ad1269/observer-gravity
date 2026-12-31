@@ -256,3 +256,6 @@ Lean 4.19.0, Std, clean build with 252 axiom reports. Of the 32 additions, three
 * [HarmonicBinding](ObserverGravity/HarmonicBinding.lean), seven. Scalar energy defect, tuning, comparison necessity, square response and the graph product rule. The oscillator ground state, infrared visibility and choice of comparison menu remain analytic.
 
 T51, T52b and T54 have no standalone Lean formalization. See the [result ledger](../theorems/README.md) for the evidence boundaries.
+## T55, T57, T58 · Finite parts
+
+[SurfaceReader](ObserverGravity/SurfaceReader.lean) adds 15 axiom reports. Two use propext alone, the rest propext and Quot.sound. Clean build total 267. Integer statements include factorization and the sign ambiguity of intensity, equal nonnegative inferred charges on a distinct-binding pair, the squared error budget, graph exterior equality, a conditional preparation-time inequality with denominators cleared, the signed-profile quadratic form and mode sum. The real measurement maps, growth estimates, spectral pairing, ground states and evolution bounds remain analytic. T56 and T58b have no Lean spectral proof.
