@@ -1,6 +1,6 @@
 # Results ledger
 
-The register [A01–A80](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
+The register [A01–A85](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
 
 ## T01 · Energy ambiguity (finite, A01–02)
 
@@ -186,7 +186,12 @@ The observer operations and the propagation medium have separate constructions.
 | [T75](mobile-junction.md) | A78. A mobile head permits one residual charge offset. Triple shells give measurable rigidity and a stability estimate. Two bound branches survive. | Analytic proof, quadrature, finite spectra, Lean offset checks |
 | [T76](junction-clock.md) | A79. Conditional delay record and speed-independent marked contacts on a tree, given a clock and excited head transport. | Delay covariance, finite packets, Lean visibility and paths |
 | [T77](energy-current.md) | A80. Mirror outcomes reverse current at fixed energy and momentum. A further current condition constrains dispersion. | Analytic argument, numerical clock test, Lean scaled arithmetic |
+| [T78](releasing.md) | A81. A releasing split removes finite-range count corrections, preserves a closed mirror channel and leaves exceptional global sectors. | Analytic graph and leakage bounds, finite dynamics, Lean reductions |
+| [T79](ramsey-motion.md) | A82. Three two-copy exchange and recoil comparisons rule out a shared squared dispersion on a finite ring even with arbitrary energy offsets. | Integer interval certificate, finite detector, Lean determinant implication |
+| [T80](record-cuts.md) | A83. Two memories cannot identify a hidden cut. One additional comparator can distinguish crossing ranks. Reaction triples recover a graph under coincidence. | Intertwining proof, algebraic checks, Lean history induction |
+| [T81](reciprocal-records.md) | A84. Composite readings give a one-positive form. Two triangles per test direction diagnose reciprocal quantum filters. | Analytic bound, rational counterexamples, Lean cone theorem |
+| [T82](collision-kinematics.md) | A85. A Galilean model conserves Lorentzian readings. Changing the sum of rest energies constrains the dispersion with further assumptions. | Analytic collision theorem, controls, Lean drift identities |
 | [Comparison](closed-light.md) | Closed Maxwell waves, topology and a proposed electromagnetic coupling. | Independent geometry and arithmetic checks |
 
-[R1k/R3k](../open-problems/Relational.md) · [P09d.13](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
+[R1l/R3l](../open-problems/Relational.md) · [P09d.14](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
 These results distinguish conditional readings, active gates and genuine histories. The engineered dynamics in T45 still needs a physical selection principle. An independent spatial translation remains open.
