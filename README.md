@@ -19,7 +19,10 @@ active transport. Even perfect agreement on the shared pair can
 The [many-copy test](theorems/modular-degree.md) quantifies this
 obstruction. Even when the triples share a state, [no global modular
 clock](theorems/global-clock.md) matches both local predictions after
-fresh writes in the equal-sign chiral model.
+fresh writes in the equal-sign chiral model. [Classical writes alone](theorems/classical-clock.md)
+expose this conflict. If only the initial bit distributions and
+shared histories are prescribed, [one faithful model works](theorems/classical-history.md).
+It fails when the private bits are brought together later.
 Neither autonomous succession nor an independent
 spatial direction follows.
 [Next experiment](open-problems/Relational.md) · [Review](open-problems/Relational-review.md).

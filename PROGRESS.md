@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [R2c](open-problems/Relational.md) · **Parallel** [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
+**Active** [R2d](open-problems/Relational.md) · **Parallel** [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
 
 ## 2026-12-30 · R00–R02
 
@@ -372,3 +372,38 @@ reports. [Scope](formal-proofs/README.md). No independent review yet.
 from the observer. The global obstruction leaves physical succession,
 independent displacement and gravitational backreaction open. Retain
 [P09d.4](open-problems/P09.md) for the alternating comparison.
+
+## 2026-12-30 · R2c and R2d.1 · Which classical records are shared?
+
+**A46.** [T43](theorems/classical-clock.md) excludes both target
+quantum marginals and one global clock even for three classical
+write rules. The proof uses 16 exact probabilities, the initial
+pair data and an irrational timing ratio. It reconstructs a
+correlation, fixes the rate and bounds a hidden coherence. No
+finite shot or timing tolerance has been established.
+
+**A47.** [T44](theorems/classical-history.md) drops full marginal
+tomography. One faithful state reproduces both initial classical
+distributions and every adaptive history on the shared ports.
+Its physical marginal logarithms need not predict those records.
+A later private comparison is stronger. [T44b](theorems/delayed-records.md)
+locates the third bit by a repeated reset, bounds the leading
+error at positive spectral floor and improves the upper construction
+using flag coherence. The liminf bracket at $h=1$ is 28.0119 to
+29.0234 for worst private error divided by minimum allowed eigenvalue.
+An ordinary limit is open.
+
+**Verification.** Python 3.12.16 **python check.py** passed 49
+scripts. [New checks](simulations/modular_classical.py) include
+all 264 rules, two-step controls and four coherent flag examples.
+Lean 4.19.0 **lake build** passed 191 reports. [Scope](formal-proofs/README.md)
+includes joint-bit identities, the three spectral layers and branch
+induction. The measurement and asymptotic arguments are analytic.
+Internal review of the classical witness and diagonal construction,
+no external review or priority claim.
+
+**Next.** [R2d.2](open-problems/Relational.md) varies the floor
+between resonances and adds a priced ready register. The experiment
+still supplies interventions, a parameter and a tensor decomposition.
+Autonomous time, space independent of the clock and universal
+backreaction remain open. Alternate with [P09d.4](open-problems/P09.md).
