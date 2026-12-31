@@ -271,3 +271,15 @@ T51, T52b and T54 have no standalone Lean formalization. See the [result ledger]
 ## T67 and T69 · Finite identities
 
 [GaussRecord](ObserverGravity/GaussRecord.lean) adds 19 axiom reports. Three use propext alone and sixteen also use Quot.sound. Clean total 331. Integer proofs cover discrete summation by parts and measured charge, the weighted minimum given a potential certificate, the cleared estimator identity, square costs and one-link ambiguity. The finite gap and leakage identities include an explicit three-state example where compression loses a commutator. They do not construct the gauge Hilbert space, derive the statistical or large-box estimates, verify T68 dynamics, or prove the neutral strip and conversion bounds.
+
+## T70–74 · Finite transfer and exchange
+
+[Transfer](ObserverGravity/Transfer.lean) adds 20 axiom reports. Seventeen use propext and Quot.sound, one uses propext alone and two use neither. Clean total 351.
+
+* T70. Integer screening, the contact transposition and timing pointer induction, and a binary real tag identity with denominators cleared.
+* T71. Boolean path telescoping, an odd cycle obstruction and an endpoint criterion given reference walks.
+* T72. Entrywise conservation and offsets on connected components with a calibrated port, an error bound along paths, nested accounting under local continuity and a two-battery example.
+* T73. Propagation of integer discrepancy bounds through a binary conversion tree.
+* T74. Common slope from one-step redistributions on finite equally spaced levels, plus exact and approximate elimination of three offsets.
+
+No Lean statement proves the autonomous quantum dynamics, detector performance, determinant or asymptotic arguments, measurable functional equation, scattering theory or threshold law.

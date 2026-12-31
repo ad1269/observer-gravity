@@ -40,6 +40,7 @@ import ObserverGravity.SurfaceReader
 import ObserverGravity.BoundaryLoad
 import ObserverGravity.MatchedLoad
 import ObserverGravity.GaussRecord
+import ObserverGravity.Transfer
 
 namespace ObserverGravity
 
