@@ -114,3 +114,13 @@ No derivation of the number of generators or uniqueness of GR.
 
 [Next test](../open-problems/P09.md) · [Referee log](../open-problems/P09d-review.md).
 A successful mixed response does not establish the full algebra.
+
+## T33–T34 · P09d.2 · Which displacements can be observed?
+
+| ID | Result | Evidence |
+|---|---|---|
+| [T33](mobile-clock.md) | A35. Tunable allocation current, lower bound on mixed error, one relative count detects failure after removing the cyclic origin. | Finite analytic identities, pulses, overlap and quotient matrices, Lean link and recoil proofs |
+| [T34](material-reference.md) | A36–37. Local completion for arbitrary positive rod energy, unequal-speed interacting example, sharp conditional comparison bound and reverse mixed failure. | Classical characteristics, symbolic jets, finite algebra in Lean |
+
+[Review](../open-problems/P09d2-review.md) · [Next experiment](../open-problems/P09.md).
+The continuum example is independent of the quantum mechanism.
