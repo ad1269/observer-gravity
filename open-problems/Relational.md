@@ -67,8 +67,22 @@ At fixed finite gap, use [T52b](../theorems/relative-beat.md) and [T53](../theor
 3. Compare the same experiment allowing an isolated battery to compensate energy. If the visibility premise becomes false, identify a reason the extra energy participates in the response, or retain this counterexample. Coordinate with [P09d.6](P09.md).
 **Result.** [T57](../theorems/local-reader.md) prices a bare label reader with a coupled reserve, and finds an independent battery loophole. [T58](../theorems/paired-wave.md) extends it to a prepared paired wave ground sector. A physical reason for the reserve to couple, independent gain calibration and passive control of stored records remain open.
 
-## R1e/R3e · Active · Which records can a finite observer gather?
+## R1e/R3e · Restricted resolution · Which records can a finite observer gather?
 
 Use the measurements of [T55](../theorems/surface-reader.md) and [T58b](../theorems/wave-shell.md). Hold the total phase reference budget fixed before growing the region. Put a finite clock at the receiver. For two nested sets of accessible sites, bound the advantage at fixed report deadline with local links. Compare a field average with an optimized measurement. Vary the deadline after the access test.
 
 Add a one-way output. Compare escaped identical states with escaped orthogonal states under the same no-return rule. Measure both the source interference and the best record available at each receiver. Keep the complete state and energy budget. A horizon interpretation requires an independent causal model. A static large-distance limit does not supply one. Repeat with the loaded mode of [P09d.7](P09.md).
+
+**Result.** [T60](../theorems/deadline.md) proves deadline and thickness bounds and prices capture with independent taps. A single aligned reference suffices given preparation. The escaped state, even at fixed cost, matters. [T62](../theorems/removal-sum.md) constructs a different receiver using an imposed coherent background.
+
+## R1f/R3f · Restricted resolution · One distant bit or a permanent record?
+
+Take the two T62 sources of equal energy. Does the optimal single-snapshot discrimination probability approach one with enough returning sites? Compare a distributed receiver with a fixed local source operation as in [P09d.8](P09.md). Start with the symmetric outgoing mode of the four-site path. Then grow a three-dimensional annulus and bound correlations before treating regions as independent. Compare the full quantum measurement with number-only readout.
+
+Price the phase background and replace simultaneous swaps by sequential energy-conserving couplings with a hard battery ceiling. Keep the elapsed time, record quality and disturbance separate. For the T60 wave compare with independent weak taps at the same mean work. A no-return link is a channel assumption, not a derivation of a causal horizon.
+
+**Result.** [T62b](../theorems/permanent-record.md) proves a necessary and sufficient site count for perfect discrimination over arbitrary masks in the collection box. An autonomous bounded-energy controller cannot prepare the opposite full branch quickly. The fixed reference preparation and capture model are still assumptions.
+
+## R1g/R3g · Active · Price the field and test charge-matched access
+
+Compare [P09d.9](P09.md) alternatives on the same distant masks. Estimate the residual number after removing the predicted mean. Test a collective coupling to one smooth mode with a hard battery ceiling instead of independent swaps. Explicitly supply any reference state or time-dependent gain, count its cost, and compare with a passive receiver. Keep the energy budget for preparing the branch separate from the work of capturing the record.
