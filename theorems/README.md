@@ -146,6 +146,7 @@ The observer operations and the propagation medium have separate constructions.
 | [T40b](modular-words.md) | A43. Uniformly faithful qubit families have sharp minimum action exponents 1/6 in general and 1/4 with a commuting overlap, for fixed signaling contrast. | Analytic all-word estimate, symbolic series and finite pulse tests |
 | [T41](modular-gluing.md) | A44. Two overlapping triple clocks can lack a joint state despite agreeing on every shared measurement. Opposite orientation repairs existence but fails a reset test. | Analytic and exact symbolic matrices |
 | [T41b](modular-degree.md) | A44. Exact number-of-copies criterion at fixed handed correlation around one common pair. | Analytic spin reduction, finite spectra, Lean rational elimination |
+| [T42](global-clock.md) | A44–45. No faithful extension realizes both chiral marginal clocks on freshly prepared overlap records. The axis-averaged responses have a finite-window discrepancy at h=1. | Analytic, exact matrices, interval estimates and Lean power lifting |
 
-[R2b experiment](../open-problems/Relational.md) · [Internal review](../open-problems/Relational-review.md).
+[R2c experiment](../open-problems/Relational.md) · [Review through R2a](../open-problems/Relational-review.md).
 These results distinguish conditional readings, active gates and genuine histories. No paid autonomous modular clock or independent spatial translation has been derived.
