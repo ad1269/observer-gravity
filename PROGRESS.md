@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [P09d.13](open-problems/P09.md) and [R1k/R3k](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-31
+**Active** [P09d.14](open-problems/P09.md) and [R1l/R3l](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-31
 
 ## 2026-12-30 · R00–R02
 
@@ -501,3 +501,17 @@ backreaction remain open. Alternate with [P09d.4](open-problems/P09.md).
 **Checks.** Python 3.12.16, 81 previous scripts in a clean baseline and three additions in separate runs via **python3 check.py recoil junction_clock contact_marks** (the recoil substring includes a prior control). Independent exponential and Chebyshev propagation agree in printed key rates. Clean Lean 4.19.0 **lake build** passed, 370 axiom reports including 19 new finite statements. [Limits](formal-proofs/README.md) and [calculations](simulations/README.md). Internal review clarified the constituent ambiguity and return conditioning. No priority claim.
 
 **Next.** [P09d.13](open-problems/P09.md) and [R1k/R3k](open-problems/Relational.md) test higher particle sectors, a moving clock and hidden contact labels.
+
+## 2026-12-31 · P09d.13 and R1k/R3k · Which records describe motion?
+
+**Energy.** [T78](theorems/releasing.md) adds the releasing split. The finite-range charge repair works but the A channel retains opposite currents. The occupation graph has $4L+14$ components for $L\ge3$. From a separated B and head the higher-sector probability starts at order eight. On five sites at time one it is .00484538, with state error below $1.2\times10^{-7}$ at particle cutoff six.
+
+**Time.** [T79](theorems/ramsey-motion.md) compares two copies using a finite rail and opposite recoil. A 128-site integer interval certificate excludes a common squared dispersion for the empty head and bound A even with free energy offsets. The ideal detector needs calibrated mode gates and a finite setting register. Its near-perfect transfer is compatible with near-chance discrimination.
+
+**Space.** [T80](theorems/record-cuts.md) hides one versus three crossings from arbitrary endpoint controls. A binary comparator breaks equivalence. Addressable reaction supports recover the ring under a coincidence rule. [T81](theorems/reciprocal-records.md) derives one-positive signature from composite comparisons, tests filter reciprocity with two triangles per direction and finds a classical mixture obstruction for two qubits.
+
+**Convergence.** [T82](theorems/collision-kinematics.md) gives a Galilean quantum scattering model conserving Lorentzian scores. In a continuum, conserved sharp-mode readings of fixed norm, aligned rest, common translation labels and rich open collisions imply a common relativistic dispersion if total rest energy changes. Changing the interaction strength with total label defeats boost covariance even then. The finite device does not realize all these premises.
+
+**Checks.** Python 3.12.16, 84 baseline scripts plus **python3 check.py releasing ramsey_motion record_cuts reference_cone**. Clean Lean 4.19.0 **lake build** passed, 405 axiom reports including 35 new finite statements. [Scope](formal-proofs/README.md) and [simulation index](simulations/README.md). Internal reviews clarified the control register, batch normalization and sharp-mode premise. No priority claim.
+
+**Next.** [P09d.14](open-problems/P09.md) and [R1l/R3l](open-problems/Relational.md) compare actual transition probabilities under a change of quantum reference and test whether internal transformations really transport records.

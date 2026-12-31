@@ -1,13 +1,13 @@
 # Next research session
 
-Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md and [A78–80](assumptions/). Begin with [P09d.13](open-problems/P09.md) and [R1k/R3k](open-problems/Relational.md).
+Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md and [A81–85](assumptions/). Begin with [P09d.14](open-problems/P09.md) and [R1l/R3l](open-problems/Relational.md).
 
-**Can a moving observer identify a displacement and see its own stored energy contribute to inertia?** [T75](theorems/mobile-junction.md) finds a residual scalar assignment. [T76](theorems/junction-clock.md) gives conditional timing and marked contacts. [T77](theorems/energy-current.md) separates energy conservation from the current needed for boosts.
+**Does changing a physical reference preserve what happens in a collision?** [T81](theorems/reciprocal-records.md) gives Lorentzian coordinates on some tables of comparisons. [T82](theorems/collision-kinematics.md) shows when these constrain the free dispersion. A Galilean model can imitate those coordinates when total rest energy is conserved. Even relativistic free bands allow preferred-frame interactions.
 
-1. **Smallest falsifier.** On a short periodic chain add a second A split that releases the head gap. Start with B and a ground head. Compare higher particle sectors against the original dynamics and an unchanged-controller split. Check exact mod-two charges and leakage before projecting. Determine if missing real offsets reappear as nonlocal conserved quantities.
-2. **Moving clock.** Test the squared-gap identity in T77 on wave packets and a bound composite with the same analyzer, including the phase reference. Require the same speed across species and nonvanishing exchange. Matching the quadratic coefficient by fitting each hopping separately is a control.
-3. **Hidden contacts.** Remove the given edge labels. Try a change of subsystem description that reproduces the same joint records with fewer contacts. Specify the least local comparison that breaks the ambiguity without supplying the graph.
+1. **Smallest falsifier.** Compute the two-frame transition probability for the T82 rank-two control with a cutoff on total label. Include the relative flux, matching of final events and reference recoil. Remove the cutoff and test the shape of the form factors and density of states. Use a covariant control.
+2. **Time.** Replace the supplied mode gates in [T79](theorems/ramsey-motion.md) by local comparisons with a finite phase reference. Include failed branches and track what can be read without an external inspection schedule.
+3. **Space.** Use [T80](theorems/record-cuts.md) to test when a symmetry of internal records acts on the recovered contact graph. Check that the measured translation transports every species. Explain any use of a single qubit algebra given the two-register failure in T81.
 
-Run **python3 check.py band_junction recoil junction_clock contact_marks** and **cd formal-proofs && lake build**. See [proof limits](formal-proofs/README.md). Include binding and reference energies, distinguish clocks from exterior records, and keep the translation-invariant and walled experiments separate.
+Run **python3 check.py releasing ramsey_motion record_cuts reference_cone** and **cd formal-proofs && lake build**. Read [proof limits](formal-proofs/README.md). Retest the [T78](theorems/releasing.md) mirror channel and finite-sector bounds before any limit. Do not infer boost covariance, dimension or gravity from the signature alone.
 
-Retain R2d.2, P09d.4, P02b, P04b, O02c and R04. Neither inertia nor time of flight demonstrates gravitational response. Repeat the buried-energy, stress, mixed-bracket and [T59 delay](theorems/boundary-load.md) tests before claiming a dynamical geometry. Update registers and commit.
+Retain R2d.2, P09d.4, P02b, P04b, O02c and R04. Keep the buried-energy, stress, mixed-bracket and [T59 delay](theorems/boundary-load.md) tests. Update all ledgers and commit.
