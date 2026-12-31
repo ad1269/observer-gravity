@@ -1,6 +1,6 @@
-# Relational foundations · R1c and R3c
+# Relational foundations · R1d and R3d
 
-**Program.** Can a quantum state and its accessible subalgebras support clocks and spatial transport without assumed spacetime? Start with finite tensor factors. Their identification, allowed comparisons and internal symmetry are substantial inputs. The target omits external geometry and time. Distinguish that target from the supplied generator in the R1b dynamics. Use [A41–50](../assumptions/). R1–R5 refer to this track, separate from the old R00–R04 baseline.
+**Program.** Can a quantum state and its accessible subalgebras support clocks and spatial transport without assumed spacetime? Start with finite tensor factors. Their identification, allowed comparisons and internal symmetry are substantial inputs. The target omits external geometry and time. Distinguish that target from the supplied generator in the R1b dynamics. Use [A41–57](../assumptions/). R1–R5 refer to this track, separate from the old R00–R04 baseline.
 
 ## R1a, R3a, R2a · Restricted resolutions
 
@@ -48,10 +48,20 @@ At $h=1$ keep A47 in four qubits. Fix the full shared density matrix, initial tr
 * [T46](../theorems/record-brackets.md) separates the shift and clock responses on arrival records. One lag exposes every edge coefficient in the reverse bracket. Fixing all clock readings leaves only scalar data action for words in these clocks.
 * [T47](../theorems/record-dimension.md) gives equal finite transcripts and different global growth powers. Hold the rule fixed across dimensions. Neither a supplied contact graph nor its inferred dimension answers why three large directions persist.
 
-## R1c/R3c · Active · Which order differences are physically observable?
+## R1c/R3c · Restricted resolution · Which order differences are physically observable?
 
 **Smallest test.** Two adjacent clocks at heights 0 or 1. Each observer has a public bit and a private two-state carrier slot. Keep one excitation in the two slots. On the four directed raises use local reversible maps with identical public logs for both paths to 11. Start with the identity versus SWAP example of T46. The unrestricted flat construction and an exact common kernel for arbitrary ready data are already excluded as sources of a nontrivial loop action.
 
 1. First restrict path independence to the public algebra. Can the two orders move a marker at fixed readings while all allowed later exchange experiments agree? Include a local occupation copy into a fresh bit on either side as a control. It should reveal a moved basis marker immediately. Classify the remaining invisible actions when only a specified set of later contacts can be read. Vary one allowed reader at a time.
 2. Distinguish a change of route that is a physical event from a mere change of schedule. If a route needs its own record, count it and incorporate it in the Hamiltonian. Require the same ready cost for both orders, use a conserved excitation and include interaction energy. Repeat the one-lag and both mixed tests on the new generators. Reject success confined to flat states or to a projected intermediate product.
 3. With [P09d.4](P09.md) require an internal comparison under load. Match the initial currents and available joint stress data as well as the energy statistics of T45. Compare two carriers on identical receipts. Distinguish a changed waiting time from a changed inferred distance. Reuse the rule in more than one growth dimension before considering a selection claim.
+
+**Answer under A51.** [T48](../theorems/route-reader.md) gives the two-reader classification, a paid independent route and an obstruction for both clock lags with arbitrary unitary edge data. [T49–51](P09.md) distinguish pinned echoes, moving source records and loaded spectra. A complete dynamical comparison including matched stress, clocks and moving relays is open.
+
+## R1d/R3d · Active · Is the relative comparison physically available?
+
+At fixed finite gap, use [T52b](../theorems/relative-beat.md) and [T53](../theorems/harmonic-binding.md). Begin with two neighboring sites with two alternative source configurations of identical dressed energy. Model the label mixer, its clock, transported charge and battery explicitly. A global off-diagonal matrix element between labels is presently a supplied operation.
+
+1. Construct a finite local Hamiltonian that prepares the two branches and transfers their phase to one readable bit. Compare an exchange of equal contacts with a redistribution that changes their binding. Include source dressing of the apparatus and keep total costs fixed between arms.
+2. At positive gap, bound readout contrast and time with a finite occupation cutoff. State the order of the thermodynamic, gap, mixer and cutoff limits. A nonzero overlap of formal ground states is insufficient for bounded-cost preparation.
+3. Compare the same experiment allowing an isolated battery to compensate energy. If the visibility premise becomes false, identify a reason the extra energy participates in the response, or retain this counterexample. Coordinate with [P09d.6](P09.md).
