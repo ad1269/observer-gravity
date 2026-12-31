@@ -222,3 +222,11 @@ Run **python3 check.py moving_cut nested_clock boundary_counter bounded_exchange
 * [boundary_counter.py](boundary_counter.py) checks [T72](../theorems/boundary-counter.md) on an atom, interacting pair and gauge loop, then reconstructs the clock energy from a phase intervention.
 * [bounded_exchange.py](bounded_exchange.py) checks [T73](../theorems/bounded-exchange.md) by exact integer pairs, reaction minors and restricted clock propagation.
 * [band_junction.py](band_junction.py) checks [T74](../theorems/band-junction.md) by two-channel quadrature, finite collision ranks and independent finite-time evolution up to 44,310 basis states.
+
+## P09d.12 and R1j/R3j
+
+Run **python3 check.py recoil junction_clock contact_marks** from the root. Deterministic, one BLAS thread. The largest clock box has 178,816 states per clock branch and uses sparse matrix-vector products.
+
+* [recoil.py](recoil.py) checks [T75](../theorems/mobile-junction.md) with branch-cut quadrature and relative periodic rings, then tests [T77](../theorems/energy-current.md) on two outgoing configurations and a moving head.
+* [junction_clock.py](junction_clock.py) checks [T76](../theorems/junction-clock.md) by open-box unitary evolution, successful and failed records, joint endpoint selection, visibility, accuracy and clock-off fidelity. Marks are compressed by the exact endpoint isometry. Run **JUNCTION_EXPM=1 python3 check.py junction_clock** for a slower independent exponential propagator.
+* [contact_marks.py](contact_marks.py) checks both repair matrices over integers and modulo two, explicit link memory with and without head transport, and a balanced loop.
