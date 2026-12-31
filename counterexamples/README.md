@@ -99,3 +99,7 @@ A localized ensemble obeying the vacuum relative-entropy upper bound 2πR Ē/(�
 | Exact boundary energy certifies a viable clock | [T61](../theorems/quantum-load.md) permits exponential suppression even without matter | Require a lower bound for a buried gap |
 | Quantum contacts preserve equal-energy charge | [T62](../theorems/removal-sum.md) two couplings to one qubit generate a positive discrepancy at arbitrary depth | Check beyond second order |
 | Equal ground energy suffices for quick coherent conversion | [T62b](../theorems/permanent-record.md) the distant bit forbids local erasure and the full branch takes at least quadratic preparation time | Match both energy and flux and test the converse |
+| Matching energy and all field means eliminates exterior information | [T63](../theorems/matched-load.md) retains an endpoint click difference at second order | Compare reduced states |
+| Mean charge classifies every distant record | [T65](../theorems/charge-crossing.md) compares a middle branch to a superposition at a crossing | Test the distribution or impose the regularity of T64 |
+| Finite cost and a permanent record alone select three dimensions | [T66](../theorems/dimension-wave.md) has a four-dimensional quadratic counterexample at unchanged static law | Explain the dispersion and detector resources |
+| A circulating Maxwell wave of fixed energy and period selects a unique topology | [Order-matched spherical quotients](../theorems/closed-light.md) differ in first return time by a factor of twelve | Measure the first echoes or independent modes |
