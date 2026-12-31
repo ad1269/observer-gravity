@@ -191,3 +191,17 @@ reports use propext and Quot.sound, with the following exceptions.
 EchoCone.echo and Cycle.cancel use only propext. EchoCone.twoPoints
 uses no axioms. EchoCone.stability and Cycle.nonconstant additionally
 use Classical.choice. No new axioms were introduced.
+
+## R1, R3 and R2a · Finite modular calculations
+
+* [ModularClock](ObserverGravity/ModularClock.lean) proves additive telescoping and periodicity of a conditional orbit with invariant sum. Weighted and spectral inequalities on arbitrary integer lists verify the cleared amplitude comparison in [T38](../theorems/modular-clock.md).
+* [ModularRoute](ObserverGravity/ModularRoute.lean) proves swap and cycle identities on arbitrary amplitude functions, intertwining with a spectator and the integer polynomial steps for [T39](../theorems/modular-route.md). The scalar evaluation of the exponential is analytic.
+* [ModularDegree](ObserverGravity/ModularDegree.lean) proves the square slack, rational feasibility elimination, two-copy and limiting inequalities for [T41b](../theorems/modular-degree.md).
+
+Clean Lean 4.19.0 build with 176 reports. Of the 15 new reports,
+involutions, cycle, pulseValue and route use no axioms. telescope
+and periodic use propext. The other nine use propext and Quot.sound,
+with Classical.choice additionally in substitute and two. No custom
+axioms. Matrix logarithms, the general discrimination argument,
+modular transport bounds, entropy and the spin reduction remain
+analytic. Symbolic Python checks have separate status.

@@ -22,6 +22,9 @@ import ObserverGravity.Relational
 import ObserverGravity.EchoCone
 import ObserverGravity.Cycle
 import ObserverGravity.Incidence
+import ObserverGravity.ModularClock
+import ObserverGravity.ModularRoute
+import ObserverGravity.ModularDegree
 
 namespace ObserverGravity
 
