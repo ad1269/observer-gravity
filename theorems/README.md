@@ -1,6 +1,6 @@
 # Results ledger
 
-The register [A01–A77](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
+The register [A01–A80](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
 
 ## T01 · Energy ambiguity (finite, A01–02)
 
@@ -183,7 +183,10 @@ The observer operations and the propagation medium have separate constructions.
 | [T72](boundary-counter.md) | A75. A resonant counter sees net imports, including binding and loop energy. Exact remaining ambiguity with and without a clock kick. | Analytic, 910-state dynamics, finite Lean calibration and balance |
 | [T73](bounded-exchange.md) | A76. Irrational gaps prevent exact finite rigidity. Bounded increments require logarithmically many types for a specified accuracy. | Determinant bound, exact reaction tables, Lean error reduction |
 | [T74](band-junction.md) | A77. Three open conversions fix a common additive scattering charge up to scale while speeds can differ. Near closure, the witness becomes rare. | Scattering proof, packet dynamics, finite Lean slope and offset lemmas |
+| [T75](mobile-junction.md) | A78. A mobile head permits one residual charge offset. Triple shells give measurable rigidity and a stability estimate. Two bound branches survive. | Analytic proof, quadrature, finite spectra, Lean offset checks |
+| [T76](junction-clock.md) | A79. Conditional delay record and speed-independent marked contacts on a tree, given a clock and excited head transport. | Delay covariance, finite packets, Lean visibility and paths |
+| [T77](energy-current.md) | A80. Mirror outcomes reverse current at fixed energy and momentum. A further current condition constrains dispersion. | Analytic argument, numerical clock test, Lean scaled arithmetic |
 | [Comparison](closed-light.md) | Closed Maxwell waves, topology and a proposed electromagnetic coupling. | Independent geometry and arithmetic checks |
 
-[R1j/R3j](../open-problems/Relational.md) · [P09d.12](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
+[R1k/R3k](../open-problems/Relational.md) · [P09d.13](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
 These results distinguish conditional readings, active gates and genuine histories. The engineered dynamics in T45 still needs a physical selection principle. An independent spatial translation remains open.
