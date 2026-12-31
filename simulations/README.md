@@ -230,3 +230,12 @@ Run **python3 check.py recoil junction_clock contact_marks** from the root. Dete
 * [recoil.py](recoil.py) checks [T75](../theorems/mobile-junction.md) with branch-cut quadrature and relative periodic rings, then tests [T77](../theorems/energy-current.md) on two outgoing configurations and a moving head.
 * [junction_clock.py](junction_clock.py) checks [T76](../theorems/junction-clock.md) by open-box unitary evolution, successful and failed records, joint endpoint selection, visibility, accuracy and clock-off fidelity. Marks are compressed by the exact endpoint isometry. Run **JUNCTION_EXPM=1 python3 check.py junction_clock** for a slower independent exponential propagator.
 * [contact_marks.py](contact_marks.py) checks both repair matrices over integers and modulo two, explicit link memory with and without head transport, and a balanced loop.
+
+## P09d.13 and R1k/R3k
+
+Run **python3 check.py releasing ramsey_motion record_cuts reference_cone** at the root. No additional dependencies.
+
+* [releasing.py](releasing.py) checks [T78](../theorems/releasing.md) on count cubes, full hard-core components up to 40,960 states, leakage, a parity mark and a surviving open scattering channel. Imports the free resolvents from recoil.py.
+* [ramsey_motion.py](ramsey_motion.py) checks [T79](../theorems/ramsey-motion.md) with two copies, an autonomous finite analyzer, momentum spread, bound eigenvectors and an exact interval sign for a 128-site determinant.
+* [record_cuts.py](record_cuts.py) checks [T80](../theorems/record-cuts.md) with two indistinguishable port models, a binary tag and permuted elementary records using the T78 transition rules.
+* [reference_cone.py](reference_cone.py) checks [T81](../theorems/reciprocal-records.md) and [T82](../theorems/collision-kinematics.md) with algebraic matrices, finite filter cycles, a second reference on T78 and a Galilean continuum control.
