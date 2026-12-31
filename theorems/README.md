@@ -153,6 +153,14 @@ The observer operations and the propagation medium have separate constructions.
 | [T45](relational-echo.md) | A48. Local reversible histories recover the same echo distance. A cone volume controls the earliest unconditioned stamp. Matched energy distributions can give opposite changes in that coefficient. | Analytic, exact records and loading ratios, finite dynamics, Lean fronts and decoding |
 | [T46](record-brackets.md) | A49. A one-site lag isolates every edge weight in the reverse bracket. Clock words cannot move data independently at identical full readings. | Analytic, signed ring tests and exact diamond ranks, Lean two-clock entry |
 | [T47](record-dimension.md) | A50. At degree eight the local horizon can hide zero to four large directions. Deterministic and independently seeded probes have different thresholds. | Analytic, integer controls, Lean deterministic transcript and sharpness |
+| [T48](route-reader.md) | A51. Two delayed readers classify invisible orders. A separate runner moves a marker. Both lags obstruct clock-generated shifts. | Analytic, exact matrices and Lean block and lag tests |
+| [T49](incidence-load.md) | A52. Four pinned echo comparisons select proportional dilution. One load or the entire first-order test can fail. | Variational proof, slot spectra, Lean row certificates |
+| [T50](recoil-readout.md) | A53. Two arrival records give an exact variance and a bound on frozen anisotropy. | Analytic, mobile charge simulation, Lean weighted identities |
+| [T51](dressed-source.md) | A54. Source excitations split the quadratic bands in every direction despite identical pinned cones. | Analytic Schur bounds, exact minors and finite solves |
+| [T52](record-force.md) | A55. One contact factor predicts attraction and kinetic clock shifts. Matching distant binding fixes a cubic response. | Analytic weak response, diagonalization and Lean scalar tests |
+| [T52b](relative-beat.md) | A55. Relative beats remove a visibility divergence. Saturation defeats the next binding test. | Analytic torque and flux bounds, finite and bulk controls |
+| [T53](harmonic-binding.md) | A56. An equal-energy visibility criterion selects the coupling of all static binding in a harmonic model. | Analytic equivalence, finite truncations, Lean tuning and graph identity |
+| [T54](wave-vacuum.md) | A57. Conditional dimension filter. In the canonical wave model a separated vacuum Hessian obstructs the scalar matching law. | Analytic and numerical controls |
 
-[R1c/R3c and R2d](../open-problems/Relational.md) · [Review through R2a](../open-problems/Relational-review.md).
+[R1d/R3d](../open-problems/Relational.md) · [P09d.6](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
 These results distinguish conditional readings, active gates and genuine histories. The engineered dynamics in T45 still needs a physical selection principle. An independent spatial translation remains open.
