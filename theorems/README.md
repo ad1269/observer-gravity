@@ -1,6 +1,6 @@
 # Results ledger
 
-The register [A01–A72](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
+The register [A01–A77](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
 
 ## T01 · Energy ambiguity (finite, A01–02)
 
@@ -178,7 +178,12 @@ The observer operations and the propagation medium have separate constructions.
 | [T67](gauss-record.md) | A70. Gauss flux passes in every d ≥ 3. Weighted resistance characterizes arbitrarily reliable recovery from one noisy electric snapshot. | Analytic upper bound and converse, network checks, finite Lean identities |
 | [T68](flux-reader.md) | A71. Local flags compensate magnetic evolution during a timed charge scan. Fresh offset noise sets the serial contact cost. | Hamiltonian construction and finite plaquette simulation |
 | [T69](neutral-energy.md) | A72. All exterior histories can miss neutral energy. A coupled strip has exponential detection time. Calibrated conversion would constrain charge per energy. | Analytic bounds and counterexamples, mode tests, finite Lean identities |
+| [T70](moving-cut.md) | A73. Persistent hopping obstructs exact initial records. A shared clock permits two readings with a separate timing cost. | Operator bounds, sparse evolution, finite Lean identities |
+| [T71](nested-clock.md) | A74. Equal timing at unequal distances. Random contact operations recover the tree metric and expose shortest paths on cycles. | Analytic, numerical, Lean parity checks |
+| [T72](boundary-counter.md) | A75. A resonant counter sees net imports, including binding and loop energy. Exact remaining ambiguity with and without a clock kick. | Analytic, 910-state dynamics, finite Lean calibration and balance |
+| [T73](bounded-exchange.md) | A76. Irrational gaps prevent exact finite rigidity. Bounded increments require logarithmically many types for a specified accuracy. | Determinant bound, exact reaction tables, Lean error reduction |
+| [T74](band-junction.md) | A77. Three open conversions fix a common additive scattering charge up to scale while speeds can differ. Near closure, the witness becomes rare. | Scattering proof, packet dynamics, finite Lean slope and offset lemmas |
 | [Comparison](closed-light.md) | Closed Maxwell waves, topology and a proposed electromagnetic coupling. | Independent geometry and arithmetic checks |
 
-[R1i/R3i](../open-problems/Relational.md) · [P09d.11](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
+[R1j/R3j](../open-problems/Relational.md) · [P09d.12](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
 These results distinguish conditional readings, active gates and genuine histories. The engineered dynamics in T45 still needs a physical selection principle. An independent spatial translation remains open.
