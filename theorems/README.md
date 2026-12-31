@@ -171,6 +171,11 @@ The observer operations and the propagation medium have separate constructions.
 | [T61](quantum-load.md) | A64. Ordinary kinetics miss energy. A homogeneous alternative matches boundary energy while suppressing deep clocks. | Analytic, finite basis checks, Lean conditional inequalities |
 | [T62](removal-sum.md) | A65. Noncommuting loads can give a positive removal moment, an equal-energy far signal and a finite deadline test. | Analytic, finite spectra and two-port check, Lean moment bounds |
 | [T62b](permanent-record.md) | A65. Sharp site threshold for perfect equal-energy discrimination. A bounded-energy local controller faces a quadratic time lower bound. | Analytic, no uniform gap assumption |
+| [T63](matched-load.md) | A66. Exactly matched means with distinct exterior statistics on five sites. | Analytic near zero, numerical mixer |
+| [T64](regular-charge.md) | A67. At regular drives the monopole classifies asymptotic exterior states. Two uniform controllers and a quadratic obstruction. | Analytic and finite algebra checks |
+| [T65](charge-crossing.md) | A68. Three sectors at a crossing defeat mean matching. Separate work and support tests. | Analytic, finite illustration |
+| [T66](dimension-wave.md) | A69. Wave dispersion changes which dimensions support a permanent exterior record at finite cost. | Gaussian bounds and heat integrals |
+| [Comparison](closed-light.md) | Closed Maxwell waves, topology and a proposed electromagnetic coupling. | Independent geometry and arithmetic checks |
 
-[R1g/R3g](../open-problems/Relational.md) · [P09d.9](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
+[R1h/R3h](../open-problems/Relational.md) · [P09d.10](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
 These results distinguish conditional readings, active gates and genuine histories. The engineered dynamics in T45 still needs a physical selection principle. An independent spatial translation remains open.
