@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. Begin with [P09d.7](open-problems/P09.md) and [R1e/R3e](open-problems/Relational.md). Retain R2d.2 and the loaded-propagation problem in P09d.4. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
+Checkboxes refer to the stated evidence only. Begin with [P09d.9](open-problems/P09.md) and [R1g/R3g](open-problems/Relational.md). Retain R2d.2 and the loaded-propagation problem in P09d.4. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
 
 ## M0 · Baseline
 
@@ -19,7 +19,9 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
 - [ ] R1b Explain sequential records and implementation of a modular step using only physical subsystems. Derive or select the dynamics and readiness without importing an external evolution parameter.
 - [x] R1c Classify [delayed readers](theorems/route-reader.md) on the two-site diamond under A51.
 - [x] R1d Construct an internal comparison of dressed states using a [finite clock and reserve](theorems/local-reader.md) with calibrated couplings.
-- [ ] R1e Account for shared reference preparation and a report deadline with a one-way output.
+- [x] R1e Bound [deadline and escape effects](theorems/deadline.md) given one prepared reference and synchronized links.
+- [x] R1f Bound [local conversion time](theorems/permanent-record.md) with a uniform energy budget and prescribed background.
+- [ ] R1g Price background and reference preparation and test a hard battery ceiling.
 - [x] R3a Test [record transfer by a commutator](theorems/modular-route.md), [pulse limits](theorems/modular-defect.md) and [action cost](theorems/modular-words.md). Finite routing within a supplied factorization.
 - [x] R2a Test [two overlapping clocks](theorems/modular-gluing.md) and derive the [many-copy threshold](theorems/modular-degree.md). Separate marginal compatibility from predictions after writing.
 - [x] R2b Rule out [one global modular clock](theorems/global-clock.md) matching both equal-sign triples at any fixed positive calibration. Exact and finite-window obstructions under A45.
@@ -30,7 +32,9 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
 - [ ] R3b Generate a spatial displacement independent of clock flow on observable records and test both mixed brackets.
 - [x] R3c Test [a separate carrier](theorems/route-reader.md) on the two-clock diamond with delayed verification. A paid route works. Strong bracket closure fails.
 - [x] R3d Bound [access to dressed alternatives](theorems/local-reader.md) with a coupled reserve and test the bypass exception. [Paired waves](theorems/paired-wave.md) use a supplied ground state.
-- [ ] R3e Reconstruct [surface](theorems/surface-reader.md) and [nested region](theorems/wave-shell.md) records over finite links.
+- [x] R3e Bound [nested record access](theorems/deadline.md) over finite links and test a [quantum source](theorems/removal-sum.md).
+- [x] R3f Derive the [perfect readout criterion](theorems/permanent-record.md) for arbitrary masks in the distant box.
+- [ ] R3g Compare equal-charge clouds and test access by collective capture at fixed work.
 - [x] R4a Bound [dimension inference](theorems/record-dimension.md) from finite transcripts at fixed contact degree. Distinguish deterministic and independently seeded backgrounds.
 - [x] R4b Test a [conditional dimension filter](theorems/wave-vacuum.md) for Gaussian records with two supplied dispersions. The full wave model fails the energy test.
 - [ ] R4 Recover locality and dimension without a preassigned chart.
@@ -77,7 +81,9 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
     - [x] P09d.4a Derive the [two-load criterion](theorems/incidence-load.md) with pinned sources and [local recoil discriminator](theorems/recoil-readout.md). A [responsive medium](theorems/dressed-source.md) fails the common band test.
     - [x] P09d.5 Test [static attraction](theorems/record-force.md), [binding corrections](theorems/relative-beat.md) and [harmonic source selection](theorems/harmonic-binding.md). The [canonical wave control](theorems/wave-vacuum.md) fails at second order.
     - [x] P09d.6 Test separated vacuum energy. [Single-field obstruction](theorems/wave-kinetic.md) and [paired ground-sector cancellation](theorems/paired-wave.md).
-    - [ ] P09d.7 Make the measured energy of an occupied bound mode contribute to the far charge without a species-dependent coefficient.
+    - [x] P09d.7 Test the first two [occupied levels](theorems/boundary-load.md) under imposed common scaling. Original trap lost. [Quantum clock](theorems/quantum-load.md) and [equal-energy](theorems/removal-sum.md) failures.
+    - [x] P09d.8 Exclude fast local conversion for the [equal-energy counterexample](theorems/permanent-record.md).
+    - [ ] P09d.9 Match energy and charge for distinct noncommuting sources. Does local conversion return?
 
 ## M3 · Restricted theorem
 

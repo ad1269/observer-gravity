@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [P09d.6](open-problems/P09.md) and [R1d/R3d](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
+**Active** [P09d.9](open-problems/P09.md) and [R1g/R3g](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-31
 
 ## 2026-12-30 · R00–R02
 
@@ -437,3 +437,21 @@ backreaction remain open. Alternate with [P09d.4](open-problems/P09.md).
 **Evidence.** Clean export, Python 3.12.16 with pinned packages, **python3 check.py** passed all 65 scripts. Lean 4.19.0 **lake build** passed, 267 axiom reports including 15 additions in [SurfaceReader](formal-proofs/ObserverGravity/SurfaceReader.lean). No proof holes or new axioms. Spectral, dynamical and long-range arguments remain analytic. Internal cross-checks only. No claim of priority.
 
 **Next.** [P09d.7](open-problems/P09.md) uses the localized mode as the first falsifier of gravitational universality. [R1e/R3e](open-problems/Relational.md) prices a deadline, shared references and nested access with a one-way output. The bare-gap and bypass-battery counterexamples remain active.
+
+## 2026-12-31 · P09d.7 and R1e/R3e · Can a distant record resolve equal energies?
+
+**Static source.** The T58 trap fails after relaxation. [T59](theorems/boundary-load.md) changes the matter gap and counts both occupation increments under a supplied degree-two scaling. For contact 5 the costs are .958363 and .878136. Both far ratios agree with unity within one part per million on axis at radius 512. A probe wire with supplied flat lengths misses half the relativistic logarithmic delay.
+
+**Quantum source.** [T61](theorems/quantum-load.md) finds ordinary field kinetic energy omitted by the boundary and exponential suppression of interior clock response in a homogeneous alternative. In [T62](theorems/removal-sum.md) a coherent boundary avoids collapse but adds a positive removal moment to the charge. Two incompatible qubit projectors give a cubic leading defect at fixed volume and a separate strictly positive lower bound uniform in cubic box size at stiffness 40. A four-site calculation gives a .001872 probability difference at matched energy.
+
+**Access.** [T60](theorems/deadline.md) bounds arbitrary single-copy measurements on thin wave slabs and the price of one-bit access before a deadline with independent taps. An extra trapped T58 quantum is exponentially hard to detect. T62 instead uses a coherent background and a number-only receiver. Neither derivation supplies autonomous timing, a horizon or a dimension selection principle.
+
+**Checks.** Python 3.12.16, pinned environment, clean export, **python3 check.py** passed all 69 scripts. Lean 4.19.0 **lake build** passed with 292 axiom reports including 25 additions. See [formal scope](formal-proofs/README.md) and [simulation index](simulations/README.md). Internal review only. Operator proofs and large-volume bounds remain analytic. No claim of priority.
+
+**Next.** [P09d.8](open-problems/P09.md) and [R1f/R3f](open-problems/Relational.md) ask whether the finite distant distinction grows into perfect discrimination and rules out any local coherent comparison. Count the supplied boundary field and battery. Keep the universal quantum source and the spatial metric open.
+
+## 2026-12-31 · P09d.8 and R1f/R3f · A permanent equal-energy distinction
+
+**Analytic extension.** [T62b](theorems/permanent-record.md) conditions on a smooth far reading whose energy cost is smaller than the soft frequency scale. A one-sided variational bound gives perfect single-copy discrimination precisely when the mask count divided by radius squared diverges for the T62 pair. A projection onto nearly empty relative modes proves necessity. The proof includes the unit drive without assuming a differentiable bulk energy. A smooth-mode propagation estimate gives a separate lower bound quadratic in box radius on bounded-energy local conversion time. No extra simulation or Lean verification is claimed for this extension.
+
+**Next.** [P09d.9](open-problems/P09.md) and [R1g/R3g](open-problems/Relational.md) match both charge and energy before testing local coherence. Price the prepared field and collective capture. Universality and autonomous measurement remain unresolved.
