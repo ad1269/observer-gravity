@@ -28,6 +28,9 @@ import ObserverGravity.ModularDegree
 import ObserverGravity.GlobalClock
 import ObserverGravity.ClassicalBits
 import ObserverGravity.ClassicalSpectrum
+import ObserverGravity.RelationalEcho
+import ObserverGravity.RecordDimension
+import ObserverGravity.RecordLag
 
 namespace ObserverGravity
 

@@ -236,3 +236,11 @@ reports use propext and Quot.sound. No custom axioms. The operator
 inferences from sharp data, moment argument, rate, thermal weights,
 trace-norm bound and quantum realization of the history hypotheses
 remain analytic.
+
+## R1b, R3b and R4a · T45–47
+
+* [RelationalEcho](ObserverGravity/RelationalEcho.lean) checks 13 statements on reversible scalar updates, first hits, shortest-path multiplicities modulo a supplied modulus, the Boolean repair, relays and clock differences. A rooted layer certificate is input. Path reversal and certificate construction, register allocation, legal-cut transport, unitary dynamics and the loading calculation in [T45](../theorems/relational-echo.md) are analytic.
+* [RecordLag](ObserverGravity/RecordLag.lean) checks five statements on the signed two-clock products, the full finite reverse entry and its scaling by an integer. The reduction to two clocks on any graph is the height argument of [T46](../theorems/record-brackets.md).
+* [RecordDimension](ObserverGravity/RecordDimension.lean) checks 11 statements including short return, periodic lifting, the deterministic root history, classifier failure and a translating witness. The channel argument and volume exponent in [T47](../theorems/record-dimension.md) are outside Lean.
+
+Clean Lean 4.19.0 build with 220 axiom reports. Of 29 additions six use no axioms. The others use only propext, Quot.sound and Classical.choice in subsets. No custom axioms or proof holes.
