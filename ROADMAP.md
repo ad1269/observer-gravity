@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. Begin with [P09d.9](open-problems/P09.md) and [R1g/R3g](open-problems/Relational.md). Retain R2d.2 and the loaded-propagation problem in P09d.4. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
+Checkboxes refer to the stated evidence only. Begin with [P09d.10](open-problems/P09.md) and [R1h/R3h](open-problems/Relational.md). Retain R2d.2 and the loaded-propagation problem in P09d.4. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
 
 ## M0 · Baseline
 
@@ -21,7 +21,9 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
 - [x] R1d Construct an internal comparison of dressed states using a [finite clock and reserve](theorems/local-reader.md) with calibrated couplings.
 - [x] R1e Bound [deadline and escape effects](theorems/deadline.md) given one prepared reference and synchronized links.
 - [x] R1f Bound [local conversion time](theorems/permanent-record.md) with a uniform energy budget and prescribed background.
-- [ ] R1g Price background and reference preparation and test a hard battery ceiling.
+- [x] R1g.1 Separate [collective work, a global hard ceiling and strictly supported gates](theorems/charge-crossing.md) under A68.
+- [ ] R1g Price the prepared reference, local capture and battery size together.
+- [ ] R1h Build an internal timed receiver with local evolving couplings, recording its cost and disturbance.
 - [x] R3a Test [record transfer by a commutator](theorems/modular-route.md), [pulse limits](theorems/modular-defect.md) and [action cost](theorems/modular-words.md). Finite routing within a supplied factorization.
 - [x] R2a Test [two overlapping clocks](theorems/modular-gluing.md) and derive the [many-copy threshold](theorems/modular-degree.md). Separate marginal compatibility from predictions after writing.
 - [x] R2b Rule out [one global modular clock](theorems/global-clock.md) matching both equal-sign triples at any fixed positive calibration. Exact and finite-window obstructions under A45.
@@ -34,7 +36,9 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
 - [x] R3d Bound [access to dressed alternatives](theorems/local-reader.md) with a coupled reserve and test the bypass exception. [Paired waves](theorems/paired-wave.md) use a supplied ground state.
 - [x] R3e Bound [nested record access](theorems/deadline.md) over finite links and test a [quantum source](theorems/removal-sum.md).
 - [x] R3f Derive the [perfect readout criterion](theorems/permanent-record.md) for arbitrary masks in the distant box.
-- [ ] R3g Compare equal-charge clouds and test access by collective capture at fixed work.
+- [x] R3g.1 Compare [regular exteriors](theorems/regular-charge.md), [crossings](theorems/charge-crossing.md) and [dimensions](theorems/dimension-wave.md) under A67–69.
+- [ ] R3g Test local collective capture with fixed work.
+- [ ] R3h Test whether a conserved flux supplies the record without an imposed permanence demand. Compare radiative waves and constrained fields.
 - [x] R4a Bound [dimension inference](theorems/record-dimension.md) from finite transcripts at fixed contact degree. Distinguish deterministic and independently seeded backgrounds.
 - [x] R4b Test a [conditional dimension filter](theorems/wave-vacuum.md) for Gaussian records with two supplied dispersions. The full wave model fails the energy test.
 - [ ] R4 Recover locality and dimension without a preassigned chart.
@@ -83,7 +87,8 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
     - [x] P09d.6 Test separated vacuum energy. [Single-field obstruction](theorems/wave-kinetic.md) and [paired ground-sector cancellation](theorems/paired-wave.md).
     - [x] P09d.7 Test the first two [occupied levels](theorems/boundary-load.md) under imposed common scaling. Original trap lost. [Quantum clock](theorems/quantum-load.md) and [equal-energy](theorems/removal-sum.md) failures.
     - [x] P09d.8 Exclude fast local conversion for the [equal-energy counterexample](theorems/permanent-record.md).
-    - [ ] P09d.9 Match energy and charge for distinct noncommuting sources. Does local conversion return?
+    - [x] P09d.9 Match noncommuting sources. Prove [regular conversion](theorems/regular-charge.md) in the stated control class and [failure at a crossing](theorems/charge-crossing.md).
+    - [ ] P09d.10 Separate a constrained charge from a propagating scalar. Test the exterior observable and universal energy coupling independently.
 
 ## M3 · Restricted theorem
 
