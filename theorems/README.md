@@ -1,6 +1,6 @@
 # Results ledger
 
-The register [A01–A44](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
+The register [A01–A72](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
 
 ## T01 · Energy ambiguity (finite, A01–02)
 
@@ -175,7 +175,10 @@ The observer operations and the propagation medium have separate constructions.
 | [T64](regular-charge.md) | A67. At regular drives the monopole classifies asymptotic exterior states. Two uniform controllers and a quadratic obstruction. | Analytic and finite algebra checks |
 | [T65](charge-crossing.md) | A68. Three sectors at a crossing defeat mean matching. Separate work and support tests. | Analytic, finite illustration |
 | [T66](dimension-wave.md) | A69. Wave dispersion changes which dimensions support a permanent exterior record at finite cost. | Gaussian bounds and heat integrals |
+| [T67](gauss-record.md) | A70. Gauss flux passes in every d ≥ 3. Weighted resistance characterizes arbitrarily reliable recovery from one noisy electric snapshot. | Analytic upper bound and converse, network checks, finite Lean identities |
+| [T68](flux-reader.md) | A71. Local flags compensate magnetic evolution during a timed charge scan. Fresh offset noise sets the serial contact cost. | Hamiltonian construction and finite plaquette simulation |
+| [T69](neutral-energy.md) | A72. All exterior histories can miss neutral energy. A coupled strip has exponential detection time. Calibrated conversion would constrain charge per energy. | Analytic bounds and counterexamples, mode tests, finite Lean identities |
 | [Comparison](closed-light.md) | Closed Maxwell waves, topology and a proposed electromagnetic coupling. | Independent geometry and arithmetic checks |
 
-[R1h/R3h](../open-problems/Relational.md) · [P09d.10](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
+[R1i/R3i](../open-problems/Relational.md) · [P09d.11](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
 These results distinguish conditional readings, active gates and genuine histories. The engineered dynamics in T45 still needs a physical selection principle. An independent spatial translation remains open.
