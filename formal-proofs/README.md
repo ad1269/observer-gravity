@@ -149,3 +149,26 @@ Clean Lean 4.19.0 build with 119 printed axiom reports. All 14 added
 reports use propext and Quot.sound. Complex norms, slot normalization,
 nonlinear remainders, limits, clock synthesis and terminal readout
 remain outside these proofs.
+
+## P09d.2 · Transfer and relative comparisons
+
+* [Mobile.lean](ObserverGravity/Mobile.lean) proves the two-column
+  commutator of twice each link rate, ready transport and mixed
+  response, the four-cell stencil, and a sum of squares on every
+  nonempty finite path with zero exterior link sums.
+  **chainBound** uses four times the spacing times each flip residual.
+  The link variable is the sum of its two rates' profile values,
+  twice the average. [T33](../theorems/mobile-clock.md) restores units.
+* [Relational.lean](ObserverGravity/Relational.lean) proves the
+  four-site zero-momentum recoil polynomial and lower bound.
+  For [T34](../theorems/material-reference.md), **entries**, **common**
+  and **gap** use the four transverse comparisons to bound a two-by-two
+  discriminant. **sharp** and **split** check saturation and the failure
+  of axis probes alone. All use integer units. The continuum reduction,
+  response as an observable, spectrum interpretation, complex
+  operators and estimates for real coefficients are analytic.
+
+Clean Lean 4.19.0 build. Of 138 axiom reports, the 12 new Mobile
+and first two Relational reports use propext and Quot.sound.
+The three comparison implications additionally use Classical.choice.
+The two concrete comparison examples use no axioms.

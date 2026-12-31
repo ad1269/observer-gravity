@@ -17,6 +17,8 @@ import ObserverGravity.Tensor
 import ObserverGravity.WaveCharge
 import ObserverGravity.Reference
 import ObserverGravity.Slot
+import ObserverGravity.Mobile
+import ObserverGravity.Relational
 
 namespace ObserverGravity
 
