@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [P09d.12](open-problems/P09.md) and [R1j/R3j](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-31
+**Active** [P09d.13](open-problems/P09.md) and [R1k/R3k](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-31
 
 ## 2026-12-30 · R00–R02
 
@@ -489,3 +489,15 @@ backreaction remain open. Alternate with [P09d.4](open-problems/P09.md).
 **Checks.** Clean exports on Python 3.12.16. The 76 previous simulations and the five new scripts passed in separate runs. Lean 4.19.0 clean build gives 351 reports, including 20 new finite reductions. [Proof limits](formal-proofs/README.md) and [calculation index](simulations/README.md). Internal review only. No priority claim.
 
 **Next.** [P09d.12](open-problems/P09.md) and [R1j/R3j](open-problems/Relational.md) replace the prescribed setting by a dynamical junction and give the observer its own timing and energy budget.
+
+## 2026-12-31 · P09d.12 and R1j/R3j · A moving observer at a collision
+
+**Prior and change.** [T74](theorems/band-junction.md) used a pinned switch. [T75](theorems/mobile-junction.md) puts all three orientations in one mobile device and pays for a changing head. Three-body redistribution classifies bounded additive charges on free scattering blocks and admits a stability estimate. The constituent assignment retains particle count minus head excitation. The two external poles bind to the head. Adding a releasing split kills the real offset for a restricted local operator class and retains parity, but opens higher sectors.
+
+**Time and space.** [T76](theorems/junction-clock.md) stops a two-level clock on a genuine conversion. In one finite packet pair its delay accuracy is .90211 conditional on .33875 yield. Also requiring five certified link marks gives .90696 conditional on .11806 yield with a separately optimized analyzer. The fixed C analyzer gets .90233 of split labels correct on C but .35680 on A in matched boxes. Omit excited head transport and the record can fail. Coherent inputs narrower in energy than the clock splitting give no asymptotic phase visibility. The timing origin, edge hardware and inspection window are resources.
+
+**Gravity.** [T77](theorems/energy-current.md) finds mirror outputs separated in energy current by $11\sqrt3/8$ at equal energy and zero momentum. Imposing conservation of that current under rich continuum collisions recovers a common relativistic dispersion under additional assumptions. The clock gap fails the associated inertia test in the original device. No implication for gravitational response has been established.
+
+**Checks.** Python 3.12.16, 81 previous scripts in a clean baseline and three additions in separate runs via **python3 check.py recoil junction_clock contact_marks** (the recoil substring includes a prior control). Independent exponential and Chebyshev propagation agree in printed key rates. Clean Lean 4.19.0 **lake build** passed, 370 axiom reports including 19 new finite statements. [Limits](formal-proofs/README.md) and [calculations](simulations/README.md). Internal review clarified the constituent ambiguity and return conditioning. No priority claim.
+
+**Next.** [P09d.13](open-problems/P09.md) and [R1k/R3k](open-problems/Relational.md) test higher particle sectors, a moving clock and hidden contact labels.

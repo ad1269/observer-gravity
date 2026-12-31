@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. Begin with [P09d.12](open-problems/P09.md) and [R1j/R3j](open-problems/Relational.md). Retain R2d.2 and the loaded-propagation problem in P09d.4. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
+Checkboxes refer to the stated evidence only. Begin with [P09d.13](open-problems/P09.md) and [R1k/R3k](open-problems/Relational.md). Retain R2d.2 and the loaded-propagation problem in P09d.4. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
 
 ## M0 · Baseline
 
@@ -25,7 +25,8 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
 - [ ] R1g Price the prepared reference, local capture and battery size together.
 - [x] R1h Construct an autonomous flux reader for stationary enclosed charge with local magnetic control. Track time, battery, equipment and disturbance (T68).
 - [x] R1i Resolve two readings on a programmed crossing, bound independent hopping and measure neutral transfers at one resonant port (T70, T72).
-- [ ] R1j Detach the clock from the transfer schedule. Read an independently scattered packet with a finite apparatus and price interference.
+- [x] R1j [T76](theorems/junction-clock.md) Stop a finite clock on conversion, test two prepared delays and quantify disturbance and failures.
+- [ ] R1k Compare a moving clock at two internal energies with the same analyzer. Price the phase reference and record lifetime.
 - [x] R3a Test [record transfer by a commutator](theorems/modular-route.md), [pulse limits](theorems/modular-defect.md) and [action cost](theorems/modular-words.md). Finite routing within a supplied factorization.
 - [x] R2a Test [two overlapping clocks](theorems/modular-gluing.md) and derive the [many-copy threshold](theorems/modular-degree.md). Separate marginal compatibility from predictions after writing.
 - [x] R2b Rule out [one global modular clock](theorems/global-clock.md) matching both equal-sign triples at any fixed positive calibration. Exact and finite-window obstructions under A45.
@@ -42,7 +43,8 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
 - [ ] R3g Test local collective capture with fixed work.
 - [x] R3h Compare waves and constrained flux. T67 defeats dimension selection with ideal cuts and characterizes incomplete noisy snapshots. T68 prices one coherent implementation.
 - [x] R3i Exhibit identical nested timing at different separations and recover contact distance with extra operations (T71).
-- [ ] R3j Compare the contact count from multiple carriers on a shared junction with internal conversion. Test which marks are physically common.
+- [x] R3j [T76](theorems/junction-clock.md) Certify shared marked tree contacts across reversible splitting and expose the cycle obstruction.
+- [ ] R3k Infer which operations cross a cut using only independently accessible record algebras. Test relabeling a contact as an internal level.
 - [x] R4a Bound [dimension inference](theorems/record-dimension.md) from finite transcripts at fixed contact degree. Distinguish deterministic and independently seeded backgrounds.
 - [x] R4b Test a [conditional dimension filter](theorems/wave-vacuum.md) for Gaussian records with two supplied dispersions. The full wave model fails the energy test.
 - [ ] R4 Recover locality and dimension without a preassigned chart.
@@ -95,7 +97,8 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
     - [x] P09d.9 Match noncommuting sources. Prove [regular conversion](theorems/regular-charge.md) in the stated control class and [failure at a crossing](theorems/charge-crossing.md).
     - [x] P09d.10 Test the dimension filter and universal sourcing in Abelian models (T67–69). Both implications fail. A conditional conversion bound identifies an extra premise.
     - [x] P09d.11 Measure imports through a calibrated port and classify conserved scalar gains in finite conversions and three scattering settings (T72–74). A static boundary energy fails in the meter model.
-    - [ ] P09d.12 Replace switch choices by a dynamical junction. Include hidden controller charges and energy in bound states. Test a finite observer independently of the scattering classification.
+    - [x] P09d.12 [T75–77](theorems/mobile-junction.md) Classify mobile scattering charges in the closed blocks, find bound energies, test the finite clock and falsify the boost hypothesis.
+    - [ ] P09d.13 Test a second split that releases controller energy. Bound leakage and compare inertial, clock and energy-current responses without separate fits.
 
 ## M3 · Restricted theorem
 
