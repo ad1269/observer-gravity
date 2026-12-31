@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. Begin with [P09d](open-problems/P09.md). Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
+Checkboxes refer to the stated evidence only. Begin with [P09d.2](open-problems/P09.md). Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
 
 ## M0 · Baseline
 
@@ -43,6 +43,8 @@ Checkboxes refer to the stated evidence only. Begin with [P09d](open-problems/P0
   - [x] P09c Derive necessary boundary and speed identities under A26 and A29 through quadratic order. Check [detectors](theorems/retarded.md), [weak closure](theorems/wave-charge.md), a standard completion and the limits of the result.
   - [ ] P09d Generate a compensating spatial response from independent clock and displacement operations. Test the [mixed bracket](theorems/mixed-shift.md) on common dressed records, leakage and the number of observable generators.
 
+    - [x] P09d.1 Produce stress cancellation on [prepared records](theorems/slot-reference.md), bound leakage, test two varying legs and [read the loop](theorems/reader-history.md). Restricted positive result and failure on the full apparatus.
+    - [ ] P09d.2 Give the clock access to reference transport. Compare its commutator with a displacement on the reference itself. Test independence of commands and additional generators.
 
 ## M3 · Restricted theorem
 

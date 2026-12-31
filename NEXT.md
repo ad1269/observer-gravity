@@ -1,26 +1,25 @@
 # Next research session
 
 Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md, the
-[assumptions](assumptions/) and [P09d](open-problems/P09.md).
-Read the [referee and decision log](open-problems/P09-review.md).
-Run **python check.py retarded wave_charge band_shift mixed_shift pair_leakage**
-and **cd formal-proofs && lake build**. Inspect the axiom reports and
-[formal boundaries](formal-proofs/README.md).
+[assumptions](assumptions/) and [P09d.2](open-problems/P09.md).
+Check the [internal review](open-problems/P09d-review.md).
+Run **python check.py port_count slot_reference reader_history loop_signal**
+and **cd formal-proofs && lake build**. Inspect the axiom reports
+and [formal boundaries](formal-proofs/README.md).
 
-**Start bottom-up.** Reverse the uniform leg as in [T29](theorems/mixed-shift.md).
-Try to supply the stress term on one dressed one-dimensional reader.
-Measure both actions on the same records and price the temporal window.
-An exact uniform energy eigenband with regular shifts cannot pass as
-a local normal constraint. Preserve that failure as a control.
+**Begin with the reference.** In [T31](theorems/slot-reference.md)
+every local clock commutes with each allocation X, yet a displacement
+changes X. The mixed response works on prepared packets at a high
+[leakage cost](theorems/reference-bound.md). Its [terminal readout](theorems/reader-history.md)
+does not make the full algebra close.
 
-**Return top-down** once the microscopic action is explicit. Test
-two varying smearings and extra modes. [T27](theorems/wave-charge.md)
-is a conditional necessary test. The number of constraints, isolated
-tensor sector and continuum vacuum are inputs. Never use its conclusion
-as the test data.
+Try one clock term that transports the allocation, derived independently
+of the target bracket. On three adjacent links test the reference and
+the matter in the same experiment. Stop early if any observable
+commuting with both clocks still detects the predicted displacement.
+Keep the spectator gap and wrong contact law as negative controls.
 
-Use a fresh referee for the derivation and a separate regression pass
-for the report. Record hypotheses, observable, falsifier, revisions
-and next author decision. Keep [P04b](open-problems/P04.md),
-[O02c](open-problems/O02.md) and [P02b](open-problems/P02.md) open.
-Update ledgers and commit focused results.
+Use a fresh referee and an independent regression check. Preserve
+the boundary between charged records, physical evolution and gauge
+constraints. Update the ledgers and commit focused changes. P02b,
+P04b, O02c and R04 remain open.

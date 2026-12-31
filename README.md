@@ -8,7 +8,16 @@ An open research program on quantum information and gravity. The immediate probl
 
 [Roadmap](ROADMAP.md) · [Progress](PROGRESS.md) · [P02](open-problems/P02.md) · [O01](open-problems/O01.md) · [Results](theorems/README.md) · [Session prompt](NEXT.md)
 
-**Latest results.** [Retarded forces](theorems/retarded.md) allow
+**Latest experiment.** A [one-dimensional quantum reference](theorems/slot-reference.md)
+moves memory slots between neighbors. With a fixed contact budget it
+supplies the missing stress on mobile packets. A [finite clock and
+pointer](theorems/reader-history.md) can read the difference. The
+[leakage bound](theorems/reference-bound.md) explains why the
+intermediate reference motion matters. The full displacement still
+fails on the apparatus. [Next test](open-problems/P09.md) ·
+[Internal review](open-problems/P09d-review.md).
+
+**Continuum result.** [Retarded forces](theorems/retarded.md) allow
 different tensor and matter speeds for prescribed sources. With
 dynamical matter, [weak constraint closure](theorems/wave-charge.md)
 requires equal boundary charge per unit energy and a shared vacuum
@@ -19,8 +28,7 @@ awaits external review.
 **Microscopic test.** A [lattice current](theorems/band-shift.md)
 can mimic a translation at long wavelengths. [Reversing the mixed
 bracket](theorems/mixed-shift.md) measures the missing stress.
-The [next experiment](open-problems/P09.md) seeks its cancellation
-on the same quantum records. [Research and review log](open-problems/P09-review.md).
+[Research and review log](open-problems/P09-review.md).
 
 **Cost geometry.** [Minimum time to read a bit](theorems/observation-cost.md)
 gives a path metric under a shared interaction budget. Time reversal
@@ -92,6 +100,7 @@ python check.py autonomous_clock clock_tradeoff tapered_mode
 python check.py observation_cost cost_curvature
 python check.py shift_gain energy_copy charge_motion constraint_gain
 python check.py retarded wave_charge band_shift mixed_shift pair_leakage
+python check.py port_count slot_reference reader_history loop_signal
 python check.py
 cd formal-proofs
 lake build

@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [P09d](open-problems/P09.md) · **Parallel** P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
+**Active** [P09d.2](open-problems/P09.md) · **Parallel** P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
 
 ## 2026-12-30 · R00–R02
 
@@ -231,3 +231,31 @@ revisions](open-problems/P09-review.md). No external peer review.
 **Decision.** Switch to [P09d](open-problems/P09.md) on one
 microscopic dressed reader. Look for the missing term without assuming
 metric variables. Retain P04b, O02c, P02b and R04.
+
+## 2026-12-30 · P09d.1 · Can a reference supply the stress?
+
+**Prior.** [35b0377](https://github.com/ad1269/observer-gravity/commit/35b03775a28e7ee439ca53f252e2df18fb062ce9)
+found the missing stress when the uniform clock and the mobile
+band share eigenstates. Allow intermediate reference motion.
+
+**Outcome.** [T30](theorems/reference-bound.md) gives a sharp
+leakage bound. [T31](theorems/slot-reference.md) obtains the missing
+coefficient from finite memory allocation with a fixed contact
+budget. In one dimension the mixed response passes on bulk packets
+and coherent sums. The two varying clock rates reproduce the walker
+part of a displacement but cannot move the reference. A fixed gap
+spoils the action estimate. [T32](theorems/reader-history.md)
+constructs a finite autonomous terminal meter. The large coherent
+amplification result is analytic and has very expensive scaling.
+
+**Checks.** Following [internal review and a numerical correction](open-problems/P09d-review.md),
+all 36 scripts passed **python check.py** in a clean staged code
+export with Python 3.12.16 and pinned dependencies. Lean 4.19.0
+**lake build** passed cleanly with 119 axiom reports inspected.
+[Fourteen new proofs](formal-proofs/) cover finite inequalities,
+a witness and local response identities. Continuum and controller
+bounds remain analytic. No external review.
+
+**Next.** [P09d.2](open-problems/P09.md) tests clock operations
+that transport the reference itself. Keep P02b, P04b, O02c and R04
+open.
