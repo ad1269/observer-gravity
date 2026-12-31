@@ -212,3 +212,13 @@ Run **python3 check.py boundary_load deadline quantum_load removal_sum**. No mea
 * [gauss_record.py](gauss_record.py) tests [T67](../theorems/gauss-record.md) on square and cubic cuts, mixed precision networks and dimension controls.
 * [flux_reader.py](flux_reader.py) evolves the joint [T68](../theorems/flux-reader.md) scan with a finite clock, battery, matter, field and memory. Controls include a missing link and uncompensated magnetic response.
 * [neutral_energy.py](neutral_energy.py) checks [T69](../theorems/neutral-energy.md) on a displaced field, a coupled strip, twin oscillators, resonant probes and residual port costs.
+
+## P01d, P09d.11 and R1i/R3i
+
+Run **python3 check.py moving_cut nested_clock boundary_counter bounded_exchange band_junction**. All five scripts are deterministic.
+
+* [moving_cut.py](moving_cut.py) checks [T70](../theorems/moving-cut.md) on a moving charge, timing registers and magnetic control.
+* [nested_clock.py](nested_clock.py) checks [T71](../theorems/nested-clock.md) on two wires, precession, hidden switches, cycle interference and trial counts.
+* [boundary_counter.py](boundary_counter.py) checks [T72](../theorems/boundary-counter.md) on an atom, interacting pair and gauge loop, then reconstructs the clock energy from a phase intervention.
+* [bounded_exchange.py](bounded_exchange.py) checks [T73](../theorems/bounded-exchange.md) by exact integer pairs, reaction minors and restricted clock propagation.
+* [band_junction.py](band_junction.py) checks [T74](../theorems/band-junction.md) by two-channel quadrature, finite collision ranks and independent finite-time evolution up to 44,310 basis states.
