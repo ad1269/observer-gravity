@@ -8,7 +8,20 @@ An open research program on quantum information and gravity. The immediate probl
 
 [Roadmap](ROADMAP.md) · [Progress](PROGRESS.md) · [P02](open-problems/P02.md) · [O01](open-problems/O01.md) · [Results](theorems/README.md) · [Session prompt](NEXT.md)
 
-**Latest results.** [Observers can agree on every interaction](theorems/interaction-events.md)
+**Relational foundations.** A static quantum state can give [readable
+conditional clock records](theorems/modular-clock.md). In a
+[three-qubit example](theorems/modular-route.md), overlapping modular
+generators can route an entire qubit. The same pair data allow both
+orientations and a stationary midpoint with no such global cycle.
+[Signaling bounds](theorems/modular-words.md) quantify the cost of
+active transport. Even perfect agreement on the shared pair can
+[fail to extend](theorems/modular-gluing.md) to a common state.
+The [many-copy test](theorems/modular-degree.md) quantifies this
+obstruction. Neither autonomous succession nor an independent
+spatial direction follows.
+[Next experiment](open-problems/Relational.md) · [Review](open-problems/Relational-review.md).
+
+**Propagation.** [Observers can agree on every interaction](theorems/interaction-events.md)
 while different carriers propagate at different speeds. In a homogeneous
 convex model, [two extra echo tests](theorems/echo-geometry.md) select
 one Lorentzian causal cone. A [quantum contact Hamiltonian](theorems/incidence-front.md)
@@ -120,6 +133,7 @@ python check.py retarded wave_charge band_shift mixed_shift pair_leakage
 python check.py port_count slot_reference reader_history loop_signal
 python check.py mobile_clock material_reference
 python check.py interaction_events order_copies echo_geometry incidence_front
+python check.py modular_
 python check.py
 cd formal-proofs
 lake build

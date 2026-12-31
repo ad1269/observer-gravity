@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. Begin with [P09d.4](open-problems/P09.md). Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
+Checkboxes refer to the stated evidence only. Begin with [R2b](open-problems/Relational.md). Retain [P09d.4](open-problems/P09.md) as the parallel top-down comparison. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
 
 ## M0 · Baseline
 
@@ -9,6 +9,19 @@ Checkboxes refer to the stated evidence only. Begin with [P09d.4](open-problems/
 - [x] R02 Specify Lean statements for energy recovery and disjoint reconstruction.
 - [x] R03 Verify Lean build and axiom reports on a clean checkout.
 - [ ] R04 Review earlier chapter gaps and independently reproduce the transport coefficient argument.
+
+## Relational foundations · Bottom-up comparison for M2–M5
+
+R1–R5 here are relational milestones. The older zero-padded R00–R04 entries above remain baseline IDs.
+
+- [x] R1a Bound [conditional modular clock readings](theorems/modular-clock.md) from a stationary state. Exact and noisy results with specified readouts.
+- [ ] R1b Explain sequential records and implementation of a modular step using only physical subsystems.
+- [x] R3a Test [record transfer by a commutator](theorems/modular-route.md), [pulse limits](theorems/modular-defect.md) and [action cost](theorems/modular-words.md). Finite routing within a supplied factorization.
+- [x] R2a Test [two overlapping clocks](theorems/modular-gluing.md) and derive the [many-copy threshold](theorems/modular-degree.md). Separate marginal compatibility from predictions after writing.
+- [ ] R2b Match the overlap responses with the actual global modular action, with independent checks for extra directions.
+- [ ] R3b Generate a spatial displacement independent of clock flow on observable records and test both mixed brackets.
+- [ ] R4 Recover locality and dimension without a preassigned chart.
+- [ ] R5 Reproduce the two echo tests of P09d.3 with internal observers and compare loaded responses with P09d.4.
 
 ## M1 · Energy and admissibility
 

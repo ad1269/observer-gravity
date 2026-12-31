@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [P09d.4](open-problems/P09.md) · **Parallel** P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
+**Active** [R2b](open-problems/Relational.md) · **Parallel** [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
 
 ## 2026-12-30 · R00–R02
 
@@ -315,3 +315,33 @@ Continuum and operator estimates remain analytic.
 a single physical load, including interaction energy and recoil.
 Keep the bounded-energy mobile copy and reverse mixed tests, P02b,
 P04b, O02c and R04 open.
+
+## 2026-12-30 · R1a, R3a and R2a · Conditional clocks and record transport
+
+**Prior.** [274f17c](https://github.com/ad1269/observer-gravity/commit/274f17c8010a7886bcd80bf022e15361dd6abc00)
+supplied a graph and time. Start instead with finite factors and
+a static state. [A41–44](assumptions/) distinguish readable correlations
+from access to active operations.
+
+**Results.** [T38](theorems/modular-clock.md) gives a sharp bound on
+predicting a uniform tick when the records' own average generates
+their orbit. [T39](theorems/modular-route.md) gives a three-qubit
+route and opposite global flows at identical pair data. In the
+aligned example the commutator and the total generator are dependent.
+[T40](theorems/modular-defect.md) bounds typical compensated signals
+and tests rare writes. [T40b](theorems/modular-words.md) gives sharp
+qubit action exponents at a uniform spectral floor.
+[T41](theorems/modular-gluing.md) and [T41b](theorems/modular-degree.md)
+derive finite overlap thresholds. Reversing orientation can restore
+a state while breaking agreement after a write. No physical time
+unit, independent spatial direction, autonomy or gravity derived.
+
+**Verification.** Clean Python 3.12.16 export with pinned packages,
+**python check.py** passed all 47 scripts. Lean 4.19.0 **lake build**
+passed with 176 axiom reports including 15 new ones. [Proof scope](formal-proofs/)
+and [review](open-problems/Relational-review.md). The operator,
+entropy and spin estimates are analytic. No priority claim.
+
+**Next.** [R2b](open-problems/Relational.md) compares an actual global
+modular flow with local predictions at a shared pair. Alternate with
+[P09d.4](open-problems/P09.md). Keep P02b, P04b, O02c and R04 visible.
