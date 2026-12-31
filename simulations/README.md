@@ -140,3 +140,15 @@ Run **python check.py mobile_clock material_reference**. Both are deterministic.
   by exact differentiation in SymPy, including the energy expansion
   through degree six. The scalar turning point uses SciPy with an error
   function residual below $10^{-11}$. No quantum continuum limit.
+
+## P09d.3 · Events, echoes and fronts
+
+Run **python check.py interaction_events order_copies echo_geometry incidence_front**.
+These are deterministic. For parameters, analytic error estimates and
+measurement costs see [T35](../theorems/interaction-events.md),
+[T36](../theorems/echo-geometry.md) and [T37](../theorems/incidence-front.md).
+
+* [interaction_events.py](interaction_events.py) routes all four classical inputs in both speed settings on 73 half-cells. Exact gate permutations and phase exponents, reversal, coincidences and return factors.
+* [order_copies.py](order_copies.py) checks the four patterns, two orders, three allocations and pulse lengths from 1/16 to 1/128. Compares double-precision decoder errors with a reduced-state Helstrom bound. Subtraction at tiny errors limits relative accuracy.
+* [echo_geometry.py](echo_geometry.py) checks 2,401 interval pairs and a square-grid relay with exact arithmetic. Floating computations include a 27-ray Gram spectrum and sampled polytope defects. The latter are lower bounds on worst error.
+* [incidence_front.py](incidence_front.py) checks the interacting weighted count, dispersion controls, detuned routes and three-dimensional translated packet overlaps for 16, 32 and 64 time units. The largest periodic side is 280. These finite checks do not establish an infinite-volume bound.
