@@ -152,3 +152,13 @@ measurement costs see [T35](../theorems/interaction-events.md),
 * [order_copies.py](order_copies.py) checks the four patterns, two orders, three allocations and pulse lengths from 1/16 to 1/128. Compares double-precision decoder errors with a reduced-state Helstrom bound. Subtraction at tiny errors limits relative accuracy.
 * [echo_geometry.py](echo_geometry.py) checks 2,401 interval pairs and a square-grid relay with exact arithmetic. Floating computations include a 27-ray Gram spectrum and sampled polytope defects. The latter are lower bounds on worst error.
 * [incidence_front.py](incidence_front.py) checks the interacting weighted count, dispersion controls, detuned routes and three-dimensional translated packet overlaps for 16, 32 and 64 time units. The largest periodic side is 280. These finite checks do not establish an infinite-volume bound.
+
+## R1, R3 and R2a · Modular records
+
+Run **python check.py modular_** from the repository root.
+
+* [modular_clock.py](modular_clock.py) checks [T38](../theorems/modular-clock.md) with dual discrimination certificates, winding lists, mixed records and perturbed pure ensembles (seed 41581). Steps 1, 3, 10, 100 and 2 to 16 labels as listed in the script.
+* [modular_route.py](modular_route.py) diagonalizes [T39](../theorems/modular-route.md) and checks the endpoint action, conditional readings, entropy controls and small pulse loops. It also checks both [T40b](../theorems/modular-words.md) families at four values of the coupling, including exact symbolic Taylor coefficients and a numerical six-pulse gate.
+* [modular_defect.py](modular_defect.py) tests [T40](../theorems/modular-defect.md) with random faithful states (seed 1977), resolvent and modular quadrature, a Markov product and rare sectors. High precision for analytic expressions in the tail. Finite matrix tolerances and integration cutoffs are in T40 §5.
+* [modular_gluing.py](modular_gluing.py) checks [T41](../theorems/modular-gluing.md) by exact four-qubit SymPy projectors, partial traces, overlap responses and feasibility polynomials. The six spectra are numerical controls.
+* [modular_degree.py](modular_degree.py) tests [T41b](../theorems/modular-degree.md) in the symmetric outer spin representation for seven copy counts through 32. Also checks the consistent mixture for arbitrary count via its one-outer marginal. Double precision checks use tolerance $2\times10^{-10}$ for identities. The analytic proof of necessity includes lower spins.
