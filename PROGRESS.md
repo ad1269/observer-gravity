@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [P09d.9](open-problems/P09.md) and [R1g/R3g](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-31
+**Active** [P09d.12](open-problems/P09.md) and [R1j/R3j](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-31
 
 ## 2026-12-30 · R00–R02
 
@@ -477,3 +477,15 @@ backreaction remain open. Alternate with [P09d.4](open-problems/P09.md).
 **Checks.** Clean export, Python 3.12.16. The 75-script run and the separate neutral_energy check passed, 76 scripts total. Lean 4.19.0 clean build passed with 331 axiom reports including 19 new finite statements. [Proof limits](formal-proofs/README.md) and [calculations](simulations/README.md). Internal review clarified the simulation energy origin and the cost of an initially loaded residual port. Quantum dynamics and asymptotic bounds remain analytic, pending independent review. No priority claim.
 
 **Next.** [P09d.11](open-problems/P09.md) and [R1i/R3i](open-problems/Relational.md) compare imported energy with a local battery transfer using a physical boundary clock. Keep the timing, energy and dimension questions separate.
+
+## 2026-12-31 · P01d, P09d.11 and R1i/R3i · What crosses a cut?
+
+**Time and distance.** [T70](theorems/moving-cut.md) bounds initial readout with independent hopping and constructs exact endpoint records under a common finite clock. Reading a coherent crossing slot costs interference. [T71](theorems/nested-clock.md) gives identical times at distances four and eight, a one-bit tree protocol with quadratic trial count for exact recovery, and a controlled interference test for cycles.
+
+**Energy.** [T72](theorems/boundary-counter.md) distinguishes imports from internal spending with one meter, including a neutral loop and a bound pair. On the full path code with J=1 the passive ambiguity is seven. A clock phase intervention leaves five. [T73](theorems/bounded-exchange.md) gives a finite irrational-gap obstruction and matching logarithmic order for the number of bounded-size exchange types at fixed accuracy.
+
+**Convergence.** [T74](theorems/band-junction.md) replaces the tuned merger ladder with continuous bands. Virtual transitions redistribute pair energy. Three open conversion settings fix the only common additive scalar up to normalization, with unequal maximum speeds possible. The predicted splitting probability .2485440172 agrees with .2485440169 in a 44,310-dimensional finite packet check. This result concerns scattering sectors and presumes a common observable across switch settings. It supplies no gravitational source for stored energy.
+
+**Checks.** Clean exports on Python 3.12.16. The 76 previous simulations and the five new scripts passed in separate runs. Lean 4.19.0 clean build gives 351 reports, including 20 new finite reductions. [Proof limits](formal-proofs/README.md) and [calculation index](simulations/README.md). Internal review only. No priority claim.
+
+**Next.** [P09d.12](open-problems/P09.md) and [R1j/R3j](open-problems/Relational.md) replace the prescribed setting by a dynamical junction and give the observer its own timing and energy budget.

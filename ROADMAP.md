@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. Begin with [P09d.11](open-problems/P09.md) and [R1i/R3i](open-problems/Relational.md). Retain R2d.2 and the loaded-propagation problem in P09d.4. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
+Checkboxes refer to the stated evidence only. Begin with [P09d.12](open-problems/P09.md) and [R1j/R3j](open-problems/Relational.md). Retain R2d.2 and the loaded-propagation problem in P09d.4. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
 
 ## M0 · Baseline
 
@@ -24,7 +24,8 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
 - [x] R1g.1 Separate [collective work, a global hard ceiling and strictly supported gates](theorems/charge-crossing.md) under A68.
 - [ ] R1g Price the prepared reference, local capture and battery size together.
 - [x] R1h Construct an autonomous flux reader for stationary enclosed charge with local magnetic control. Track time, battery, equipment and disturbance (T68).
-- [ ] R1i Use a physical clock and memory to compare energy transfers through a cut. Allow a crossing current and measure the apparatus cost.
+- [x] R1i Resolve two readings on a programmed crossing, bound independent hopping and measure neutral transfers at one resonant port (T70, T72).
+- [ ] R1j Detach the clock from the transfer schedule. Read an independently scattered packet with a finite apparatus and price interference.
 - [x] R3a Test [record transfer by a commutator](theorems/modular-route.md), [pulse limits](theorems/modular-defect.md) and [action cost](theorems/modular-words.md). Finite routing within a supplied factorization.
 - [x] R2a Test [two overlapping clocks](theorems/modular-gluing.md) and derive the [many-copy threshold](theorems/modular-degree.md). Separate marginal compatibility from predictions after writing.
 - [x] R2b Rule out [one global modular clock](theorems/global-clock.md) matching both equal-sign triples at any fixed positive calibration. Exact and finite-window obstructions under A45.
@@ -40,7 +41,8 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
 - [x] R3g.1 Compare [regular exteriors](theorems/regular-charge.md), [crossings](theorems/charge-crossing.md) and [dimensions](theorems/dimension-wave.md) under A67–69.
 - [ ] R3g Test local collective capture with fixed work.
 - [x] R3h Compare waves and constrained flux. T67 defeats dimension selection with ideal cuts and characterizes incomplete noisy snapshots. T68 prices one coherent implementation.
-- [ ] R3i Compare nested readings of a moving excitation with charge and energy accounting. Vary detector distance, clock rate and delay independently.
+- [x] R3i Exhibit identical nested timing at different separations and recover contact distance with extra operations (T71).
+- [ ] R3j Compare the contact count from multiple carriers on a shared junction with internal conversion. Test which marks are physically common.
 - [x] R4a Bound [dimension inference](theorems/record-dimension.md) from finite transcripts at fixed contact degree. Distinguish deterministic and independently seeded backgrounds.
 - [x] R4b Test a [conditional dimension filter](theorems/wave-vacuum.md) for Gaussian records with two supplied dispersions. The full wave model fails the energy test.
 - [ ] R4 Recover locality and dimension without a preassigned chart.
@@ -53,6 +55,7 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
 - [x] P01c Prove or refute a sufficient extension condition. Remove each requirement separately and retain witnesses.
   Evidence for P01a–c is limited to the [specified contact class](theorems/patch-energy.md),
   [finite witnesses](models/patch-energy.md) and [defect test](theorems/weak-port.md).
+- [x] P01d Determine hidden energy before and after a clock intervention in the [two-cell transfer model](theorems/boundary-counter.md). Other access models remain open.
 - [ ] P02 Upgrade mean reconstruction to code-preserving generators, quantify leakage and support.
   - [x] P02a Match leakage and action exponents for the [four-site phase](theorems/phase-action.md), with and without temporary memory.
   - [ ] P02b Determine synthesis cost and support on a proper code. Test the disjoint interior obstruction.
@@ -91,7 +94,8 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
     - [x] P09d.8 Exclude fast local conversion for the [equal-energy counterexample](theorems/permanent-record.md).
     - [x] P09d.9 Match noncommuting sources. Prove [regular conversion](theorems/regular-charge.md) in the stated control class and [failure at a crossing](theorems/charge-crossing.md).
     - [x] P09d.10 Test the dimension filter and universal sourcing in Abelian models (T67–69). Both implications fail. A conditional conversion bound identifies an extra premise.
-    - [ ] P09d.11 Test energy exchange against a common physical reference, including the carrier, interaction, residual charge and any boundary dressing.
+    - [x] P09d.11 Measure imports through a calibrated port and classify conserved scalar gains in finite conversions and three scattering settings (T72–74). A static boundary energy fails in the meter model.
+    - [ ] P09d.12 Replace switch choices by a dynamical junction. Include hidden controller charges and energy in bound states. Test a finite observer independently of the scattering classification.
 
 ## M3 · Restricted theorem
 

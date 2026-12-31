@@ -8,9 +8,13 @@ An open research program on quantum information and gravity. The immediate probl
 
 [Roadmap](ROADMAP.md) · [Progress](PROGRESS.md) · [P02](open-problems/P02.md) · [O01](open-problems/O01.md) · [Results](theorems/README.md) · [Session prompt](NEXT.md)
 
+**Which quantity can all three carriers exchange?** In a [local quantum junction](theorems/band-junction.md) each carrier can split into the other two. When all three processes have available outgoing energies, every common additive scalar conserved in those scattering tests is proportional to energy. The three maximum speeds may still differ. [Finite exchanges](theorems/bounded-exchange.md) show how an irrational gap can retain an ambiguity and what it costs to reduce it.
+
+**Can a boundary observer measure it?** A [finite counter](theorems/boundary-counter.md) distinguishes spending a battery inside from importing the same energy. It misses the initial balance. A [moving charge](theorems/moving-cut.md) separates the order of events from their duration. [Two clocks](theorems/nested-clock.md) can give identical readings on paths of four and eight contacts. One travelling bit distinguishes the paths given access to their contacts. The [next experiment](NEXT.md) puts the junction controller and the observer under the same energy accounting.
+
 **Does a Gauss constraint select three dimensions?** [A complete electric cut](theorems/gauss-record.md) reads unit charge exactly at finite static cost in every spatial dimension above two. A [finite clock and battery](theorems/flux-reader.md) can collect the bit while the field evolves, given control of local magnetic terms and no crossing current. With noisy or missing sensors the answer depends on access and measurement time.
 
-**Does it see all energy?** [A neutral excitation](theorems/neutral-energy.md) can change both field and interaction energy while leaving every exterior experiment unchanged. A second model allows exchange, but one quantum costs exponentially long to detect at a distant link with bounded force. The [next experiment](open-problems/P09.md) compares importing energy with spending a battery already inside.
+**Does it see all energy?** [A neutral excitation](theorems/neutral-energy.md) can change both field and interaction energy while leaving every exterior experiment unchanged. A second model allows exchange, but one quantum costs exponentially long to detect at a distant link with bounded force.
 
 **Do sources of equal energy look the same from far away?** A [static scalar coupled to quantum matter](theorems/boundary-load.md) counts the first two occupation costs including relaxation, given a common clock scaling. The original trap disappears. A different trap survives with a matter gap. The model still lacks spatial curvature.
 
