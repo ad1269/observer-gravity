@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. Begin with [P09d.3](open-problems/P09.md). Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
+Checkboxes refer to the stated evidence only. Begin with [P09d.4](open-problems/P09.md). Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
 
 ## M0 · Baseline
 
@@ -45,7 +45,8 @@ Checkboxes refer to the stated evidence only. Begin with [P09d.3](open-problems/
 
     - [x] P09d.1 Produce stress cancellation on [prepared records](theorems/slot-reference.md), bound leakage, test two varying legs and [read the loop](theorems/reader-history.md). Restricted positive result and failure on the full apparatus.
     - [x] P09d.2 Test a [clock with reference transport](theorems/mobile-clock.md) and relative readouts. Three distinct responses remain in a finite quotient. [Continuum comparison](theorems/material-reference.md) separates coordinate closure from relative speeds. Both architectures fail the physical mixed law.
-    - [ ] P09d.3 Test whether two independently readable copies must stay aligned under clock order changes. Derive the comparison postulate or find a microscopic counterexample. Keep the mixed stress test independent.
+    - [x] P09d.3 Test [interaction coincidences and recoverable copies](theorems/interaction-events.md). Counterexamples in finite models. Derive [conditional cone selection](theorems/echo-geometry.md) and a [quantum vacuum front](theorems/incidence-front.md). The physical mixed law is still open.
+    - [ ] P09d.4 Load two microscopically different realizations of the same front with one energy source. Test mixed and triangle returns and the physical stress independently, including recoil.
 
 ## M3 · Restricted theorem
 

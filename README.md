@@ -8,13 +8,21 @@ An open research program on quantum information and gravity. The immediate probl
 
 [Roadmap](ROADMAP.md) · [Progress](PROGRESS.md) · [P02](open-problems/P02.md) · [O01](open-problems/O01.md) · [Results](theorems/README.md) · [Session prompt](NEXT.md)
 
-**Latest result.** With no external origin, a [mobile quantum clock](theorems/mobile-clock.md)
+**Latest results.** [Observers can agree on every interaction](theorems/interaction-events.md)
+while different carriers propagate at different speeds. In a homogeneous
+convex model, [two extra echo tests](theorems/echo-geometry.md) select
+one Lorentzian causal cone. A [quantum contact Hamiltonian](theorems/incidence-front.md)
+realizes this shape for messages in vacuum. Different networks can
+produce the same front. The response to energy remains open.
+[Next experiment](open-problems/P09.md) · [Review](open-problems/P09d3-review.md).
+
+**Relative clocks.** With no external origin, a [mobile quantum clock](theorems/mobile-clock.md)
 can transfer slots at the calibrated rate. A second relative count
 still distinguishes its mixed loop from zero. In a [classical rod model](theorems/material-reference.md)
 even exact coordinate brackets allow different speeds for interacting
 fields. A four-pattern comparison bounds the splitting of vacuum
 speeds **if** clock order preserves agreement between the records.
-That premise is open. [Next test](open-problems/P09.md) ·
+Recovery alone fails to ensure that agreement in the finite test.
 [Review](open-problems/P09d2-review.md).
 
 **Precursor.** A [one-dimensional quantum reference](theorems/slot-reference.md)
@@ -110,6 +118,8 @@ python check.py observation_cost cost_curvature
 python check.py shift_gain energy_copy charge_motion constraint_gain
 python check.py retarded wave_charge band_shift mixed_shift pair_leakage
 python check.py port_count slot_reference reader_history loop_signal
+python check.py mobile_clock material_reference
+python check.py interaction_events order_copies echo_geometry incidence_front
 python check.py
 cd formal-proofs
 lake build

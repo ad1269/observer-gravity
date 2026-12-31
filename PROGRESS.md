@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [P09d.3](open-problems/P09.md) · **Parallel** P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
+**Active** [P09d.4](open-problems/P09.md) · **Parallel** P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
 
 ## 2026-12-30 · R00–R02
 
@@ -286,3 +286,32 @@ The continuum proof is analytic and local. No priority claim.
 **Next.** [P09d.3](open-problems/P09.md) asks whether recoverable
 copies imply common local transport. Begin with a counterexample and
 charge the correction process. Retain P02b, P04b, O02c and R04.
+
+## 2026-12-30 · P09d.3 · Interactions, coincidences and reliable signals
+
+**Prior.** [2e13f80](https://github.com/ad1269/observer-gravity/commit/2e13f80c238b4785b16e4966f8f4f27c2d9598da)
+left open whether recovery could imply common transport. Start with
+ordered contacts, then add symmetry between experiments, then replace
+freely routable paths with coherent hopping. See [A38–40](assumptions/).
+
+**Findings.** [T35](theorems/interaction-events.md) gives exact matching
+collision logs at mixed ratio 5/4. A shared phase reader achieves
+quartic error despite quadratic separation. This uses external controls.
+[T36](theorems/echo-geometry.md) conditionally selects a common
+ellipsoid by two return tests, with a finite-error estimate and a
+3D direction-count bound. [T37](theorems/incidence-front.md) derives
+the vacuum signal cone for balanced hopping and tests two different
+realizations. Density interactions are allowed in the upper bound.
+The matching packets use one particle. No selection of three dimensions
+or derivation of a dynamical metric.
+
+**Checks.** Clean export with Python 3.12.16 and pinned packages.
+All 42 scripts passed **python check.py**. Lean 4.19.0 **lake build**
+passed, 161 axiom reports, including [23 new finite statements](formal-proofs/).
+Continuum and operator estimates remain analytic.
+[Review and revisions](open-problems/P09d3-review.md).
+
+**Next.** [P09d.4](open-problems/P09.md) tests common response to
+a single physical load, including interaction energy and recoil.
+Keep the bounded-energy mobile copy and reverse mixed tests, P02b,
+P04b, O02c and R04 open.
