@@ -172,3 +172,22 @@ Clean Lean 4.19.0 build. Of 138 axiom reports, the 12 new Mobile
 and first two Relational reports use propext and Quot.sound.
 The three comparison implications additionally use Classical.choice.
 The two concrete comparison examples use no axioms.
+
+## P09d.3 · Cleared arithmetic for T36–T37
+
+* [EchoCone](ObserverGravity/EchoCone.lean) verifies the mixed comparison, chord products, three-point rigidity, symmetric error bounds on the cleared numerator and the two-point counterexample.
+* [Cycle](ObserverGravity/Cycle.lean) relates anchored triangle balance to a potential, propagates it to all triangles under positivity and checks the midpoint defect of a chord product.
+* [Incidence](ObserverGravity/Incidence.lean) verifies finite sum residuals, strictness and saturation, a directional Cauchy inequality, a near-sharp family and the detuned axis square, bound and equality.
+
+The inputs are integers with denominators cleared where applicable.
+Convex body reconstruction, the interpolation and volume estimates,
+the physical propagation and readout model, and quantum norms are
+analytic arguments in [T36](../theorems/echo-geometry.md) and
+[T37](../theorems/incidence-front.md). [T35](../theorems/interaction-events.md)
+uses analytic and simulation evidence.
+
+Lean 4.19.0 built with 161 reports including 23 new ones. The new
+reports use propext and Quot.sound, with the following exceptions.
+EchoCone.echo and Cycle.cancel use only propext. EchoCone.twoPoints
+uses no axioms. EchoCone.stability and Cycle.nonconstant additionally
+use Classical.choice. No new axioms were introduced.

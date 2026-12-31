@@ -19,6 +19,9 @@ import ObserverGravity.Reference
 import ObserverGravity.Slot
 import ObserverGravity.Mobile
 import ObserverGravity.Relational
+import ObserverGravity.EchoCone
+import ObserverGravity.Cycle
+import ObserverGravity.Incidence
 
 namespace ObserverGravity
 
