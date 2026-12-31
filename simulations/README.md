@@ -208,3 +208,7 @@ Run **python3 check.py boundary_load deadline quantum_load removal_sum**. No mea
 * [soft_charge.py](soft_charge.py) checks [T64](../theorems/regular-charge.md) and [T65](../theorems/charge-crossing.md) constants, spectral symmetry, crossing, cubic dimension dependence and pointer accounting.
 * [dimension_wave.py](dimension_wave.py) evaluates [T66](../theorems/dimension-wave.md) in dimensions 1–5 and correlated cubical readings in three dimensions.
 * [closed_light.py](closed_light.py) checks [round quotient characters, expansion and a finite record count](../theorems/closed-light.md).
+
+* [gauss_record.py](gauss_record.py) tests [T67](../theorems/gauss-record.md) on square and cubic cuts, mixed precision networks and dimension controls.
+* [flux_reader.py](flux_reader.py) evolves the joint [T68](../theorems/flux-reader.md) scan with a finite clock, battery, matter, field and memory. Controls include a missing link and uncompensated magnetic response.
+* [neutral_energy.py](neutral_energy.py) checks [T69](../theorems/neutral-energy.md) on a displaced field, a coupled strip, twin oscillators, resonant probes and residual port costs.
