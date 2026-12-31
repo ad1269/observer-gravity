@@ -1,6 +1,6 @@
 # Research queue
 
-Begin with [P09d.11](P09.md) and [R1i/R3i](Relational.md) and retain R2d.2. The prior [internal review](Relational-review.md) covers results through R2a. Alternate with [P09d.4](P09.md) and retain [P04b](P04.md). Keep [P02b](P02.md) and [O02c](O02.md) in parallel. [P01](P01.md) has a finite-class resolution. The [roadmap](../ROADMAP.md) is authoritative for status.
+Begin with [P09d.12](P09.md) and [R1j/R3j](Relational.md) and retain R2d.2. The prior [internal review](Relational-review.md) covers results through R2a. Alternate with [P09d.4](P09.md) and retain [P04b](P04.md). Keep [P02b](P02.md) and [O02c](O02.md) in parallel. [P01](P01.md) has a finite-class resolution. The [roadmap](../ROADMAP.md) is authoritative for status.
 
 - P02–03. Bound the minimum support and leakage for overlapping energy moments. Formalize finite-code equalities and separate them from norm estimates.
 - P04–05. Recover intrinsic length via realizable paths. Compare different carriers, including a reversible birefringent channel. Measure the waveform and the principal cone independently.

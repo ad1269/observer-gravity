@@ -1,4 +1,4 @@
-# Relational foundations · R1i and R3i
+# Relational foundations · R1j and R3j
 
 **Program.** Can a quantum state and its accessible subalgebras support clocks and spatial transport without assumed spacetime? Start with finite tensor factors. Their identification, allowed comparisons and internal symmetry are substantial inputs. The target omits external geometry and time. Distinguish that target from the supplied generator in the R1b dynamics. Use [A41–57](../assumptions/). R1–R5 refer to this track, separate from the old R00–R04 baseline.
 
@@ -95,9 +95,17 @@ Use [P09d.10](P09.md). Start with one plaquette, two matter sites and a compensa
 
 **Result.** [T68](../theorems/flux-reader.md) works with no crossing current and engineered magnetic terms. It has a finite battery but no hard bound on transient bare Maxwell work. [T67](../theorems/gauss-record.md) characterizes incomplete snapshot access. The permanence requirement remains a choice. The independent [closed-light comparison](../theorems/closed-light.md) distinguishes the two first returns at the same radius.
 
-## R1i/R3i · Active · Can an observer record a transfer through its cut?
+## R1i/R3i · Restricted resolution · Can an observer record a transfer through its cut?
 
 Pair with [P09d.11](P09.md). Begin with T68's square. Let a carrier cross between the two contacts in a coherent superposition of arrival times. The old phase need no longer commute with free evolution. Specify whether the desired bit is initial charge, final charge or net transfer. A measurement of trajectory can itself destroy interference.
 
 1. **Time.** Build a finite, autonomous two-reading memory. Measure return probability, battery change, clock resolution and disturbance against the freely evolved state for each specified input class. Start with sharp endpoint sectors. Test whether a superposition requires dephasing or an explicit reference.
 2. **Space.** Repeat with two nested cuts and compare their clock readings. Send a neutral excitation as well as a charge. Test distance estimates against an adjustable dwell time or a localized mode as in [T69](../theorems/neutral-energy.md). Distinguish detection delay from propagation. Derive any claimed invariant from the records. The lattice dimension is still supplied.
+
+**Result.** [T70](../theorems/moving-cut.md) distinguishes programmed crossings, independent hopping, coherent order and timing resolution. [T71](../theorems/nested-clock.md) recovers tree distance given physical switches and tests cycles with a different probe. [T72](../theorems/boundary-counter.md) records energy imports in another model. These are separate controlled experiments.
+
+## R1j/R3j · Active · Can an independent observer read the junction?
+
+Pair with [P09d.12](P09.md). Launch a packet at an unknown time at the [T74 junction](../theorems/band-junction.md). Start with its degenerate conversion bit. Replace the prescribed final readout by a finite arrival-triggered clock and reserve. Compare a nonreturning packet, a reflected packet, and delayed re-emission by a trapped state. Bound failure and disturbance against the same dynamics with the detector removed. Define a timing window and price how it is established.
+
+Use the same edge hardware for carriers with different speeds. Can both recover the same contact count when one splits into two? Require a rule for whose bit continues across a split, check the inverse process and test interference on a loop. Expose any identification of cells provided by the experimenter. Compare the recovered count to arrival delays after changing only the junction energy.
