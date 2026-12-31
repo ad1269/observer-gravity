@@ -1,6 +1,6 @@
 # Results ledger
 
-The register [A01–A27](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
+The register [A01–A40](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
 
 ## T01 · Energy ambiguity (finite, A01–02)
 
@@ -124,3 +124,14 @@ A successful mixed response does not establish the full algebra.
 
 [Review](../open-problems/P09d2-review.md) · [Next experiment](../open-problems/P09.md).
 The continuum example is independent of the quantum mechanism.
+
+## T35–T37 · P09d.3 · What do interaction coincidences fix?
+
+| ID | Result | Evidence |
+|---|---|---|
+| [T35](interaction-events.md) | A38. Identical collision logs coexist with unequal tagged speeds. Decoding a classical spatial phase has quartic error while loop separation is quadratic. | Reversible circuit, analytic leading error and finite quantum matrices |
+| [T36](echo-geometry.md) | A39. Mixed returns select a common front. Triangle reversal selects ellipsoids. Finite noise estimate and order $1/N$ optimal worst log defect for 3D menus with at most $N$ vertices. | Conditional analytic proof, rational controls, numerical sampling and Lean algebra |
+| [T37](incidence-front.md) | A40. Balanced incidence hopping realizes an ellipsoidal reliable vacuum front. Two graphs agree at the front. Detuning spoils the one-particle shape. | Analytic upper bound and packets, finite spectra and overlaps, Lean inequalities |
+
+[Review](../open-problems/P09d3-review.md) · [Next experiment](../open-problems/P09.md).
+The observer operations and the propagation medium have separate constructions.
