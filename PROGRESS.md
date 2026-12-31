@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [P09d.14](open-problems/P09.md) and [R1l/R3l](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-31
+**Active** [P09d.15](open-problems/P09.md) and [R1m/R3m](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-31
 
 ## 2026-12-30 · R00–R02
 
@@ -515,3 +515,19 @@ backreaction remain open. Alternate with [P09d.4](open-problems/P09.md).
 **Checks.** Python 3.12.16, 84 baseline scripts plus **python3 check.py releasing ramsey_motion record_cuts reference_cone**. Clean Lean 4.19.0 **lake build** passed, 405 axiom reports including 35 new finite statements. [Scope](formal-proofs/README.md) and [simulation index](simulations/README.md). Internal reviews clarified the control register, batch normalization and sharp-mode premise. No priority claim.
 
 **Next.** [P09d.14](open-problems/P09.md) and [R1l/R3l](open-problems/Relational.md) compare actual transition probabilities under a change of quantum reference and test whether internal transformations really transport records.
+
+## 2026-12-31 · P09d.14 and R1l/R3l · Can observers exchange roles?
+
+**Decision.** Separate agreement on one event, permutation of identical devices, and physically changing which moving system interacts. Only the third tests the reaction law. Use independent phase standards or specify exactly which order comparisons survive without them.
+
+**Dynamics.** [T83](theorems/role-exchange.md) constructs a two-rail return flag and a packet background subtraction. At invariant mass 5 a common bare exchange gives conversion .012351 at rest and .021883 moving. Correcting leading flux gives .011891 moving. An analytic inverse-scattering obstruction excludes all common profile corrections with an energy-independent two-channel coupling matrix at fixed nonzero momentum. With a specified first-order secant vertex, matching forces a positive moving elastic term at second order. Including interaction in mass supplies a known covariant control. A separate bound-state check exposes the defect. No local synthesis of the rail switches.
+
+**Time.** [T84](theorems/local-clock.md) implements a relative phase test by a static contact. Normalizable inverse packets give .998895 delay accuracy among roughly .110 successful records per launch. A constant gap makes the sign a false positive for opposite momenta. The shared source, independent sum setting and a deadline-free declaration of failure remain open.
+
+**Space.** [T85](theorems/record-transport.md) forces one common map of the three carriers on the ring given exact symmetry and occupation permutation. Three operator tests at one site bound global deviation up to phase by six times the largest flip error. On three sites the remaining dimensions are 90, 4, 2 and 1 in A,B,C order. Beginning with B or C leaves 14 after one test. Pooling discards all Bell-label information.
+
+**Composition.** [T86](theorems/exchange-loops.md) classifies coherent parallel comparisons at fixed occupations. A six-channel model with exact interchange symmetry needs three copies to detect the preferred setting, with optimal total variation 1/4 including all trials. This is a phase around a channel graph. Spacetime curvature has not been measured.
+
+**Checks.** Python 3.12.16, 88 scripts on a clean baseline plus **python3 check.py role_exchange local_clock record_transport exchange_loops**. Clean Lean 4.19.0 **lake build**, 423 axiom reports including [18 new statements](formal-proofs/README.md). Internal checks included reverse reaction equations, all six calibration orders and an independent finite matrix check of bound masses. Analytical results pending independent review. No priority claim.
+
+**Next.** [P09d.15](open-problems/P09.md) and [R1m/R3m](open-problems/Relational.md) challenge independent form factors, spectator independence, a common local source and what three coherent switches can certify.
