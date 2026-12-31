@@ -166,6 +166,11 @@ The observer operations and the propagation medium have separate constructions.
 | [T57](local-reader.md) | A60. Bounded-time neutral preparation from an empty medium selects the binding law when energy is balanced through the contacts. | Analytic, two-site dynamics, Lean conditional inequality |
 | [T58](paired-wave.md) | A61. A matched fermion sector gives vacuum cancellation, conditional visibility and a finite controller. A localized excitation violates universality. | Analytic, spectra, finite evolution, Lean graph factorization and paired sum |
 | [T58b](wave-shell.md) | A61. A thin-face field average loses contrast while measurements across several thick regions resolve charge. | Analytic and free-kernel quadrature |
+| [T59](boundary-load.md) | A62. The original trap fails. A gapped replacement counts relaxed occupations under a common scaling and predicts a radar shift. | Analytic, spectral and Green checks, Lean graph algebra |
+| [T60](deadline.md) | A63. Thickness, deadline and capture work limit one-bit access. A trapped wave stays exponentially hard to detect. | Analytic and numerical |
+| [T61](quantum-load.md) | A64. Ordinary kinetics miss energy. A homogeneous alternative matches boundary energy while suppressing deep clocks. | Analytic, finite basis checks, Lean conditional inequalities |
+| [T62](removal-sum.md) | A65. Noncommuting loads can give a positive removal moment, an equal-energy far signal and a finite deadline test. | Analytic, finite spectra and two-port check, Lean moment bounds |
+| [T62b](permanent-record.md) | A65. Sharp site threshold for perfect equal-energy discrimination. A bounded-energy local controller faces a quadratic time lower bound. | Analytic, no uniform gap assumption |
 
-[R1d/R3d](../open-problems/Relational.md) · [P09d.6](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
+[R1g/R3g](../open-problems/Relational.md) · [P09d.9](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
 These results distinguish conditional readings, active gates and genuine histories. The engineered dynamics in T45 still needs a physical selection principle. An independent spatial translation remains open.
