@@ -1,4 +1,4 @@
-# Relational foundations · R1 and R3 toward R2b
+# Relational foundations · R1 and R3 toward R2c
 
 **Program.** Can a quantum state and its accessible subalgebras support clocks and spatial transport without assumed spacetime? Start with finite tensor factors. Their identification, allowed comparisons and internal symmetry are substantial inputs. No coordinates, external Hamiltonian or reference time. Use [A41–44](../assumptions/). R1–R5 refer to this track, separate from the old R00–R04 baseline.
 
@@ -9,7 +9,7 @@
 3. [T40](../theorems/modular-defect.md) and [T40b](../theorems/modular-words.md). Conditional mutual information limits typical pulse signals. A spectral floor permits bounds for arbitrary preparations and signed pair words. Rare input, long action and noncommuting overlap controls identify distinct failure modes.
 4. [T41](../theorems/modular-gluing.md) and [T41b](../theorems/modular-degree.md). Agreement of shared states fails to imply global existence. A different test requires equal reduced predictions after writing a new record. It rejects opposite orientation, even where a joint state exists. Agreement of unreduced operator actions is too strong for interacting triples.
 
-## R2b · Active · Can the universe itself reproduce both local clocks?
+## R2b · Resolved in the specified class · Can the universe itself reproduce both local clocks?
 
 **Falsifiable target.** On four qubits $A,B,C,E$, take $h=1$ and the equal-sign triples $\rho_h$ on $ABC$ and $EBC$ of T41. Does **any** faithful extension $\Omega$ and one scale $\lambda>0$ give the same $BC$ output under global and triple modular evolution on a neighborhood of zero for every trace-preserving preparation $\mathcal W$ on $BC$? With $U_\omega(t)=\omega^{it}$ define
 
@@ -20,8 +20,14 @@ $$
 
 Test $G_\Omega(\lambda t,\mathcal W)=G_{\rho_h}(t,\mathcal W)$. The two triple predictions already agree. The missing comparison is to the four-body generator. Do not fit a different rate per intervention or recompute the generator after writing. The proposed test is stronger than agreement of records. Document whether it is physically motivated.
 
-* **Restricted derivation.** Begin with the two $B$ resets and the $Z_C$ slope of T41. Expand through second order, include a $C$ reset, a coherence probe and a joint preparation. In finite dimension equality on an interval extends by analyticity. At the cycle angle a perfect transfer with arbitrary replacement of $BC$ and faithful outside marginal forces an exact subsystem channel. Test the resulting intertwining. Do not infer equality of embedded generators from reduced data alone.
-* **Microscopic construction.** Use T41's full-rank mixture as a first family. Vary genuine four-body terms without changing either triple. Optimize over admissible states with a declared eigenvalue floor before taking it to zero. Twirling preserves marginals but may change the logarithm and dynamical test. A failed search is not an impossibility proof. Separately price the reference measurement and writer. A physical history needs a demonstrable earlier record accessible to a later observer.
-* **Selection.** Compare the action of $i[K_{AB},K_{BC}]$ and the total modular generator on the same written records. Quotient only common null actions. Compute the rank of the two response columns over several observables, with fixed calibration. If they remain proportional, relax alignment on one triple while retaining its pair marginals as in T39 §4. A rank gain alone is insufficient. Check finite transport and the reverse mixed stress of [T29](../theorems/mixed-shift.md).
+**Answer.** [T42](../theorems/global-clock.md) excludes every faithful extension, including additional finite systems. One bit reset and opposite coherent turns at the readout suffice. The transfer fixes a two-point correlation, the turn data fix the rate via that correlation, and a norm equality lifts the readout to both triples. At twice the transfer time these give distinct operators. The three-axis quantitative version controls a continuous time window. The proof assumes the intervention menu. It has not derived the menu from an autonomous quantum observer.
 
-**Stopping criterion.** An intertwining obstruction, explicit agreeing extension or certified nonzero discrepancy for a specified extension class counts as progress. Keep global realizability, independent displacement and autonomous operation separate. Compare with [P09d.4](P09.md) at the next top-down turn. Retain the [T36](../theorems/echo-geometry.md) echo tests as future targets without imposing the affine geometry on the relational experiment.
+## R2c · Active · Are classical records alone inconsistent?
+
+**Change one resource.** Keep both triples, $h=1$, the global four-qubit model, fixed pre-write generators and one rate from R2b. Restrict both writing and readout to the $Z$ basis. Allow an arbitrary stochastic channel from the two input bits to the two output bits, implemented by measuring $BC$, discarding the measured pair and preparing the resulting basis state. Also allow a single-port version leaving the other qubit untouched. No coherent kicks, external retained measurement outcomes or conditioned comparison. Read the joint $Z_B,Z_C$ distribution after the evolution. Can all these probabilities agree on an interval?
+
+1. Begin with the two single-port $B$ resets. The sharp transfer still forces $Z_C(T)=Z_B$ by T42. Check the reverse transfer and the period. A diagonal operator identity alone does not fix the action on coherences.
+2. Enumerate deterministic writes. By convexity it suffices to test the 256 two-port functions and four functions at either single port. Derive the remaining accessible response coefficients. Test whether they recover any kick data without assuming arbitrary coherent control. A fit at selected times needs verification between them.
+3. If agreement survives, exhibit a faithful extension and the undetectable part of its action. If it fails, identify the smallest classical witness. Price measurement, replaced records and any history that must remain accessible. A weaker test changes the observer model and cannot undo T42.
+
+**Selection and convergence.** Independently compare the responses of the pair commutator and total modular generator on identical records as in [T39](../theorems/modular-route.md). Rank gain alone would still need finite transport and both [mixed brackets](../theorems/mixed-shift.md). Alternate with [P09d.4](P09.md) for a comparison under joint loading. Keep the [T36 echo tests](../theorems/echo-geometry.md) as targets without importing their affine geometry.
