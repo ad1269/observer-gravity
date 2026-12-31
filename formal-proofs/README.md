@@ -283,3 +283,13 @@ T51, T52b and T54 have no standalone Lean formalization. See the [result ledger]
 * T74. Common slope from one-step redistributions on finite equally spaced levels, plus exact and approximate elimination of three offsets.
 
 No Lean statement proves the autonomous quantum dynamics, detector performance, determinant or asymptotic arguments, measurable functional equation, scattering theory or threshold law.
+
+## T75–77 · Recoil and the clock
+
+[Junction](ObserverGravity/Junction.lean) adds 19 axiom reports. Seven use none, five use propext and Quot.sound, and seven additionally use Classical.choice. Total 370.
+
+* T75. Integer residual after clearing denominators, two and three split laws, a non-energy assignment, elimination with an unchanged controller and sharp two-budget bounds.
+* T76. Shifted gap, complex Cauchy–Schwarz on a finite list of integer amplitude pairs, visibility with orthogonal leakage, arbitrary Boolean potential and induction on routes including excited head hops, and an odd-link counterexample.
+* T77. Equal scaled energy and momentum, opposite scaled outgoing currents for supplied mirror data.
+
+The dispersion, scattering, visibility as a detector statistic, bound spectrum, locality of the physical marks, stability integral and continuum argument are outside Lean. The opposite-flip repair is checked separately by integer matrices.

@@ -1,3 +1,4 @@
+import ObserverGravity.Junction
 import Std
 import ObserverGravity.Autonomous
 import ObserverGravity.ClockBounds
