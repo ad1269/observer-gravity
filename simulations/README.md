@@ -125,3 +125,18 @@ and [T32](../theorems/reader-history.md) for assumptions and scales.
 | [slot_reference.py](slot_reference.py) | Open-chain commutator actions at five refinements, four input families, three transfer pairs and three negative controls. Enumerates the 64 link assignments per row. Compares to a full seven-cell central row at 1e-12 and direct small-chain norms at 1e-11. |
 | [reader_history.py](reader_history.py) | Exact matrix construction and double-precision propagation in 240 dimensions. Five settings, two probes, three pulse areas, three clock rates. No-drift and always-on-source comparison. |
 | [loop_signal.py](loop_signal.py) | Imports the previous two scripts. Tests 65,536 small-chain loop repetitions and evaluates a two-spinor error bound on a narrower bulk packet. The large amplified history path is not simulated. |
+
+## P09d.2 · Relative records
+
+Run **python check.py mobile_clock material_reference**. Both are deterministic.
+
+* [mobile_clock.py](mobile_clock.py) builds [T33](../theorems/mobile-clock.md)
+  in double precision. Three to seven open cells, three and four on the
+  ring, invariant lift and restricted actions, selected profiles and
+  pulse errors, maximum entry tolerance $4\times10^{-11}$ for identities.
+  Order tests use signed commands. Repeated readings refer to independent
+  launches. The pulse errors are separate from roundoff checks.
+* [material_reference.py](material_reference.py) checks [T34](../theorems/material-reference.md)
+  by exact differentiation in SymPy, including the energy expansion
+  through degree six. The scalar turning point uses SciPy with an error
+  function residual below $10^{-11}$. No quantum continuum limit.
