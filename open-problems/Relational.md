@@ -1,4 +1,4 @@
-# Relational foundations · R1l and R3l
+# Relational foundations · R1m and R3m
 
 **Program.** Can a quantum state and its accessible subalgebras support clocks and spatial transport without assumed spacetime? Start with finite tensor factors. Their identification, allowed comparisons and internal symmetry are substantial inputs. The target omits external geometry and time. Distinguish that target from the supplied generator in the R1b dynamics. Use [A41–57](../assumptions/). R1–R5 refer to this track, separate from the old R00–R04 baseline.
 
@@ -121,10 +121,20 @@ Pair with [P09d.13](P09.md). Test whether the releasing split preserving parity 
 
 **Result.** [T79](../theorems/ramsey-motion.md) uses one finite analyzer with supplied pairing and recoil. [T80](../theorems/record-cuts.md) breaks the two-memory ambiguity with one extra binary operation and recovers a ring given addressable reaction inputs. [T81](../theorems/reciprocal-records.md) reconstructs a Lorentzian form on reciprocal scores. [T82](../theorems/collision-kinematics.md) gives a false positive for actual motion.
 
-## R1l/R3l · Active · How can a reference change be physical?
+## R1l/R3l · Restricted results · How can a reference change be physical?
 
 1. **Time.** Replace the logical mode exchange in T79 by interactions that act only when records meet. Track reference depletion, failed preparations and shared phases. Compare bare and loaded clocks with a single apparatus, and bound the accuracy of identifying inverse mode pairs using the measured histories.
 2. **Space.** Find two realizations with the same T81 inter-observer readings, one using internal rotations and one translating a record between independently addressable algebras. Identify a minimal further experiment sensitive to the translation action. In the T80 ring, require the putative translation to shift the independently acquired coincidence records of every species. Challenge the identification by local re-encodings, dark sectors and higher-dimensional graphs.
 3. **Composition.** Compare pooling two streams and keeping both qubits. Test whether one can preserve the scalar comparison law and local correlations under a physical compression with a priced discarded register. A filter with an unrecorded failure branch is insufficient.
 
 Pair with [P09d.14](P09.md). The central issue is whether the same transformation acts on the reference, the traveling excitation and the observed transition probabilities.
+
+**Result.** [T84](../theorems/local-clock.md) implements the difference comparison by contact, with a finite shared phase and failed preparations. [T85](../theorems/record-transport.md) separates internal change from transport under sharp address symmetry and prices pooling. [T86](../theorems/exchange-loops.md) classifies bounded parallel uses at fixed occupations.
+
+## R1m/R3m · Active · Which comparisons can local observers actually perform?
+
+1. **Time.** In T84 start with a single common local source and launch two heads. Make them meet again without a timed pulse. Compare the resulting signed records with the incoming scattering calculation as launch distance increases. Bound failure by a finite time or let another outgoing record certify it. Include the unused continuum and phase resource. Keep the T79 sum setting open.
+2. **Space.** Restrict the T85 tests to states that this same source can prepare. Seek a phase twist invisible there but visible in a transported three-copy trial. Bound the translation error on the tested subspace without assuming a global operator-norm certificate. Check both orientations.
+3. **Joint test.** Implement the six-channel T86 loop with local switches. If recoil leaks which order was used, compute how much of the 1/4 ideal total variation survives. Demand a blank comparison whenever a phase is attributed to the moving system.
+
+Pair with [P09d.15](P09.md). Keep R2d.2 and the question of autonomous succession independent of delay discrimination.
