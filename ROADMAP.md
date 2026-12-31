@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. Begin with [P09d.2](open-problems/P09.md). Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
+Checkboxes refer to the stated evidence only. Begin with [P09d.3](open-problems/P09.md). Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
 
 ## M0 · Baseline
 
@@ -44,7 +44,8 @@ Checkboxes refer to the stated evidence only. Begin with [P09d.2](open-problems/
   - [ ] P09d Generate a compensating spatial response from independent clock and displacement operations. Test the [mixed bracket](theorems/mixed-shift.md) on common dressed records, leakage and the number of observable generators.
 
     - [x] P09d.1 Produce stress cancellation on [prepared records](theorems/slot-reference.md), bound leakage, test two varying legs and [read the loop](theorems/reader-history.md). Restricted positive result and failure on the full apparatus.
-    - [ ] P09d.2 Give the clock access to reference transport. Compare its commutator with a displacement on the reference itself. Test independence of commands and additional generators.
+    - [x] P09d.2 Test a [clock with reference transport](theorems/mobile-clock.md) and relative readouts. Three distinct responses remain in a finite quotient. [Continuum comparison](theorems/material-reference.md) separates coordinate closure from relative speeds. Both architectures fail the physical mixed law.
+    - [ ] P09d.3 Test whether two independently readable copies must stay aligned under clock order changes. Derive the comparison postulate or find a microscopic counterexample. Keep the mixed stress test independent.
 
 ## M3 · Restricted theorem
 

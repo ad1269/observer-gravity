@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [P09d.2](open-problems/P09.md) · **Parallel** P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
+**Active** [P09d.3](open-problems/P09.md) · **Parallel** P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
 
 ## 2026-12-30 · R00–R02
 
@@ -259,3 +259,30 @@ bounds remain analytic. No external review.
 **Next.** [P09d.2](open-problems/P09.md) tests clock operations
 that transport the reference itself. Keep P02b, P04b, O02c and R04
 open.
+
+## 2026-12-30 · P09d.2 · Relative motion and clock order
+
+**Prior.** [e6763c6](https://github.com/ad1269/observer-gravity/commit/e6763c672e9f4f414d5ed3f007c683bf60bb65ad)
+had clocks diagonal in slot allocation. Allow coherent tunneling,
+charge active slots and keep only relative records in the ring test.
+
+**Outcome.** [T33](theorems/mobile-clock.md) gives a tunable reference
+current and a sharp mixed lower bound. A mobile origin with a single
+relative count reveals the failure after drift. Three independent
+finite responses survive removing common cyclic motion. In a separate
+classical spatial quotient, [T34](theorems/material-reference.md)
+constructs local completions of arbitrary smooth positive reduced
+energies, including interacting fields with speeds 1 and 2. It gives
+a conditional four-pattern bound on squared vacuum speeds, a loaded
+counterexample and a reverse mixed obstruction. Physical stress,
+a genuine Hamiltonian constraint, and a quantum limit remain open.
+
+**Checks.** Clean staged code export with Python 3.12.16 and pinned
+packages. All 38 scripts passed **python check.py**. Lean 4.19.0
+**lake build** passed with 138 axiom reports inspected. Nineteen new
+reports cover [finite algebra](formal-proofs/). [Review and revisions](open-problems/P09d2-review.md).
+The continuum proof is analytic and local. No priority claim.
+
+**Next.** [P09d.3](open-problems/P09.md) asks whether recoverable
+copies imply common local transport. Begin with a counterexample and
+charge the correction process. Retain P02b, P04b, O02c and R04.

@@ -8,13 +8,22 @@ An open research program on quantum information and gravity. The immediate probl
 
 [Roadmap](ROADMAP.md) · [Progress](PROGRESS.md) · [P02](open-problems/P02.md) · [O01](open-problems/O01.md) · [Results](theorems/README.md) · [Session prompt](NEXT.md)
 
-**Latest experiment.** A [one-dimensional quantum reference](theorems/slot-reference.md)
+**Latest result.** With no external origin, a [mobile quantum clock](theorems/mobile-clock.md)
+can transfer slots at the calibrated rate. A second relative count
+still distinguishes its mixed loop from zero. In a [classical rod model](theorems/material-reference.md)
+even exact coordinate brackets allow different speeds for interacting
+fields. A four-pattern comparison bounds the splitting of vacuum
+speeds **if** clock order preserves agreement between the records.
+That premise is open. [Next test](open-problems/P09.md) ·
+[Review](open-problems/P09d2-review.md).
+
+**Precursor.** A [one-dimensional quantum reference](theorems/slot-reference.md)
 moves memory slots between neighbors. With a fixed contact budget it
 supplies the missing stress on mobile packets. A [finite clock and
 pointer](theorems/reader-history.md) can read the difference. The
 [leakage bound](theorems/reference-bound.md) explains why the
 intermediate reference motion matters. The full displacement still
-fails on the apparatus. [Next test](open-problems/P09.md) ·
+fails on the apparatus.
 [Internal review](open-problems/P09d-review.md).
 
 **Continuum result.** [Retarded forces](theorems/retarded.md) allow
