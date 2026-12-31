@@ -305,3 +305,14 @@ The dispersion, scattering, visibility as a detector statistic, bound spectrum, 
 * T82. Equal-norm midpoint rigidity, the Galilean identity, cancellation of the energy coefficient and a dispersion reduction for two inferred components.
 
 No formalized operator Schur complement, scattering support, real signature theorem, packet propagation, leakage bound or spacetime derivation. The integer statements use exact data after clearing common denominators where applicable.
+
+### T83–86
+
+[RoleExchange.lean](ObserverGravity/RoleExchange.lean) adds 18 statements.
+
+* T83. Additive swap, interference and polarization identities, packet variance subtraction, two-spread correction and error. Rationalization of the virtual propagator, scaling and sign implications, a finite positive-sum obstruction and the second-order numerator.
+* T84. Three-outcome Bayes arithmetic in the measured regime.
+* T85. Parity preservation, decoding and accumulation of error on a path of exact and approximate comparisons with a supplied integer distance.
+* T86. Congruent shift counts must coincide below the winding threshold. At threshold only the extreme pair can differ.
+
+These finite implications use integers after clearing denominators where needed. There is no kernel proof of wave operators, integrals, operator-norm transport, bounded copy tomography or physical realization of the controls.
