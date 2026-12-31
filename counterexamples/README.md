@@ -92,3 +92,10 @@ A localized ensemble obeying the vacuum relative-entropy upper bound 2πR Ē/(�
 | Fast record preparation alone selects binding | [T57](../theorems/local-reader.md) an independent level can pay the energy of an uncharged change at any coupling | Require a physical account of where the energy resides |
 | Paired vacuum cancellation entails universal gravitation | [T58](../theorems/paired-wave.md) an above-band localized quantum costs 3.52148 with zero extra monopole | Include the energy of actual excitations in the source |
 | One face average detects the same charge in both field models | [T58b](../theorems/wave-shell.md) wave correlations generate a logarithmic variance penalty | Change thickness and measurement rule |
+| A shared clock factor automatically fixes the trapped wave | [T59](../theorems/boundary-load.md) excludes the original upper trap after relaxation | Require a nonvanishing localized cost |
+| Correct redshift and scalar energy suffice for relativistic radar delay | [T59](../theorems/boundary-load.md) fixed spatial lengths give half the logarithmic coefficient | Test spatial response independently |
+| Optimizing the measurement saves a thin face | [T60](../theorems/deadline.md) all-species snapshot contrast vanishes at sublinear depth | Count thickness, work and time |
+| Inaccessibility fixes interference | [T60](../theorems/deadline.md) escaped identical or orthogonal rails give different visibility at equal cost | Specify what escapes |
+| Exact boundary energy certifies a viable clock | [T61](../theorems/quantum-load.md) permits exponential suppression even without matter | Require a lower bound for a buried gap |
+| Quantum contacts preserve equal-energy charge | [T62](../theorems/removal-sum.md) two couplings to one qubit generate a positive discrepancy at arbitrary depth | Check beyond second order |
+| Equal ground energy suffices for quick coherent conversion | [T62b](../theorems/permanent-record.md) the distant bit forbids local erasure and the full branch takes at least quadratic preparation time | Match both energy and flux and test the converse |
