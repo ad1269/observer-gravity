@@ -147,6 +147,9 @@ The observer operations and the propagation medium have separate constructions.
 | [T41](modular-gluing.md) | A44. Two overlapping triple clocks can lack a joint state despite agreeing on every shared measurement. Opposite orientation repairs existence but fails a reset test. | Analytic and exact symbolic matrices |
 | [T41b](modular-degree.md) | A44. Exact number-of-copies criterion at fixed handed correlation around one common pair. | Analytic spin reduction, finite spectra, Lean rational elimination |
 | [T42](global-clock.md) | A44–45. No faithful extension realizes both chiral marginal clocks on freshly prepared overlap records. The axis-averaged responses have a finite-window discrepancy at h=1. | Analytic, exact matrices, interval estimates and Lean power lifting |
+| [T43](classical-clock.md) | A46. Three classical write rules at 16 settings exclude any faithful global clock with both full marginals. Exact agreement forces a bound on hidden coherences. | Analytic, symbolic and numerical checks, Lean bit and spectral identities |
+| [T44](classical-history.md) | A47. One faithful model reproduces all shared classical histories and initial triple bit distributions. A later comparison of private bits has a rank obstruction. | Analytic construction, numerical tests, Lean diagonal and branch induction |
+| [T44b](delayed-records.md) | A47. Repeated shared resets locate the hidden bit in the exterior. Bounds on the delayed private error improve with the three-level spectrum and a coherent flag. | Analytic and four numerical controls |
 
-[R2c experiment](../open-problems/Relational.md) · [Review through R2a](../open-problems/Relational-review.md).
+[R2d experiment](../open-problems/Relational.md) · [Review through R2a](../open-problems/Relational-review.md).
 These results distinguish conditional readings, active gates and genuine histories. No paid autonomous modular clock or independent spatial translation has been derived.
