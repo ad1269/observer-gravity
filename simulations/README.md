@@ -184,3 +184,13 @@ Run **python check.py route_reader incidence_load recoil_readout dressed_source 
 * [record_force.py](record_force.py) checks [T52](../theorems/record-force.md) by diagonalization, mixed energy differences, a three-contact comparison and heat integrals.
 * [relative_beat.py](relative_beat.py) checks [T52b](../theorems/relative-beat.md) by clock overlaps, spin torque, a two-defect solve and bulk quadrature. Imports the ring from record_force.
 * [harmonic_binding.py](harmonic_binding.py) checks [T53](../theorems/harmonic-binding.md) and [T54](../theorems/wave-vacuum.md) by coherent displacement, occupation cutoffs, energy-matched visibility and the vacuum Hessian. The dimension test checks radial integrals with assumed exponents.
+## R1d/R3d and P09d.6
+
+Run **python check.py surface_reader wave_kinetic local_reader paired_wave paired_reader wave_shell**. No measurement sampling. The sparse propagator norm estimator uses seed 57. Each note gives parameters, controls and limits.
+
+* [surface_reader.py](surface_reader.py) checks [T55](../theorems/surface-reader.md) by cubic heat integrals and finite Bernoulli convolution.
+* [wave_kinetic.py](wave_kinetic.py) checks [T56](../theorems/wave-kinetic.md) by three independent vacuum Hessian calculations and numerical lattice tails.
+* [local_reader.py](local_reader.py) tests [T57](../theorems/local-reader.md) in six controller sectors, with three phases, four loading rules and two soft-mode estimates.
+* [paired_wave.py](paired_wave.py) checks [T58](../theorems/paired-wave.md) by independent fermion and boson spectra, overlaps, signed profiles and a trapped excitation.
+* [paired_reader.py](paired_reader.py) evolves the two-site [T58](../theorems/paired-wave.md) reader with and without the partner sector.
+* [wave_shell.py](wave_shell.py) checks the free [T58b](../theorems/wave-shell.md) variance for a face and a thick sample.
