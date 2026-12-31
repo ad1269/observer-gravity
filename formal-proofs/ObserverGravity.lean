@@ -38,6 +38,7 @@ import ObserverGravity.ClockCharge
 import ObserverGravity.HarmonicBinding
 import ObserverGravity.SurfaceReader
 import ObserverGravity.BoundaryLoad
+import ObserverGravity.MatchedLoad
 
 namespace ObserverGravity
 

@@ -263,3 +263,7 @@ T51, T52b and T54 have no standalone Lean formalization. See the [result ledger]
 ## T59, T61, T62 · Finite parts
 
 [BoundaryLoad](ObserverGravity/BoundaryLoad.lean) adds 25 axiom reports. One uses propext alone, 22 also use Quot.sound and two additionally use Classical.choice. Clean build total 292. The integer statements cover a finite boundary identity, bilinear matter, reciprocity and one-site increments, calibrated transition paths with an anchor, the upper-trap form bound and occupation concavity under variational premises. They include a subtracted virial identity, the cleared local decay step and moment bounds for finite spectra with nonnegative integer gaps and weights. The spectral identity is an input to the last implication. The quantum operators, existence proofs, infinite graphs and detector arguments remain analytic.
+
+## T63–65 · Finite estimates
+
+[MatchedLoad](ObserverGravity/MatchedLoad.lean) adds 20 axiom reports. Fifteen use propext and Quot.sound, four use propext alone and one uses neither. Clean total 312. Integer formulas with denominators cleared cover the spectral resolvent bound and cutoff weight, cancellation of a common source, and a local transition bound from projection onto a common exterior reference with finite real amplitudes. A separate example has equal means and disjoint supports. The proofs do not construct the interacting ground states, establish the thermodynamic estimates, implement a controller or prove T66.
