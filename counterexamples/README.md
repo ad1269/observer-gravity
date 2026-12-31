@@ -46,6 +46,10 @@ Each proposed implication should be tested against these cases. A stronger premi
 | Any mobile reference supplies the correct stress | [T31](../theorems/slot-reference.md) fixed bright strength fails. A fixed amplitude per pair doubles the original error | Keep the uniform unloaded transfer calibrated |
 | Correct response on packets suffices for the full shift | [T31](../theorems/slot-reference.md) all clock rates commute with each slot allocation. The shift changes it | Read the apparatus itself. A fixed reference gap also causes divergent reverse leakage |
 | Measuring the loop implies cancellation | [T32](../theorems/reader-history.md) the three-cell meter resolves a nonzero reverse bracket | The small chain has no long-wavelength bulk |
+| Tuning a clock to move a reference correctly repairs the mixed test | [T33](../theorems/mobile-clock.md) gap and price add in the mixed defect at fixed nonzero current gain | Zero exterior averages matter. Equal nonzero endpoints can evade the estimate |
+| A common translation explains every apparatus error | [T33](../theorems/mobile-clock.md) a relative count slope separates the operations on a four-site ring | Includes marker drift. Three sites admit an accidental signed-gap cancellation on the uniform input |
+| Closing the coordinate brackets forces a single speed in the rods | [T34](../theorems/material-reference.md) explicit local completion of interacting scalars at speeds 1 and 2 | Spatial quotient and positive time evolution only. The completion can lose smoothness away from the constraint surface |
+| The same relative clock loop means all backgrounds have a common wavefront | [T34](../theorems/material-reference.md) scalar Born–Infeld plus a free field | The copied-pattern bound concerns linearization about rest |
 
 ## Resource bounds
 
