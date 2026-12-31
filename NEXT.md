@@ -1,23 +1,23 @@
 # Next research session
 
-Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md, [A41–47](assumptions/),
-the [relational results and R2d brief](open-problems/Relational.md)
-and [review](open-problems/Relational-review.md). Run **python check.py modular_**
-and **cd formal-proofs && lake build**. Inspect [proof boundaries](formal-proofs/README.md).
+Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md, [A41–50](assumptions/),
+the [R1c/R3c experiment](open-problems/Relational.md) and [T45](theorems/relational-echo.md),
+[T46](theorems/record-brackets.md), [T47](theorems/record-dimension.md).
+Run **python check.py relational_echo record_brackets record_dimension** and
+**cd formal-proofs && lake build**. Inspect the [scope of the proofs](formal-proofs/README.md).
 
-**How well can two observers verify each other’s delayed private records?**
-Start with [T43](theorems/classical-clock.md) and [T44](theorems/classical-history.md).
-Check the three-write argument and the exact history simulation. Keep
-all shared classical histories fixed, then optimize the joint outer
-error after a C reset with a specified minimum eigenvalue. Begin with
-[T44b](theorems/delayed-records.md). Check the lower bound and vary
-the coherent flag away from its resonant sequence of spectral floors.
-Do not assume that the actual marginal logarithms have to predict the
-accessible records. The earlier review covers only results through R2a.
+**Can observers agree on their tapes while a carrier still moves independently?**
+Start with the two-clock diamond. Hold fixed the public tape algebra and
+both readings. Compare two orders on an initially private one-excitation
+marker. Add a later local reader to each side. If later writes recover
+which order occurred, identify exactly what must count as a physical
+event. Test the reverse bracket on a one-lag input before adding sites.
+Account for the ready memory, coupling, recoil and interaction energy.
+A ground space fixed by all transport loops cannot implement an independent
+loop action on arbitrary data.
 
-Separate the restricted derivation, microscopic implementation and
-selection. Preserve the distinction between a conditional history
-and an autonomous physical step. Keep [P09d.4](open-problems/P09.md)
-as the parallel top-down comparison of two networks under the same
-load, including recoil and interaction energy. P02b, P04b, O02c and
-R04 remain open. Use fresh review, update ledgers and commit.
+Keep [R2d.2](theorems/delayed-records.md) open. Alternate with
+[P09d.4](open-problems/P09.md) by comparing the same internal records
+under matched loads. Hold the rule and budget fixed across dimensions.
+P02b, P04b, O02c and R04 remain open. Use fresh review, update ledgers
+and commit.

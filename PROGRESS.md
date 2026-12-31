@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [R2d](open-problems/Relational.md) · **Parallel** [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
+**Active** [R1c/R3c](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
 
 ## 2026-12-30 · R00–R02
 
@@ -407,3 +407,13 @@ between resonances and adds a priced ready register. The experiment
 still supplies interventions, a parameter and a tensor decomposition.
 Autonomous time, space independent of the clock and universal
 backreaction remain open. Alternate with [P09d.4](open-problems/P09.md).
+
+## 2026-12-31 · R1b.1, R3b.1 and R4a · Records, displacement and dimension
+
+**Change.** Move from supplied writes and comparison times to actual finite tapes and reversible propagation with neighboring counters. [A48–50](assumptions/) keep a contact graph, ready state and common logical delay explicit. The active Hamiltonian still has an evolution parameter. R2d.2 remains open.
+
+**Evidence.** [T45](theorems/relational-echo.md) repairs a binary cancellation on the square. Both corrected rules recover the same distance on 7,521 pairs per rule over 771 graphs. An analytic isometry gives order independence and a cone-volume law. Two loads with equal initial total and individual interaction-term energy distributions change the leading receipt probability in opposite directions while leaving hop distance fixed. [T46](theorems/record-brackets.md) gives an exact arbitrary-graph lag obstruction and a two-qubit path-dependence control. [T47](theorems/record-dimension.md) supplies fixed-degree alternatives with growth exponents zero to four. A finite local transcript can conceal compactification. This is an identifiability result.
+
+**Checks.** Python 3.12.16, pinned dependencies, **python check.py** completed 52 scripts in the exported tree. **cd formal-proofs && lake build** passed on Lean 4.19.0 with 220 axiom reports including 29 new. See [proof scope](formal-proofs/README.md) for inputs and analytic steps. Internal adversarial checks of the clocks, reverse entry and matched-energy comparison. No external review or priority claim.
+
+**Next.** [R1c/R3c](open-problems/Relational.md) separates a genuine carrier route from rescheduling using delayed reads on the two-clock diamond. Retain P09d.4 for internal loading measurements. Time selection, independent spatial transport, three large dimensions and a universal gravitational response remain open.

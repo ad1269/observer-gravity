@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. Begin with [R2d](open-problems/Relational.md). Retain [P09d.4](open-problems/P09.md) as the parallel top-down comparison. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
+Checkboxes refer to the stated evidence only. Begin with [R1c/R3c and retain R2d.2](open-problems/Relational.md). Retain [P09d.4](open-problems/P09.md) as the parallel top-down comparison. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
 
 ## M0 · Baseline
 
@@ -15,14 +15,19 @@ Checkboxes refer to the stated evidence only. Begin with [R2d](open-problems/Rel
 R1–R5 here are relational milestones. The older zero-padded R00–R04 entries above remain baseline IDs.
 
 - [x] R1a Bound [conditional modular clock readings](theorems/modular-clock.md) from a stationary state. Exact and noisy results with specified readouts.
-- [ ] R1b Explain sequential records and implementation of a modular step using only physical subsystems.
+- [x] R1b.1 Construct [local sequential records](theorems/relational-echo.md) with finite clocks and a fixed Hamiltonian under A48. Compare the stationary history, closed propagation and symmetric bath.
+- [ ] R1b Explain sequential records and implementation of a modular step using only physical subsystems. Derive or select the dynamics and readiness without importing an external evolution parameter.
+- [ ] R1c Determine how much of the history must be path independent when delayed readers are included.
 - [x] R3a Test [record transfer by a commutator](theorems/modular-route.md), [pulse limits](theorems/modular-defect.md) and [action cost](theorems/modular-words.md). Finite routing within a supplied factorization.
 - [x] R2a Test [two overlapping clocks](theorems/modular-gluing.md) and derive the [many-copy threshold](theorems/modular-degree.md). Separate marginal compatibility from predictions after writing.
 - [x] R2b Rule out [one global modular clock](theorems/global-clock.md) matching both equal-sign triples at any fixed positive calibration. Exact and finite-window obstructions under A45.
 - [x] R2c Derive a [classical witness](theorems/classical-clock.md) for the full-marginal obstruction and [construct a model](theorems/classical-history.md) for the shared records alone.
 - [x] R2d.1 Obtain [lower and upper bounds](theorems/delayed-records.md) on delayed disagreement with no ready ancilla. A coherent flag improves the diagonal example.
 - [ ] R2d.2 Determine the optimal error at a fixed spectral floor and test the effect of a ready memory.
+- [x] R3b.1 Infer [contact distance](theorems/relational-echo.md) and test the [edge commutator ansatz](theorems/record-brackets.md) on actual receipt sectors. The reverse bracket fails.
 - [ ] R3b Generate a spatial displacement independent of clock flow on observable records and test both mixed brackets.
+- [ ] R3c Test displacement of a separate private carrier on the two-clock diamond with delayed verification.
+- [x] R4a Bound [dimension inference](theorems/record-dimension.md) from finite transcripts at fixed contact degree. Distinguish deterministic and independently seeded backgrounds.
 - [ ] R4 Recover locality and dimension without a preassigned chart.
 - [ ] R5 Reproduce the two echo tests of P09d.3 with internal observers and compare loaded responses with P09d.4.
 

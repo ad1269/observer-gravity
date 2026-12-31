@@ -8,6 +8,17 @@ An open research program on quantum information and gravity. The immediate probl
 
 [Roadmap](ROADMAP.md) · [Progress](PROGRESS.md) · [P02](open-problems/P02.md) · [O01](open-problems/O01.md) · [Results](theorems/README.md) · [Session prompt](NEXT.md)
 
+**Two observers and a distance.** A [fixed quantum interaction](theorems/relational-echo.md)
+can store a message, reply and acknowledgment in two local memories.
+Both observers infer the shortest contact distance on every completed
+history. The contacts, ready state and clock coordination are supplied.
+A [one-tick lag](theorems/record-brackets.md) rules out a class of
+candidate spatial shifts. [Five comparison geometries](theorems/record-dimension.md)
+have identical short local histories and different growth dimensions.
+Matching total and individual local energy distributions still permits
+opposite changes in early receipt probability at fixed distance.
+[Next test](open-problems/Relational.md).
+
 **Relational foundations.** A static quantum state can give [readable
 conditional clock records](theorems/modular-clock.md). In a
 [three-qubit example](theorems/modular-route.md), overlapping modular
