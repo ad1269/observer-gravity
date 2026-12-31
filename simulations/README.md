@@ -194,3 +194,12 @@ Run **python check.py surface_reader wave_kinetic local_reader paired_wave paire
 * [paired_wave.py](paired_wave.py) checks [T58](../theorems/paired-wave.md) by independent fermion and boson spectra, overlaps, signed profiles and a trapped excitation.
 * [paired_reader.py](paired_reader.py) evolves the two-site [T58](../theorems/paired-wave.md) reader with and without the partner sector.
 * [wave_shell.py](wave_shell.py) checks the free [T58b](../theorems/wave-shell.md) variance for a face and a thick sample.
+
+## P09d.7 and R1e/R3e
+
+Run **python3 check.py boundary_load deadline quantum_load removal_sum**. No measurement sampling. Each note gives the approximation and independent analytic claims.
+
+* [boundary_load.py](boundary_load.py) checks [T59](../theorems/boundary-load.md) with finite matter boxes, an infinite Green function, occupation shifts and round-trip times.
+* [deadline.py](deadline.py) checks [T60](../theorems/deadline.md) with wave covariances, coherent routing, number blocks and a bound-state kernel.
+* [quantum_load.py](quantum_load.py) checks [T61](../theorems/quantum-load.md) with Hermite and Laguerre bases, boundary forces and virial residuals.
+* [removal_sum.py](removal_sum.py) checks [T62](../theorems/removal-sum.md) with displaced Fock cutoffs, seed 62, two-site spectra, weak-coupling scaling, a four-site equal-energy bit and constants for the volume-independent proof.
