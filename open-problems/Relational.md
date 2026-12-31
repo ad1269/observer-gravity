@@ -1,4 +1,4 @@
-# Relational foundations · R1j and R3j
+# Relational foundations · R1k and R3k
 
 **Program.** Can a quantum state and its accessible subalgebras support clocks and spatial transport without assumed spacetime? Start with finite tensor factors. Their identification, allowed comparisons and internal symmetry are substantial inputs. The target omits external geometry and time. Distinguish that target from the supplied generator in the R1b dynamics. Use [A41–57](../assumptions/). R1–R5 refer to this track, separate from the old R00–R04 baseline.
 
@@ -104,8 +104,17 @@ Pair with [P09d.11](P09.md). Begin with T68's square. Let a carrier cross betwee
 
 **Result.** [T70](../theorems/moving-cut.md) distinguishes programmed crossings, independent hopping, coherent order and timing resolution. [T71](../theorems/nested-clock.md) recovers tree distance given physical switches and tests cycles with a different probe. [T72](../theorems/boundary-counter.md) records energy imports in another model. These are separate controlled experiments.
 
-## R1j/R3j · Active · Can an independent observer read the junction?
+## R1j/R3j · Restricted resolution · Can an independent observer read the junction?
 
 Pair with [P09d.12](P09.md). Launch a packet at an unknown time at the [T74 junction](../theorems/band-junction.md). Start with its degenerate conversion bit. Replace the prescribed final readout by a finite arrival-triggered clock and reserve. Compare a nonreturning packet, a reflected packet, and delayed re-emission by a trapped state. Bound failure and disturbance against the same dynamics with the detector removed. Define a timing window and price how it is established.
 
 Use the same edge hardware for carriers with different speeds. Can both recover the same contact count when one splits into two? Require a rule for whose bit continues across a split, check the inverse process and test interference on a loop. Expose any identification of cells provided by the experimenter. Compare the recovered count to arrival delays after changing only the junction energy.
+
+**Result.** [T76](../theorems/junction-clock.md) stops a clock on conversion and discriminates two free delays. Its physical time record is reversible. Recoil needs an extra transport mark on the excited head. Five supplied contacts survive on joint events across carriers. Independent origin of time, persistent reset and identification of contacts are still open.
+
+## R1k/R3k · Active · Can the observer identify motion itself?
+
+1. **Time.** Compare the two internal energies of the moving head at fixed momentum. Build the preparation and final phase comparison into one experiment. Include the phase reference and use one analyzer across inputs. Report joint and conditional accuracy, failures, time window, aliasing and disturbance. Challenge the gap prediction in [T77](../theorems/energy-current.md) with momentum spread, bound branches and a clock whose reference recoils too.
+2. **Space.** Give observers two independently writable and readable record algebras but hide the contact labels. Construct two realizations with identical allowed record histories in which one hop is respectively internal or crosses a boundary. Then add one comparison operation, such as a local reversible tag controlled by one independently addressable memory. Characterize which cuts become identifiable up to relabeling. A protocol that presupposes all edge switches fails this stronger test.
+
+Pair with [P09d.13](P09.md). Test whether the releasing split preserving parity still lets the observer read a separation on one launch. No dimensional selection follows from a one-dimensional regulator.
