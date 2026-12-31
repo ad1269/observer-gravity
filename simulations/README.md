@@ -164,3 +164,11 @@ Run **python check.py modular_** from the repository root.
 * [modular_degree.py](modular_degree.py) tests [T41b](../theorems/modular-degree.md) in the symmetric outer spin representation for seven copy counts through 32. Also checks the consistent mixture for arbitrary count via its one-outer marginal. Double precision checks use tolerance $2\times10^{-10}$ for identities. The analytic proof of necessity includes lower spins.
 * [modular_global.py](modular_global.py) tests [T42](../theorems/global-clock.md). Exact Pauli expansions, rational positive matrix certificates, interval bounds for the finite time filters and deterministic double-precision controls with two states at four rates. See §6 for errors and scope.
 * [modular_classical.py](modular_classical.py) tests [T43](../theorems/classical-clock.md) and [T44](../theorems/classical-history.md). Exact symbolic formulas, a 16-setting witness, 264 deterministic rules, three diagonal flags, four [coherent flags](../theorems/delayed-records.md), two-step histories and a private readout. No random samples. Absolute tolerance $3\times10^{-11}$.
+
+## R1b, R3b and R4a
+
+Run **python check.py relational_echo record_brackets record_dimension**. No sampling.
+
+* [relational_echo.py](relational_echo.py) checks [T45](../theorems/relational-echo.md) by exact wave and tape arithmetic for connected graphs of 2–5 sites and all legal-cut edges on two lines. Matrix exponentials and the modular identity use absolute tolerance 3e-10. Also checks the earliest coefficient, reflection and matched load controls.
+* [record_brackets.py](record_brackets.py) checks [T46](../theorems/record-brackets.md) on 12 ring and source combinations. Exact signed products, receipt projections and symbolic two-bit diamond ranks.
+* [record_dimension.py](record_dimension.py) checks [T47](../theorems/record-dimension.md) with fixed valence eight, periods 5, 7, 9 and zero to four unwrapped directions. Explicit integer waves, ball counts and an independent-bit comparison at period 8. Displayed logarithms are numerical.
