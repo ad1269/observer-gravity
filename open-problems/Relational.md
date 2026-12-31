@@ -58,10 +58,17 @@ At $h=1$ keep A47 in four qubits. Fix the full shared density matrix, initial tr
 
 **Answer under A51.** [T48](../theorems/route-reader.md) gives the two-reader classification, a paid independent route and an obstruction for both clock lags with arbitrary unitary edge data. [T49–51](P09.md) distinguish pinned echoes, moving source records and loaded spectra. A complete dynamical comparison including matched stress, clocks and moving relays is open.
 
-## R1d/R3d · Active · Is the relative comparison physically available?
+## R1d/R3d · Restricted resolution · Is the relative comparison physically available?
 
 At fixed finite gap, use [T52b](../theorems/relative-beat.md) and [T53](../theorems/harmonic-binding.md). Begin with two neighboring sites with two alternative source configurations of identical dressed energy. Model the label mixer, its clock, transported charge and battery explicitly. A global off-diagonal matrix element between labels is presently a supplied operation.
 
 1. Construct a finite local Hamiltonian that prepares the two branches and transfers their phase to one readable bit. Compare an exchange of equal contacts with a redistribution that changes their binding. Include source dressing of the apparatus and keep total costs fixed between arms.
 2. At positive gap, bound readout contrast and time with a finite occupation cutoff. State the order of the thermodynamic, gap, mixer and cutoff limits. A nonzero overlap of formal ground states is insufficient for bounded-cost preparation.
 3. Compare the same experiment allowing an isolated battery to compensate energy. If the visibility premise becomes false, identify a reason the extra energy participates in the response, or retain this counterexample. Coordinate with [P09d.6](P09.md).
+**Result.** [T57](../theorems/local-reader.md) prices a bare label reader with a coupled reserve, and finds an independent battery loophole. [T58](../theorems/paired-wave.md) extends it to a prepared paired wave ground sector. A physical reason for the reserve to couple, independent gain calibration and passive control of stored records remain open.
+
+## R1e/R3e · Active · Which records can a finite observer gather?
+
+Use the measurements of [T55](../theorems/surface-reader.md) and [T58b](../theorems/wave-shell.md). Hold the total phase reference budget fixed before growing the region. Put a finite clock at the receiver. For two nested sets of accessible sites, bound the advantage at fixed report deadline with local links. Compare a field average with an optimized measurement. Vary the deadline after the access test.
+
+Add a one-way output. Compare escaped identical states with escaped orthogonal states under the same no-return rule. Measure both the source interference and the best record available at each receiver. Keep the complete state and energy budget. A horizon interpretation requires an independent causal model. A static large-distance limit does not supply one. Repeat with the loaded mode of [P09d.7](P09.md).
