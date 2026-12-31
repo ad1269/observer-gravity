@@ -161,6 +161,11 @@ The observer operations and the propagation medium have separate constructions.
 | [T52b](relative-beat.md) | A55. Relative beats remove a visibility divergence. Saturation defeats the next binding test. | Analytic torque and flux bounds, finite and bulk controls |
 | [T53](harmonic-binding.md) | A56. An equal-energy visibility criterion selects the coupling of all static binding in a harmonic model. | Analytic equivalence, finite truncations, Lean tuning and graph identity |
 | [T54](wave-vacuum.md) | A57. Conditional dimension filter. In the canonical wave model a separated vacuum Hessian obstructs the scalar matching law. | Analytic and numerical controls |
+| [T55](surface-reader.md) | A58. A growing detector face retains a one-bit charge test. Fixed click noise erases it. Two-state references restore contrast. | Analytic, heat integrals, finite convolution, Lean algebra |
+| [T56](wave-kinetic.md) | A59. Local kinetic and bond changes cannot remove the separated scalar vacuum term in three and four dimensions. | Analytic asymptotics, spectral and lattice checks |
+| [T57](local-reader.md) | A60. Bounded-time neutral preparation from an empty medium selects the binding law when energy is balanced through the contacts. | Analytic, two-site dynamics, Lean conditional inequality |
+| [T58](paired-wave.md) | A61. A matched fermion sector gives vacuum cancellation, conditional visibility and a finite controller. A localized excitation violates universality. | Analytic, spectra, finite evolution, Lean graph factorization and paired sum |
+| [T58b](wave-shell.md) | A61. A thin-face field average loses contrast while measurements across several thick regions resolve charge. | Analytic and free-kernel quadrature |
 
 [R1d/R3d](../open-problems/Relational.md) · [P09d.6](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
 These results distinguish conditional readings, active gates and genuine histories. The engineered dynamics in T45 still needs a physical selection principle. An independent spatial translation remains open.
