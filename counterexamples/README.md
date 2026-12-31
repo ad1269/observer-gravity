@@ -59,3 +59,16 @@ Each proposed implication should be tested against these cases. A stronger premi
 ## Resource bounds
 
 A localized ensemble obeying the vacuum relative-entropy upper bound 2πR Ē/(ℏc) obeys ln m−h₂(ε)−ε ln(m−1) ≤ 2πR Ē/(ℏc) by Fano, accessible information and the ensemble relative-entropy decomposition. Assume uniform messages, finite entropies and a decoder in the bounded algebra. The perfect bit costs at least ℏc ln 2/(2πR) under those hypotheses. The separate translated-detector coefficient 0.4042 ℏc/L remains a prior estimate to rederive. Neither calculation includes a universal self-gravity law for the reader.
+
+## Relational tests · R1 and R3
+
+| Candidate inference | Counterexample or obstruction | Surviving question |
+|---|---|---|
+| A nonflat marginal supplies observable succession | [T38](../theorems/modular-clock.md) the marginal is unchanged. The pure Schmidt example and its dephased version share both marginals and differ in Fourier readings | Which reference measurements can an internal observer implement? |
+| Additional dimensions can make a fixed-step modular clock perfect | [T38](../theorems/modular-clock.md) the mixed-state bound is independent of ambient dimension | Approximate records, nonuniform priors and costs |
+| Pair data fix a global direction of time | [T39](../theorems/modular-route.md) opposite orientations and the maximum entropy midpoint have identical pair logarithms | Measure a three-body statistic |
+| Any nonzero commutator transports a message | [T40](../theorems/modular-defect.md) a product with a spectator allows an entirely one-sided action | Test endpoint interventions |
+| Small conditional mutual information forbids signaling | [T40](../theorems/modular-defect.md) rare preparations. [T40b](../theorems/modular-words.md) long words even with a uniform spectral floor | Bound both preparation and action |
+| Commuting and noncommuting overlaps have the same action exponent | [T40b](../theorems/modular-words.md) six signed operations send a perfect bit at the smaller power | Scaling for higher-dimensional overlaps |
+| Identical overlaps ensure a consistent universe | [T41](../theorems/modular-gluing.md) at $\cosh h>2+\sqrt5$ two equally oriented triples are incompatible | Reversing one sign restores a state but fails the forward write test |
+| Relational consistency always bounds the number of neighbors | [T41b](../theorems/modular-degree.md) arbitrarily many outer copies for $\cosh h\le3/2$ | Test overlapping pairs arranged in cycles |
