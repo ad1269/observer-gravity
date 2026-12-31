@@ -150,6 +150,9 @@ The observer operations and the propagation medium have separate constructions.
 | [T43](classical-clock.md) | A46. Three classical write rules at 16 settings exclude any faithful global clock with both full marginals. Exact agreement forces a bound on hidden coherences. | Analytic, symbolic and numerical checks, Lean bit and spectral identities |
 | [T44](classical-history.md) | A47. One faithful model reproduces all shared classical histories and initial triple bit distributions. A later comparison of private bits has a rank obstruction. | Analytic construction, numerical tests, Lean diagonal and branch induction |
 | [T44b](delayed-records.md) | A47. Repeated shared resets locate the hidden bit in the exterior. Bounds on the delayed private error improve with the three-level spectrum and a coherent flag. | Analytic and four numerical controls |
+| [T45](relational-echo.md) | A48. Local reversible histories recover the same echo distance. A cone volume controls the earliest unconditioned stamp. Matched energy distributions can give opposite changes in that coefficient. | Analytic, exact records and loading ratios, finite dynamics, Lean fronts and decoding |
+| [T46](record-brackets.md) | A49. A one-site lag isolates every edge weight in the reverse bracket. Clock words cannot move data independently at identical full readings. | Analytic, signed ring tests and exact diamond ranks, Lean two-clock entry |
+| [T47](record-dimension.md) | A50. At degree eight the local horizon can hide zero to four large directions. Deterministic and independently seeded probes have different thresholds. | Analytic, integer controls, Lean deterministic transcript and sharpness |
 
-[R2d experiment](../open-problems/Relational.md) · [Review through R2a](../open-problems/Relational-review.md).
-These results distinguish conditional readings, active gates and genuine histories. No paid autonomous modular clock or independent spatial translation has been derived.
+[R1c/R3c and R2d](../open-problems/Relational.md) · [Review through R2a](../open-problems/Relational-review.md).
+These results distinguish conditional readings, active gates and genuine histories. The engineered dynamics in T45 still needs a physical selection principle. An independent spatial translation remains open.
