@@ -1,6 +1,6 @@
 # Results ledger
 
-The register [A01–A85](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
+The register [A01–A89](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
 
 ## T01 · Energy ambiguity (finite, A01–02)
 
@@ -191,7 +191,11 @@ The observer operations and the propagation medium have separate constructions.
 | [T80](record-cuts.md) | A83. Two memories cannot identify a hidden cut. One additional comparator can distinguish crossing ranks. Reaction triples recover a graph under coincidence. | Intertwining proof, algebraic checks, Lean history induction |
 | [T81](reciprocal-records.md) | A84. Composite readings give a one-positive form. Two triangles per test direction diagnose reciprocal quantum filters. | Analytic bound, rational counterexamples, Lean cone theorem |
 | [T82](collision-kinematics.md) | A85. A Galilean model conserves Lorentzian readings. Changing the sum of rest energies constrains the dispersion with further assumptions. | Analytic collision theorem, controls, Lean drift identities |
+| [T83](role-exchange.md) | A86. Compare complex return amplitudes by exchanging two complete collision rails. Common separable dressing fails. A moving elastic correction is forced for a specified first-order vertex. | Analytic scattering, bound poles, quadrature, Lean identities |
+| [T84](local-clock.md) | A87. A two-head contact reads a finite relative phase. A constant gap fails to identify inverse momenta. | Scattering and packet numerics |
+| [T85](record-transport.md) | A88. A symmetry on sharp records has one common ring map. Three coherent control tests bound residual error including the head. Pooling loses joint records. | Conditional proof and exact elimination |
+| [T86](exchange-loops.md) | A89. Equal-occupation comparisons probe cycles of bounded length. A six-channel example needs three coherent uses. | Exact copy bound and enumeration |
 | [Comparison](closed-light.md) | Closed Maxwell waves, topology and a proposed electromagnetic coupling. | Independent geometry and arithmetic checks |
 
-[R1l/R3l](../open-problems/Relational.md) · [P09d.14](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
+[R1m/R3m](../open-problems/Relational.md) · [P09d.15](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
 These results distinguish conditional readings, active gates and genuine histories. The engineered dynamics in T45 still needs a physical selection principle. An independent spatial translation remains open.
