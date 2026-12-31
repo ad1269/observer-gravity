@@ -259,3 +259,7 @@ T51, T52b and T54 have no standalone Lean formalization. See the [result ledger]
 ## T55, T57, T58 · Finite parts
 
 [SurfaceReader](ObserverGravity/SurfaceReader.lean) adds 15 axiom reports. Two use propext alone, the rest propext and Quot.sound. Clean build total 267. Integer statements include factorization and the sign ambiguity of intensity, equal nonnegative inferred charges on a distinct-binding pair, the squared error budget, graph exterior equality, a conditional preparation-time inequality with denominators cleared, the signed-profile quadratic form and mode sum. The real measurement maps, growth estimates, spectral pairing, ground states and evolution bounds remain analytic. T56 and T58b have no Lean spectral proof.
+
+## T59, T61, T62 · Finite parts
+
+[BoundaryLoad](ObserverGravity/BoundaryLoad.lean) adds 25 axiom reports. One uses propext alone, 22 also use Quot.sound and two additionally use Classical.choice. Clean build total 292. The integer statements cover a finite boundary identity, bilinear matter, reciprocity and one-site increments, calibrated transition paths with an anchor, the upper-trap form bound and occupation concavity under variational premises. They include a subtracted virial identity, the cleared local decay step and moment bounds for finite spectra with nonnegative integer gaps and weights. The spectral identity is an input to the last implication. The quantum operators, existence proofs, infinite graphs and detector arguments remain analytic.
