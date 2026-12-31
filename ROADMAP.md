@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. Begin with [R1c/R3c and retain R2d.2](open-problems/Relational.md). Retain [P09d.4](open-problems/P09.md) as the parallel top-down comparison. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
+Checkboxes refer to the stated evidence only. Begin with [P09d.6](open-problems/P09.md) and [R1d/R3d](open-problems/Relational.md). Retain R2d.2 and the loaded-propagation problem in P09d.4. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
 
 ## M0 · Baseline
 
@@ -17,7 +17,8 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
 - [x] R1a Bound [conditional modular clock readings](theorems/modular-clock.md) from a stationary state. Exact and noisy results with specified readouts.
 - [x] R1b.1 Construct [local sequential records](theorems/relational-echo.md) with finite clocks and a fixed Hamiltonian under A48. Compare the stationary history, closed propagation and symmetric bath.
 - [ ] R1b Explain sequential records and implementation of a modular step using only physical subsystems. Derive or select the dynamics and readiness without importing an external evolution parameter.
-- [ ] R1c Determine how much of the history must be path independent when delayed readers are included.
+- [x] R1c Classify [delayed readers](theorems/route-reader.md) on the two-site diamond under A51.
+- [ ] R1d Construct a paid internal comparison of dressed ground states at fixed energy.
 - [x] R3a Test [record transfer by a commutator](theorems/modular-route.md), [pulse limits](theorems/modular-defect.md) and [action cost](theorems/modular-words.md). Finite routing within a supplied factorization.
 - [x] R2a Test [two overlapping clocks](theorems/modular-gluing.md) and derive the [many-copy threshold](theorems/modular-degree.md). Separate marginal compatibility from predictions after writing.
 - [x] R2b Rule out [one global modular clock](theorems/global-clock.md) matching both equal-sign triples at any fixed positive calibration. Exact and finite-window obstructions under A45.
@@ -26,8 +27,10 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
 - [ ] R2d.2 Determine the optimal error at a fixed spectral floor and test the effect of a ready memory.
 - [x] R3b.1 Infer [contact distance](theorems/relational-echo.md) and test the [edge commutator ansatz](theorems/record-brackets.md) on actual receipt sectors. The reverse bracket fails.
 - [ ] R3b Generate a spatial displacement independent of clock flow on observable records and test both mixed brackets.
-- [ ] R3c Test displacement of a separate private carrier on the two-clock diamond with delayed verification.
+- [x] R3c Test [a separate carrier](theorems/route-reader.md) on the two-clock diamond with delayed verification. A paid route works. Strong bracket closure fails.
+- [ ] R3d Price physical exchange between two alternatives including the medium and battery.
 - [x] R4a Bound [dimension inference](theorems/record-dimension.md) from finite transcripts at fixed contact degree. Distinguish deterministic and independently seeded backgrounds.
+- [x] R4b Test a [conditional dimension filter](theorems/wave-vacuum.md) for Gaussian records with two supplied dispersions. The full wave model fails the energy test.
 - [ ] R4 Recover locality and dimension without a preassigned chart.
 - [ ] R5 Reproduce the two echo tests of P09d.3 with internal observers and compare loaded responses with P09d.4.
 
@@ -68,6 +71,10 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
     - [x] P09d.2 Test a [clock with reference transport](theorems/mobile-clock.md) and relative readouts. Three distinct responses remain in a finite quotient. [Continuum comparison](theorems/material-reference.md) separates coordinate closure from relative speeds. Both architectures fail the physical mixed law.
     - [x] P09d.3 Test [interaction coincidences and recoverable copies](theorems/interaction-events.md). Counterexamples in finite models. Derive [conditional cone selection](theorems/echo-geometry.md) and a [quantum vacuum front](theorems/incidence-front.md). The physical mixed law is still open.
     - [ ] P09d.4 Load two microscopically different realizations of the same front with one energy source. Test mixed and triangle returns and the physical stress independently, including recoil.
+
+    - [x] P09d.4a Derive the [two-load criterion](theorems/incidence-load.md) with pinned sources and [local recoil discriminator](theorems/recoil-readout.md). A [responsive medium](theorems/dressed-source.md) fails the common band test.
+    - [x] P09d.5 Test [static attraction](theorems/record-force.md), [binding corrections](theorems/relative-beat.md) and [harmonic source selection](theorems/harmonic-binding.md). The [canonical wave control](theorems/wave-vacuum.md) fails at second order.
+    - [ ] P09d.6 Test separated vacuum energy when sources change the kinetic and bond terms. Derive a constraint or exhibit a surviving obstruction.
 
 ## M3 · Restricted theorem
 

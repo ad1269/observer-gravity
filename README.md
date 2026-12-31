@@ -8,6 +8,24 @@ An open research program on quantum information and gravity. The immediate probl
 
 [Roadmap](ROADMAP.md) · [Progress](PROGRESS.md) · [P02](open-problems/P02.md) · [O01](open-problems/O01.md) · [Results](theorems/README.md) · [Session prompt](NEXT.md)
 
+**From records to a static field.** A [later reader](theorems/route-reader.md)
+can distinguish a real carrier route from a change of schedule. Four
+[mixed echoes](theorems/incidence-load.md) select a common pinned response
+in a fixed family. [Local recoil](theorems/recoil-readout.md) and a
+[full source calculation](theorems/dressed-source.md) expose different
+dynamics despite identical frozen propagation.
+
+The same contact coupling gives [attraction and clock shifts](theorems/record-force.md).
+[Relative clocks](theorems/relative-beat.md) avoid a divergence in a single
+clock's loss of visibility. In a [harmonic medium](theorems/harmonic-binding.md)
+a condition on coherent comparison at equal energy selects an exact
+static energy law related to Einstein's **1912 scalar model**. The result
+covers held sources and their binding energy. It assumes a lattice, an
+evolution law and a restricted comparison menu. The [wave version](theorems/wave-vacuum.md)
+fails through its vacuum energy. Neither universal coupling of all sectors
+nor Einstein spacetime has been obtained.
+[Next tests](NEXT.md).
+
 **Two observers and a distance.** A [fixed quantum interaction](theorems/relational-echo.md)
 can store a message, reply and acknowledgment in two local memories.
 Both observers infer the shortest contact distance on every completed

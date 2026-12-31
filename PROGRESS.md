@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [R1c/R3c](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
+**Active** [P09d.6](open-problems/P09.md) and [R1d/R3d](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-30
 
 ## 2026-12-30 · R00–R02
 
@@ -417,3 +417,13 @@ backreaction remain open. Alternate with [P09d.4](open-problems/P09.md).
 **Checks.** Python 3.12.16, pinned dependencies, **python check.py** completed 52 scripts in the exported tree. **cd formal-proofs && lake build** passed on Lean 4.19.0 with 220 axiom reports including 29 new. See [proof scope](formal-proofs/README.md) for inputs and analytic steps. Internal adversarial checks of the clocks, reverse entry and matched-energy comparison. No external review or priority claim.
 
 **Next.** [R1c/R3c](open-problems/Relational.md) separates a genuine carrier route from rescheduling using delayed reads on the two-clock diamond. Retain P09d.4 for internal loading measurements. Time selection, independent spatial transport, three large dimensions and a universal gravitational response remain open.
+
+## 2026-12-31 · R1c/R3c, R4b and P09d.4a–5 · Can shared records select gravity?
+
+**Prior and change.** T45 recovered distance on a provided graph. T46 excluded a class of clock-generated shifts. [T48](theorems/route-reader.md) adds delayed occupation and coherent comparisons, a paid marker route and a second lag. Even with arbitrary unitary edge data the lag obstruction survives. [T49](theorems/incidence-load.md) tests two incidence networks at equal contact budgets. Four mixed comparisons select uniform dilution in the specified pinned class. [T50](theorems/recoil-readout.md) supplies two internal recoil flags. In [T51](theorems/dressed-source.md) the two loaded quadratic bands split in every direction despite matching frozen cones.
+
+**Gravity.** [T52](theorems/record-force.md) holds kinetic contacts in the same spin medium. Like charges attract, kinetic clocks shift and an inert gap stays unchanged. A diagonal term restores the first binding response. [T52b](theorems/relative-beat.md) shows a remaining cubic charge mismatch and an infrared advantage of relative clocks. [T53](theorems/harmonic-binding.md) changes the saturating medium to oscillators. A conjectured coherent comparison at equal energy selects exact proportionality of the distant charge and the static energy change, including binding, within A56. The squared response obeys a discrete form of the 1912 Prague scalar equation. A bypass battery invalidates the premise. [T54](theorems/wave-vacuum.md) keeps the wave vacuum energy and finds a nonlocal second-order obstruction. A conditional dimensional filter admits three or four large directions for the working quadratic model. Neither dimension nor GR is derived.
+
+**Verification.** Fresh staged export on Python 3.12.16 with pinned packages, **python check.py** passed all 59 scripts. Lean 4.19.0 **lake build** passed with 252 axiom reports, including 32 additions. [Formal scope](formal-proofs/README.md) and [checks](simulations/README.md) list the separation of algebra, analytic proofs and numerical evidence. Internal adversarial review of the spectral, torque, visibility and vacuum arguments. External replication pending. No priority claim.
+
+**Next.** [P09d.6](open-problems/P09.md) varies the kinetic and bond response before recomputing the separated vacuum Hessian. [R1d/R3d](open-problems/Relational.md) asks whether a finite, energy-accounted observer can implement the T53 comparison itself. Loaded reliable fronts, physical constraints, general matter and the tensor sector remain open.

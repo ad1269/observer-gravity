@@ -1,23 +1,11 @@
 # Next research session
 
-Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md, [A41–50](assumptions/),
-the [R1c/R3c experiment](open-problems/Relational.md) and [T45](theorems/relational-echo.md),
-[T46](theorems/record-brackets.md), [T47](theorems/record-dimension.md).
-Run **python check.py relational_echo record_brackets record_dimension** and
-**cd formal-proofs && lake build**. Inspect the [scope of the proofs](formal-proofs/README.md).
+Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md and [A51–57](assumptions/).
+Start with [P09d.6](open-problems/P09.md) together with [R1d/R3d](open-problems/Relational.md).
 
-**Can observers agree on their tapes while a carrier still moves independently?**
-Start with the two-clock diamond. Hold fixed the public tape algebra and
-both readings. Compare two orders on an initially private one-excitation
-marker. Add a later local reader to each side. If later writes recover
-which order occurred, identify exactly what must count as a physical
-event. Test the reverse bracket on a one-lag input before adding sites.
-Account for the ready memory, coupling, recoil and interaction energy.
-A ground space fixed by all transport loops cannot implement an independent
-loop action on arbitrary data.
+**Central comparison.** [T53](theorems/harmonic-binding.md) selects a static scalar coupling by requiring coherent comparison of equal-energy arrangements. [T54](theorems/wave-vacuum.md) shows why simply giving that field a linear dispersion fails. The next test lets a local source perturb kinetic and bond energies as well, retaining the vacuum Hessian. Does the unwanted separated part cancel? Independently check whether a paid local reader can realize even one equal-energy comparison without a bypass battery.
 
-Keep [R2d.2](theorems/delayed-records.md) open. Alternate with
-[P09d.4](open-problems/P09.md) by comparing the same internal records
-under matched loads. Hold the rule and budget fixed across dimensions.
-P02b, P04b, O02c and R04 remain open. Use fresh review, update ledgers
-and commit.
+Run **python check.py route_reader incidence_load recoil_readout dressed_source record_force relative_beat harmonic_binding** and **cd formal-proofs && lake build**.
+Check [proof boundaries](formal-proofs/README.md). Try to break the order of limits, especially zero gap at finite volume, and test the uncoupled battery exception. The static scalar is related to Einstein's 1912 model. It has no dynamical spatial metric or spin-two waves. The velocity of the fastest reliable loaded record remains unknown.
+
+Retain R2d.2, P09d.4, P02b, P04b, O02c and R04. Use independent review, maintain the ledgers and commit.
