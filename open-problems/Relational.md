@@ -1,4 +1,4 @@
-# Relational foundations · R1d and R3d
+# Relational foundations · R1h and R3h
 
 **Program.** Can a quantum state and its accessible subalgebras support clocks and spatial transport without assumed spacetime? Start with finite tensor factors. Their identification, allowed comparisons and internal symmetry are substantial inputs. The target omits external geometry and time. Distinguish that target from the supplied generator in the R1b dynamics. Use [A41–57](../assumptions/). R1–R5 refer to this track, separate from the old R00–R04 baseline.
 
@@ -83,6 +83,12 @@ Price the phase background and replace simultaneous swaps by sequential energy-c
 
 **Result.** [T62b](../theorems/permanent-record.md) proves a necessary and sufficient site count for perfect discrimination over arbitrary masks in the collection box. An autonomous bounded-energy controller cannot prepare the opposite full branch quickly. The fixed reference preparation and capture model are still assumptions.
 
-## R1g/R3g · Active · Price the field and test charge-matched access
+## R1g/R3g · Partial resolution · Price the field and test charge-matched access
 
 Compare [P09d.9](P09.md) alternatives on the same distant masks. Estimate the residual number after removing the predicted mean. Test a collective coupling to one smooth mode with a hard battery ceiling instead of independent swaps. Explicitly supply any reference state or time-dependent gain, count its cost, and compare with a passive receiver. Keep the energy budget for preparing the branch separate from the work of capturing the record.
+
+**Result.** [T64](../theorems/regular-charge.md) controls the total displaced exterior occupation. [T65](../theorems/charge-crossing.md) distinguishes a cheap collective pointer from a global spectral operation and proves a strict support obstruction. [T66](../theorems/dimension-wave.md) prices the static field and derives a conditional dimensional filter. A physical finite receiver has additional costs.
+
+## R1h/R3h · Active · Can a finite observer actually measure the flux?
+
+Use [P09d.10](P09.md). Start with one plaquette, two matter sites and a compensating boundary. Can gauge-invariant probes at each link transfer the flux sum to a degenerate memory with a finite clock and hard battery while leaving the state close enough for the next reader? Give the time to return a bit. Then remove one link or impose fixed imprecision per reading, and compare cumulative noise to T66's correlated shells. Explain which physical principle would make the entire exterior record necessary. As an independent geometry control, compare the first echoes for the two [closed spaces](../theorems/closed-light.md) at equal clock calibration.
