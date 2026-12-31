@@ -1,6 +1,6 @@
-# Relational foundations · R1 and R3 toward R2d
+# Relational foundations · R1c and R3c
 
-**Program.** Can a quantum state and its accessible subalgebras support clocks and spatial transport without assumed spacetime? Start with finite tensor factors. Their identification, allowed comparisons and internal symmetry are substantial inputs. No coordinates, external Hamiltonian or reference time. Use [A41–47](../assumptions/). R1–R5 refer to this track, separate from the old R00–R04 baseline.
+**Program.** Can a quantum state and its accessible subalgebras support clocks and spatial transport without assumed spacetime? Start with finite tensor factors. Their identification, allowed comparisons and internal symmetry are substantial inputs. The target omits external geometry and time. Distinguish that target from the supplied generator in the R1b dynamics. Use [A41–50](../assumptions/). R1–R5 refer to this track, separate from the old R00–R04 baseline.
 
 ## R1a, R3a, R2a · Restricted resolutions
 
@@ -32,7 +32,7 @@ Test $G_\Omega(\lambda t,\mathcal W)=G_{\rho_h}(t,\mathcal W)$. The two triple p
 
 **Answer.** [T43](../theorems/classical-clock.md) rules out exact agreement for the prescribed full marginals with just three of the 264 rules. [T44](../theorems/classical-history.md) keeps the initial classical distributions of both triples and all shared classical histories. A faithful global model now works, although the actual marginal logarithms give wrong predictions. A later comparison of both private bits is strictly stronger.
 
-## R2d · Active · What does it cost to compare the delayed private records?
+## R2d · Parallel · What does it cost to compare the delayed private records?
 
 At $h=1$ keep A47 in four qubits. Fix the full shared density matrix, initial triple bit distributions and all shared classical histories from T44. Assume a minimum eigenvalue at least $η>0$ and no extra clean register. For either fresh bit $c$ reset only $C$ to $c$, wait $T$, and bring $A,E$ together. Minimize the **worst over the two inputs** of the probability that at least one outer bit disagrees with $c$.
 
@@ -41,3 +41,17 @@ At $h=1$ keep A47 in four qubits. Fix the full shared density matrix, initial tr
 3. For a noise-tolerant variant, fix a floor and a bounded rate. Control timing error and replace exact zeros by explicit leakage. Distinguish a bound on the 16 observed probabilities from the bound on hidden coherence at exact agreement.
 
 **Selection and convergence.** Independently compare the responses of the pair commutator and total modular generator on identical records as in [T39](../theorems/modular-route.md). Rank gain alone would still need finite transport and both [mixed brackets](../theorems/mixed-shift.md). Alternate with [P09d.4](P09.md) for a comparison under joint loading. Keep the [T36 echo tests](../theorems/echo-geometry.md) as targets without importing their affine geometry.
+
+## R1b.1, R3b.1 and R4a · Restricted resolutions
+
+* [T45](../theorems/relational-echo.md) gives two finite observers that store receipts and infer the same shortest contact distance in all completed branches of a fixed local Hamiltonian. The static kernel needs no update order, while active accumulation still uses a prepared boundary and evolution law. The cone exponent and two matched loads distinguish an external change in receipt probability from internal geometry.
+* [T46](../theorems/record-brackets.md) separates the shift and clock responses on arrival records. One lag exposes every edge coefficient in the reverse bracket. Fixing all clock readings leaves only scalar data action for words in these clocks.
+* [T47](../theorems/record-dimension.md) gives equal finite transcripts and different global growth powers. Hold the rule fixed across dimensions. Neither a supplied contact graph nor its inferred dimension answers why three large directions persist.
+
+## R1c/R3c · Active · Which order differences are physically observable?
+
+**Smallest test.** Two adjacent clocks at heights 0 or 1. Each observer has a public bit and a private two-state carrier slot. Keep one excitation in the two slots. On the four directed raises use local reversible maps with identical public logs for both paths to 11. Start with the identity versus SWAP example of T46. The unrestricted flat construction and an exact common kernel for arbitrary ready data are already excluded as sources of a nontrivial loop action.
+
+1. First restrict path independence to the public algebra. Can the two orders move a marker at fixed readings while all allowed later exchange experiments agree? Include a local occupation copy into a fresh bit on either side as a control. It should reveal a moved basis marker immediately. Classify the remaining invisible actions when only a specified set of later contacts can be read. Vary one allowed reader at a time.
+2. Distinguish a change of route that is a physical event from a mere change of schedule. If a route needs its own record, count it and incorporate it in the Hamiltonian. Require the same ready cost for both orders, use a conserved excitation and include interaction energy. Repeat the one-lag and both mixed tests on the new generators. Reject success confined to flat states or to a projected intermediate product.
+3. With [P09d.4](P09.md) require an internal comparison under load. Match the initial currents and available joint stress data as well as the energy statistics of T45. Compare two carriers on identical receipts. Distinguish a changed waiting time from a changed inferred distance. Reuse the rule in more than one growth dimension before considering a selection claim.
