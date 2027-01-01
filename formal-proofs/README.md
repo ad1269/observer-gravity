@@ -338,3 +338,9 @@ These are integer statements with denominators cleared as needed. The wave opera
 * T94. Cubic loss, midpoint equality, classification of zero subset sums, elimination of the discarded weight from two bounds and the implication of vanishing cost.
 
 The partial traces, identification of a circle, quantum program, operator norm estimates, energy perturbation series and spectral computations are outside Lean. In particular the midpoint theorem in Lean takes the two spectral inequalities as hypotheses.
+
+### T95–98
+
+[MovingExchange.lean](ObserverGravity/MovingExchange.lean) adds 13 statements. The key result **reaction** starts with equality of two explicit three-by-three matrix products and proves proportionality in every entry, including the exchange and conditional reaction. Integers represent common rescalings. Other statements verify reciprocal quadratic injectivity, rail counting and parity, conjugation of a real quadratic form, two-copy subtraction, a finite sum of squares, cancellation and positivity of the response coefficient, a wedge relation and the scalar distance-band separation. The clean Lean 4.19.0 build reports only propext, Quot.sound and, for distanceBands, Classical.choice among these results.
+
+The clock interpolation and contraction proof, spectral averaging, nested operator expansion, limits, numerical tolerances, preparation and physical interpretation remain external.
