@@ -1,4 +1,4 @@
-# Relational foundations · R1o and R3o
+# Relational foundations · R1p and R3p
 
 **Program.** Can a quantum state and its accessible subalgebras support clocks and spatial transport without assumed spacetime? Start with finite tensor factors. Their identification, allowed comparisons and internal symmetry are substantial inputs. The target omits external geometry and time. Distinguish that target from the supplied generator in the R1b dynamics. Use [A41–57](../assumptions/). R1–R5 refer to this track, separate from the old R00–R04 baseline.
 
@@ -151,10 +151,18 @@ Keep R1m's unsupplied launch and detector, R3m's missing sector, the T79 sum set
 
 **Result.** [T91](../theorems/relational-faces.md) reconstructs a contact graph and cyclic pointer order from one stationary state with a specified observable algebra. [T92](../theorems/order-meter.md) implements a stop and distinguishes projection phases from microscopic phases. Relative rates remain unidentified even under a fixed trace budget. [T93](../theorems/hidden-stress.md) reads a distant response on the same marks. The nonzero-coupling active detector uses a spectral idealization.
 
-## R1o/R3o · Active · Can the same physical reference establish succession and distance?
+## R1o/R3o · Partial · Can the same physical reference establish succession and distance?
 
 1. **R1o.** Use the T92 ready, middle and finished records. Determine what additional energy or transition correlations fix the relative weights of two updates. Test first with the same ready energy as well as the same stationary data. Require a local record of the elapsed comparison cost. A prescribed interval in a matrix exponential is only a control.
 2. **R3o.** Give the reference a single excitation to carry across the contacts inferred in T91. Remove arbitrary pair access from the operational trial. Compare hop distance with return readings under a local change of load and under a permutation of internal energy storage. Try a branching graph with the same measurement rule.
 3. **Joint falsifier.** If all readings are reproduced by independent rotors with an externally programmed route, identify an internal comparison which excludes that explanation. Allow a swap between the reference and observed body in [P09d.17](P09.md). Check when the comparison apparatus itself reveals the hidden energy or produces the apparent delay.
 
 Keep the T79 sum setting, R2d.2, missing parity sectors and the arrow of time separate.
+
+**Result.** [T95](../theorems/return-clock.md) recovers a T92 rate at fixed ready energy using a second stationary generator. An imposed capture law permits a finite clock reconstruction, with an exact two-level counterexample. [T96](../theorems/current-witness.md) gives a stationary comparison requiring two synchronized copies. [T98](../theorems/clock-ratio.md) compares both home slots of a loaded reference, with rare successes.
+
+## R1p/R3p · Active · A finite capture process at useful yield
+
+1. **R1p.** Replace the exponential detector bath with local resonant memory levels and a finite escape chain. Specify ready energy, record and release. Bound false return, backflow and errors relative to the assumed law on an explicit window. Can a physical flag select the readout without an appointment? Distinguish one-shot records from access to coherent phases across trials.
+2. **R3p.** Test one versus two contacts with the T97 field and the same receiving device. Compare the two-slot count with measurements at rates where a joint success is frequent. Hold launch and detector parameters fixed across unknown weights. Exhibit a new indistinguishable pair or a lower bound on discrimination per launch for a bounded family.
+3. **Common stress test.** Include the energy of the detector and the new exchange in [P09d.18](P09.md). Try to pass every comparison with unequal kinetic and internal gains. Challenge the interpretation of an internal rail switch as motion with a secret local bit.
