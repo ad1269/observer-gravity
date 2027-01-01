@@ -1,4 +1,4 @@
-# Relational foundations · R1p, R3p and R6e
+# Relational foundations · R1p, R3p and R6i
 
 **Program.** Can a quantum state and its accessible subalgebras support clocks and spatial transport without assumed spacetime? Start with finite tensor factors. Their identification, allowed comparisons and internal symmetry are substantial inputs. The target omits external geometry and time. Distinguish that target from the supplied generator in the R1b dynamics. Use [A41–57](../assumptions/). R1–R6 refer to this track, separate from the old R00–R04 baseline.
 
@@ -171,8 +171,20 @@ Keep the T79 sum setting, R2d.2, missing parity sectors and the arrow of time se
 
 A finite controller can [recruit a growing archive](../theorems/frontier-walk.md). The [five-port trial](../theorems/self-model.md) supplies a finite model class and a ruler. It learns the internal differential response needed to predict the effect of a new attachment. Active self calibration closes an exact four-way passive ambiguity. A table compiled from the same evidence passes. [Two registers](../theorems/causal-pair.md) can have different IIT 4.0 system integration at one tick with identical full-energy meter histories on basis inputs. [A six-site reader](../theorems/edge-scan.md) restores an order hidden by binary records. [A loaded turn](../theorems/loaded-observer.md) separates information access and energy response.
 
-## R6e · Active · When should the observer recalibrate?
+## R6e · Restricted result · When should the observer recalibrate?
 
 After one successful installation, change either a body slope or a world slope without an announcement. Let the head choose whether to spend a contact on a pilot, a differential self test or a new data bit. Compare equal total contact counts and equal initial battery. Construct pairs of histories that remain indistinguishable to passive readers but require different repairs. Test both noiseless and noisy comparators. Count missed discoveries and energy spent on calibration, control, blank registers and reading the archive. First test whether the two drift types are even identifiable up to the common choice of origin.
 
 Require the new response to control a subsequent probe. A replay and a compiled table with the same evidence are different controls. Measure integration only on a specified physical transition kernel with stated units and time scale. Include the selector and memory in a second candidate. Require any proposed gravitational signal to survive energy, stress and spatial-support matching. Keep finite internal capture in R1p/R3p and kinetic conversion in P09d.18 distinct.
+
+**R6e.1 outcome.** [T104](../theorems/calibration-drift.md) gives the clean optimum for every horizon and exact noisy controls. Routine reads can identify a fit. A six-step hidden-onset test loses the advantage of self tests at 10% comparator error. The selector and memory form a two-register SWAP for one response table. Conditional integration of the pair leaves the full apparatus open.
+
+## R6f–h · What does integration require of space?
+
+[T105](../theorems/integration-budget.md) separates system and structure integration and shows why a bare Hamiltonian norm cannot bound either. [T106](../theorems/integration-geometry.md) uses physical range and the normalized partition to constrain geometry. [T107](../theorems/gravity-access.md) needs a common encoding of interventions before a readout choice and a physical bound on its entropy. No gravitational law follows from IIT alone.
+
+## R6i
+
+**Can an instrument afford to prepare and read its own intervention states?** Start from the two T104 latches. Load all four inputs uniformly. Under the SWAP control, choose which output to decode only after a common local receiver has been deposited. Hold memory, preparation and recovery energy, spatial access and inspection time fixed. Compare the same query announced before loading, the constant-response kernel, and the [T103](../theorems/loaded-observer.md) matched-field null. A one-bit receiver answering both delayed questions perfectly without side information would contradict the proposed code model. Measure branch entropies against one reference before treating mean excess as a capacity.
+
+Then repeat on a three-site COPY cycle, keeping track of input support, intermediate gates, redshift and decoder resources. Change the reference independently of the body to test whether the diagnostic should itself be calibrated. Check if the controller can maintain positive integration at a fixed readout cost as the optical span grows. An energy budget on the realized trajectory alone is insufficient. The gravitational application remains open until the same physical degrees of freedom satisfy the entropy and causal hypotheses together.
