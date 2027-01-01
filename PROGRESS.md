@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [P09d.17](open-problems/P09.md) and [R1o/R3o](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-31
+**Active** [P09d.18](open-problems/P09.md) and [R1p/R3p](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-31
 
 ## 2026-12-30 · R00–R02
 
@@ -557,3 +557,15 @@ backreaction remain open. Alternate with [P09d.4](open-problems/P09.md).
 **Checks.** 96 Python scripts from a clean prior snapshot plus **python3 check.py relational_faces order_meter hidden_stress split_rigidity**. Clean Lean 4.19.0 **lake build**, 455 axiom reports including [16 new statements](formal-proofs/README.md). The operator and inverse results are analytic arguments for review. See [A94–97](assumptions/) and [counterexamples](counterexamples/).
 
 **Next.** [P09d.17](open-problems/P09.md) and [R1o/R3o](open-problems/Relational.md) replace variation of couplings with transfer of an actual excitation between working observers.
+
+## 2026-12-31 · P09d.17, R1o and R3o · A mobile reference and internal exchange
+
+**Question.** Can observable transformations constrain succession, range and energy response beyond a shared state? The model extends the T91–94 bonds with resonant two-rail ports. The allowed transitions remain inputs.
+
+**Time and space.** [T95](theorems/return-clock.md) adds a calibrated clock and capture law. A neighbor and opposite turn share the entire returned qubit including misses at one setting, certified by integer residuals and a contraction. Under a dimension bound a larger clock recovers the probability curve. A separate closed comparator identifies a relative T92 rate at fixed launch energy. [T98](theorems/clock-ratio.md) uses two home counts to separate distance bands in the rapid-capture limit even with a field-sensitive clock. The joint yield can fall below one per hundred million launches at rate 10.
+
+**Response.** [T96](theorems/current-witness.md) reverses internal phases without changing any total-energy probabilities. Two jointly averaged devices detect what one stationary sensor misses. A null forces the occupied flip to align and the source to commute with storage energy in the stated model. [T97](theorems/moving-exchange.md) supplies a second transition and additive diagonal response. The resulting three-state source is proportional to the whole internal energy. The gain can vanish. Kinetic gain and field self-energy are unconstrained. The conditional null, readout and initial correlations require justification.
+
+**Checks.** Clean prior snapshot, 100 Python scripts. Four additional deterministic scripts passed via **python3 check.py return_clock current_witness moving_exchange clock_ratio**. Clean Lean 4.19.0 **lake build**, 468 axiom reports including 13 new results. [Proof scope](formal-proofs/README.md), [assumptions](assumptions/) and [counterexamples](counterexamples/). The spectral proof, stationary implementation, inverse estimates and analytic interpolation are outside Lean.
+
+**Next.** [P09d.18](open-problems/P09.md) and [R1p/R3p](open-problems/Relational.md). Exchange motion with storage on matched support and test finite capture at useful yield.
