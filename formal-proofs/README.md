@@ -327,3 +327,14 @@ These finite implications use integers after clearing denominators where needed.
 * T90. Cancellation in the spectator beat, the stationary energy identity, strict ordering and the matched-source converse, rank-one reflection loss, and the implication of a supplied hopping bound for a saturated test.
 
 These are integer statements with denominators cleared as needed. The wave operators, analytic continuation, interpolation, spectral gap estimate, sign of the pole derivative, variational minimum, detector and continuum limits remain outside Lean. The analytic assumptions are spelled out in the associated notes.
+
+### T91–94
+
+[Relations.lean](ObserverGravity/Relations.lean) adds 16 integer results. Use common denominators and consistent units when passing from the analytic formulas.
+
+* T91. Mixed difference of squared lengths, imaginary part of the triangle closure and uniqueness after clearing denominators.
+* T92. Port sum, charge compensation, allowed battery levels and return condition, orientation and a scalar phase inequality.
+* T93. Three-direction test for the symmetric part and the cancellation and transverse identities for a rotation plus dilation.
+* T94. Cubic loss, midpoint equality, classification of zero subset sums, elimination of the discarded weight from two bounds and the implication of vanishing cost.
+
+The partial traces, identification of a circle, quantum program, operator norm estimates, energy perturbation series and spectral computations are outside Lean. In particular the midpoint theorem in Lean takes the two spectral inequalities as hypotheses.
