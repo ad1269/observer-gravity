@@ -1,6 +1,6 @@
 # Results ledger
 
-The register [A01–A93](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
+The register [A01–A97](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
 
 ## T01 · Energy ambiguity (finite, A01–02)
 
@@ -199,7 +199,11 @@ The observer operations and the propagation medium have separate constructions.
 | [T88](common-source.md) | A91. A static common source produces a signed delay record. A fixed window loses contrast with distance. | Asymptotic analysis, finite mode deadline and quadrature |
 | [T89](local-loop.md) | A92. Two ports can bound a translation error. Correlating conserved counters with input order restores ideal loop visibility. | Finite proof, optimization and contact simulation |
 | [T90](storage-probe.md) | A93. Equal relaxed sources force one coupling in a scalar family. Identical frozen data allow different quantum transitions. | Analytic converse, energy bound and numerical spectra |
+| [T91](relational-faces.md) | A94. Infer contacts and irregular cyclic marks from conditional two-register coherences. Unobserved spin permutations hide interaction energy. | Qubit classification, inverse formula, partial traces |
+| [T92](order-meter.md) | A95. Compare the orders with finite work stores. A projected phase costs leakage. Stationary histories leave the rate law ambiguous. | Constraint and release, spectral bound and exact shell numerics |
+| [T93](hidden-stress.md) | A96. Making the bonds responsive transmits the hidden load to another register. Universal leading gain can fail at finite coupling. | Perturbation theory and matched ground energies |
+| [T94](split-rigidity.md) | A97. In a product-link class a midpoint test forces axis transport or reversal. A dressed flip restores exact ground-sector partition independence. | Finite spectral proof, bound checks and reduction |
 | [Comparison](closed-light.md) | Closed Maxwell waves, topology and a proposed electromagnetic coupling. | Independent geometry and arithmetic checks |
 
-[R1n/R3n](../open-problems/Relational.md) · [P09d.16](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
+[R1o/R3o](../open-problems/Relational.md) · [P09d.17](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
 These results distinguish conditional readings, active gates and genuine histories. The engineered dynamics in T45 still needs a physical selection principle. An independent spatial translation remains open.
