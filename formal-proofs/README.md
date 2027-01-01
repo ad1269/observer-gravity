@@ -316,3 +316,14 @@ No formalized operator Schur complement, scattering support, real signature theo
 * T86. Congruent shift counts must coincide below the winding threshold. At threshold only the extreme pair can differ.
 
 These finite implications use integers after clearing denominators where needed. There is no kernel proof of wave operators, integrals, operator-norm transport, bounded copy tomography or physical realization of the controls.
+
+### T87–90
+
+[Storage.lean](ObserverGravity/Storage.lean) adds 16 statements in Lean 4.19.0.
+
+* T87. Channel normalization cancellation, the sign of a complex product's imaginary part and joint vanishing of the two return errors.
+* T88. Sum and contrast of the two sign channels in each real quadrature.
+* T89. Dark eigenvector on six addresses, conservation and erasure in correlated counters and a path length bound.
+* T90. Cancellation in the spectator beat, the stationary energy identity, strict ordering and the matched-source converse, rank-one reflection loss, and the implication of a supplied hopping bound for a saturated test.
+
+These are integer statements with denominators cleared as needed. The wave operators, analytic continuation, interpolation, spectral gap estimate, sign of the pole derivative, variational minimum, detector and continuum limits remain outside Lean. The analytic assumptions are spelled out in the associated notes.
