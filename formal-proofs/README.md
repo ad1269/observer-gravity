@@ -354,3 +354,12 @@ The clock interpolation and contraction proof, spectral averaging, nested operat
 * [EdgeScan.lean](ObserverGravity/EdgeScan.lean) covers the six permutations, proves the 36 allowed two-channel words determine both permutations, counts 23 distinct first-channel words and checks one collision.
 
 The legal path induction, Bessel estimate, memory and prior bounds, 512-table maximum, IIT interpretation, energy spectra, construction of the field intertwiner and continuous propagation remain outside Lean. No theorem assigns subjective experience to a physical system.
+
+### T104–107
+
+35 additional axiom reports on Lean 4.19.0 with Std. Six are axiom-free, six use propext only, 18 use propext with Quot.sound and five also use Classical.choice.
+
+* [Drift.lean](ObserverGravity/Drift.lean) checks the passive ambiguity, repairs, pair test, charge identity and the exact clean loss recurrence including both all-horizon values. The decision model, noisy optima and history implementation are external.
+* [IntegrationBudget.lean](ObserverGravity/IntegrationBudget.lean) checks the involution, independent replacement criterion, two run inequalities, conditional winner and structure accounting. The run decomposition, IIT identification of distinctions, spectral generators and exclusion remain on paper.
+* [IntegrationGeometry.lean](ObserverGravity/IntegrationGeometry.lean) derives consequences of the normalized cut inequality, strong connectivity, the line bound given its crossing count, optical gap summation and a complete yet dormant example. Likelihoods, geometric embeddings and the optical integral are external.
+* [GravityAccess.lean](ObserverGravity/GravityAccess.lean) proves integer-scaled entropy arithmetic, the forward and inverse bounds, the two-neighborhood cap and finite examples. Readability, entropy and neighborhood packing premises are inputs. Lean proves neither a gravitational entropy law nor a correspondence with experience.

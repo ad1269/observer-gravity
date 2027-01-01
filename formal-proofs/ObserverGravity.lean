@@ -1,3 +1,7 @@
+import ObserverGravity.Drift
+import ObserverGravity.IntegrationBudget
+import ObserverGravity.IntegrationGeometry
+import ObserverGravity.GravityAccess
 import ObserverGravity.SelfModel
 import ObserverGravity.CausalPair
 import ObserverGravity.EdgeScan
