@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [P09d.18](open-problems/P09.md) and [R1p/R3p](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-31
+**Active** [P09d.18](open-problems/P09.md) and [R1p/R3p](open-problems/Relational.md) · **Parallel** [R6e](open-problems/Relational.md#r6e--active--when-should-the-observer-recalibrate), R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2027-01-01
 
 ## 2026-12-30 · R00–R02
 
@@ -569,3 +569,15 @@ backreaction remain open. Alternate with [P09d.4](open-problems/P09.md).
 **Checks.** Clean prior snapshot, 100 Python scripts. Four additional deterministic scripts passed via **python3 check.py return_clock current_witness moving_exchange clock_ratio**. Clean Lean 4.19.0 **lake build**, 468 axiom reports including 13 new results. [Proof scope](formal-proofs/README.md), [assumptions](assumptions/) and [counterexamples](counterexamples/). The spectral proof, stationary implementation, inverse estimates and analytic interpolation are outside Lean.
 
 **Next.** [P09d.18](open-problems/P09.md) and [R1p/R3p](open-problems/Relational.md). Exchange motion with storage on matched support and test finite capture at useful yield.
+
+## 2027-01-01 · R6a–d · A physical test of self-calibration, access and integration
+
+**Prior.** [T95](theorems/return-clock.md) has a supplied turn and capture law. A claim that greater access establishes a conscious observer or a particular source for gravity needs independent tests. We introduce [A102–106](assumptions/) while keeping P09d.18 and R1p/R3p open.
+
+**Construction.** [T99](theorems/frontier-walk.md) implements a reversible returning head and growing external archive. A wall can undo a record. [T100](theorems/self-model.md) learns a response to changing the head itself. Four different responses survive the entire intact pilot table. On 3,600 held-out attachments the learned command succeeds 3,600 times, a fixed compensation 900 times and a deliberately corrupted estimate zero times. A compiled policy can match the model. The sensor, calibration reference and model class are supplied.
+
+**Inverse geometry and response.** [T102](theorems/edge-scan.md) recovers 36 labeled unit paths using a ternary contact predicate. The best fixed binary table gives 23 classes. Changing the output tap reverses the ranking of two buffers whose prescribed IIT pair scores differ. [T101](theorems/causal-pair.md) matches block energy histories on all basis interventions despite that difference. [T103](theorems/loaded-observer.md) couples a local turn of the learning head to a two-spin field. Incorrect inference is invisible to the matched field, while a bit-dependent change in turn energy yields a detectable response. No derivation of consciousness, universal gravity or distance from a color count.
+
+**Checks.** Clean baseline at [6e6eefe](https://github.com/ad1269/observer-gravity/commit/6e6eefe33a332f7fc034475ce8ba76cc2a5bd35b) passed 104 Python scripts. Run **python3 check.py frontier_walk self_model causal_pair edge_scan loaded_observer**. Full **python3 check.py** completed 109 scripts. Clean Lean 4.19.0 **lake build** passed with 500 axiom reports including [32 new statements](formal-proofs/README.md). The propagation argument, the binary maximum and the physical interpretation remain outside Lean.
+
+**Next.** [R6e](open-problems/Relational.md#r6e--active--when-should-the-observer-recalibrate) makes calibration a choice under hidden drift with a finite budget. Test an internal trigger separately from external inspection.

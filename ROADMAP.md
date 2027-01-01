@@ -12,7 +12,7 @@ Checkboxes refer to the stated evidence only. Begin with [P09d.18](open-problems
 
 ## Relational foundations · Bottom-up comparison for M2–M5
 
-R1–R5 here are relational milestones. The older zero-padded R00–R04 entries above remain baseline IDs.
+R1–R6 here are relational milestones. The older zero-padded R00–R04 entries above remain baseline IDs.
 
 - [x] R1a Bound [conditional modular clock readings](theorems/modular-clock.md) from a stationary state. Exact and noisy results with specified readouts.
 - [x] R1b.1 Construct [local sequential records](theorems/relational-echo.md) with finite clocks and a fixed Hamiltonian under A48. Compare the stationary history, closed propagation and symmetric bath.
@@ -61,6 +61,11 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
 - [x] R3n [T91](theorems/relational-faces.md) Infer the periodic contact graph and challenge dimension selection. [T92](theorems/order-meter.md) Compare both orders with common recoil and bound the projected phase.
 - [x] R3o [T95](theorems/return-clock.md) Test a mobile reference on the inferred contacts, certify a two-level ambiguity and reconstruct distance under a size bound. [T98](theorems/clock-ratio.md) Separate near and far in the loaded fast-capture limit.
 - [ ] R3p Bound the rate of conclusive events for a finite observer. Challenge the identification of rail motion with distance.
+- [x] R6a [T99](theorems/frontier-walk.md) Construct a finite controller with a growing external archive. Bound single-inspection success and show finite recurrence.
+- [x] R6b [T100](theorems/self-model.md) Identify a physical response to self-modification from calibration. Exhibit the passive ambiguity and a held-out intervention.
+- [x] R6c [T101–102](theorems/edge-scan.md) Reconstruct six labeled contacts and separate accessible geometry, prescribed-grain integration and scalar sensing.
+- [x] R6d [T103](theorems/loaded-observer.md) Load an active turn with a two-spin field. Isolate a change of energy cost from a change of the inferred distinction.
+- [ ] R6e [Drift and recruitment](open-problems/Relational.md#r6e--active--when-should-the-observer-recalibrate) Distinguish a body change from a world change with paid, internally chosen tests. Keep R1p, R3p and P09d.18 open.
 - [x] R4a Bound [dimension inference](theorems/record-dimension.md) from finite transcripts at fixed contact degree. Distinguish deterministic and independently seeded backgrounds.
 - [x] R4b Test a [conditional dimension filter](theorems/wave-vacuum.md) for Gaussian records with two supplied dispersions. The full wave model fails the energy test.
 - [ ] R4 Recover locality and dimension without a preassigned chart.

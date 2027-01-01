@@ -8,6 +8,8 @@ An open research program on quantum information and gravity. The immediate probl
 
 [Roadmap](ROADMAP.md) · [Progress](PROGRESS.md) · [P02](open-problems/P02.md) · [O01](open-problems/O01.md) · [Results](theorems/README.md) · [Session prompt](NEXT.md)
 
+**Can a finite observer change what it can distinguish?** A [growing archive](theorems/frontier-walk.md) supports a [five-position sensor](theorems/self-model.md). Learning how its own actuator responds supplies two bits missing from every intact external test. After one modification it [recovers 36 labeled paths](theorems/edge-scan.md) where its first channel distinguishes 23 classes. A [local energy probe](theorems/loaded-observer.md) can miss the difference. A separate [two-register IIT 4.0 test](theorems/causal-pair.md) separates causal integration at a specified tick from a scalar energy reading. These experiments measure records and interventions. They leave the presence of subjective experience open.
+
 **What changes when relationships can transform?** A [returning excitation](theorems/return-clock.md) carries a clock and a secret bit. Different distances can give exactly the same returned qubit. In the same ring, [two jointly prepared copies](theorems/current-witness.md) reveal internal exchange through a distant field even when total energy statistics agree. Requiring that field to ignore every tested internal reversal, with additive diagonal loading and a [three-state reaction](theorems/moving-exchange.md), forces a common gain for the whole internal Hamiltonian. Motion retains a free coupling measurable via [two local clock readings](theorems/clock-ratio.md). The null criterion and sampling model are inputs.
 
 **What can relationships alone determine?** In [one periodic spin model](theorems/relational-faces.md), two-register quantum measurements recover a hidden contact graph and the cyclic order of scrambled markings. The same [stationary comparison records](theorems/order-meter.md) admit different laws of succession. A [quantum deformation of the bonds](theorems/hidden-stress.md) makes hidden energy visible across the ring. A [redistribution test](theorems/split-rigidity.md) constrains how the field must carry three internal spin directions. The model supplies its interactions, initial coherence and measurement capabilities. Proper time and gravity remain open.
@@ -209,6 +211,7 @@ python check.py port_count slot_reference reader_history loop_signal
 python check.py mobile_clock material_reference
 python check.py interaction_events order_copies echo_geometry incidence_front
 python check.py modular_
+python check.py frontier_walk self_model causal_pair edge_scan loaded_observer
 python check.py
 cd formal-proofs
 lake build
