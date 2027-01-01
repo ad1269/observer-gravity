@@ -1,6 +1,6 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. Begin with [P09d.16](open-problems/P09.md) and [R1n/R3n](open-problems/Relational.md). Retain R2d.2 and the loaded-propagation problem in P09d.4. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
+Checkboxes refer to the stated evidence only. Begin with [P09d.17](open-problems/P09.md) and [R1o/R3o](open-problems/Relational.md). Retain R2d.2 and the loaded-propagation problem in P09d.4. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
 
 ## M0 · Baseline
 
@@ -31,7 +31,9 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
 - [ ] R1l Derive both T79 settings and phase preparation without external mode controls.
 - [x] R1m.1 [T88](theorems/common-source.md) Launch both alternatives at a shared junction, compare with incoming theory and bound a calibrated mode at a finite deadline.
 - [ ] R1m Generate the age difference and local receiver without supplied phase or mode matching.
-- [ ] R1n Replace a prescribed exposure by a finite clock and measure a field transition with logged failures.
+- [x] R1n.1 [T91](theorems/relational-faces.md) Recover cyclic order. [T92](theorems/order-meter.md) Stop an order comparison at a pair of physical readings with counted failures. Distinguish stationary and release laws.
+- [ ] R1n Synthesize a local detector for the full coupled field spectrum.
+- [ ] R1o Derive relative transition rates from additional records, including reference energy, without specifying an external time.
 - [x] R3a Test [record transfer by a commutator](theorems/modular-route.md), [pulse limits](theorems/modular-defect.md) and [action cost](theorems/modular-words.md). Finite routing within a supplied factorization.
 - [x] R2a Test [two overlapping clocks](theorems/modular-gluing.md) and derive the [many-copy threshold](theorems/modular-degree.md). Separate marginal compatibility from predictions after writing.
 - [x] R2b Rule out [one global modular clock](theorems/global-clock.md) matching both equal-sign triples at any fixed positive calibration. Exact and finite-window obstructions under A45.
@@ -54,7 +56,8 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
 - [x] R3l [T85](theorems/record-transport.md) Identify one common ring map under exact address symmetry and price the missing phases and pooled correlations.
 - [x] R3m.1 [T89](theorems/local-loop.md) Bound transport on the one-load space from two ports and compute local three-switch visibility with finite charge recoil.
 - [ ] R3m Expose the hidden parity sector using only physical preparations from the device and include mechanical recoil.
-- [ ] R3n Compare two orders of field changes with a common reference and energy-carrying counters.
+- [x] R3n [T91](theorems/relational-faces.md) Infer the periodic contact graph and challenge dimension selection. [T92](theorems/order-meter.md) Compare both orders with common recoil and bound the projected phase.
+- [ ] R3o Move a reference by the inferred contacts and test whether operational travel times reproduce the same distances.
 - [x] R4a Bound [dimension inference](theorems/record-dimension.md) from finite transcripts at fixed contact degree. Distinguish deterministic and independently seeded backgrounds.
 - [x] R4b Test a [conditional dimension filter](theorems/wave-vacuum.md) for Gaussian records with two supplied dispersions. The full wave model fails the energy test.
 - [ ] R4 Recover locality and dimension without a preassigned chart.
@@ -112,7 +115,9 @@ R1–R5 here are relational milestones. The older zero-padded R00–R04 entries 
     - [x] P09d.14.1 [T83](theorems/role-exchange.md) Test a controlled physical exchange of complete asymptotic rails with recoil and flux. [T86](theorems/exchange-loops.md) Bound what parallel order tests can detect.
     - [ ] P09d.14 Realize the calibrated comparison using local autonomous observers and infer covariance on the full accessible dynamics.
     - [x] P09d.15 [T87](theorems/inverse-band.md) Test independent profiles and bound energy. [T90](theorems/storage-probe.md) Add a spectator, matched binding and reserve energy, static flux and a two-value quantum field test.
-    - [ ] P09d.16 Determine when local changes fix transport of internal states, including phases and excited sectors. Test whether the same law controls stress.
+    - [x] P09d.16.1 [T93](theorems/hidden-stress.md) Compute the cross response and match total energies. [T94](theorems/split-rigidity.md) Bound a product link by the cost of redistribution.
+    - [ ] P09d.16 Determine the action on unobserved excited states and the response to general spatial stress.
+    - [ ] P09d.17 Use one interacting Hamiltonian to move energy between reference and body. Challenge the common transport condition with excited-state mixing.
 
 ## M3 · Restricted theorem
 

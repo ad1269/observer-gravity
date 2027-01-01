@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [P09d.16](open-problems/P09.md) and [R1n/R3n](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-31
+**Active** [P09d.17](open-problems/P09.md) and [R1o/R3o](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-31
 
 ## 2026-12-30 · R00–R02
 
@@ -545,3 +545,15 @@ backreaction remain open. Alternate with [P09d.4](open-problems/P09.md).
 **Checks.** Python 3.12.16, 92 baseline scripts plus **python3 check.py inverse_band storage_probe common_source local_loop**. Clean Lean 4.19.0 **lake build**, 439 axiom reports with [16 new statements](formal-proofs/README.md). No placeholder axioms. Analytical and numerical claims remain subject to independent review. Assumptions A90–93 and the counterexample register record the boundaries.
 
 **Next.** [P09d.16](open-problems/P09.md) and [R1n/R3n](open-problems/Relational.md). Test the order of two local changes using one finite reference. Keep the missing controls and universal stress response open.
+
+## 2026-12-31 · P09d.16, R1n and R3n · One stationary ring and its response
+
+**Question.** Do relationships in a single finite model determine time, space and universal response? Keep the same paired registers and internal spins while changing access and the field kinetic law.
+
+**Time and space.** [T91](theorems/relational-faces.md) infers a hidden contact graph and irregular circular markings from two-register coherences despite uniform independent pointer counts. The constant-gap hypothesis restricts additive two-ended qubit couplings. Branching graphs pass too. [T92](theorems/order-meter.md) implements an order comparison with complementary counters, spin batteries and a stop. The sign phase .666946 radians disappears in the unfiltered blank. Identical stationary vectors admit release probabilities with inequivalent relative rates.
+
+**Gravity test.** A .52 change in interacting spin energy is invisible to all paired-register reductions. [T93](theorems/hidden-stress.md) adds a quantum deformation on the same bonds. A second-order remote signal follows from the strain susceptibility. Dilation plus rotation gives universal leading source gain in the tested family but a residual polarization difference of about 4.49e−7 after matching exact ground energies numerically at g=.12. [T94](theorems/split-rigidity.md) proves a quantitative redistribution bound for three identical spin transport factors. Carrying the axes with the field removes the partition dependence in the ground branch. No response law for arbitrary energy, spacetime or Einstein gravity is derived.
+
+**Checks.** 96 Python scripts from a clean prior snapshot plus **python3 check.py relational_faces order_meter hidden_stress split_rigidity**. Clean Lean 4.19.0 **lake build**, 455 axiom reports including [16 new statements](formal-proofs/README.md). The operator and inverse results are analytic arguments for review. See [A94–97](assumptions/) and [counterexamples](counterexamples/).
+
+**Next.** [P09d.17](open-problems/P09.md) and [R1o/R3o](open-problems/Relational.md) replace variation of couplings with transfer of an actual excitation between working observers.

@@ -1,13 +1,13 @@
 # Next research session
 
-Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md and [A90–93](assumptions/). Start with [P09d.16](open-problems/P09.md) and [R1n/R3n](open-problems/Relational.md).
+Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md and [A94–97](assumptions/). Start with [P09d.17](open-problems/P09.md) and [R1o/R3o](open-problems/Relational.md).
 
-**If every single field change transports the bound state correctly, do two changes in opposite orders leave identical physical records?** [T90](theorems/storage-probe.md) bounds single-edge mismatch in a quantum doublet after calibrating the link. It leaves a phase and all untested sectors. Put two controls on a square and use the same finite reference in both histories.
+**Can an observer move an excitation and record its travel in the same model that makes its energy visible?** Keep the [T91](theorems/relational-faces.md) ring, [T92](theorems/order-meter.md) finite register comparison and [T93](theorems/hidden-stress.md) quantum field. The [T94](theorems/split-rigidity.md) aligned link gives a universal ground-sector response to a fixed sum of gaps, with conserved internal labels. The next test must let those labels change.
 
-1. **Dynamics.** Start with scalar link phases. Distinguish actual commutation on separated microscopic degrees of freedom from projected commutation on the ground subspace. Track leakage, spectra and the response to changing the binding mechanism. No assumption of vanishing loop phase.
-2. **Time.** Turn a splitting or relative phase into a stopped finite-clock record. Include the reference, work, waiting time and failures. [T88](theorems/common-source.md) has a source crossover, a prepared relative age and a supplied detector mode.
-3. **Space.** Resolve both orientations against a blank. Give [T89](theorems/local-loop.md) counters real energy and require common recoil on recombination. Separate a configuration loop from spatial curvature.
+1. **Dynamics.** Add one local resonant exchange. Test a change of storage at fixed total energy and position, including the interaction and reference. Then move the excitation to a second contact. Compare bare, axis-transporting and excited-sector entangling links.
+2. **Time.** Find a physical record sensitive to the unequal update weights that T92's stationary state misses. Track the ready-state energy and compare models agreeing on it. Keep the unconditioned failures.
+3. **Space.** Use a mobile local reference to compare the inferred contact metric with actual return readings. Restrict the measurement to reachable operations. Distinguish moving a source from changing its internal state.
 
-Run **python3 check.py inverse_band storage_probe common_source local_loop** and **cd formal-proofs && lake build**. Check [proof limits](formal-proofs/README.md). In parallel, challenge [T87](theorems/inverse-band.md) with a second radial direction and finite filter accuracy. The packet floor is qualitative.
+Run **python3 check.py relational_faces order_meter hidden_stress split_rigidity** and **cd formal-proofs && lake build**. Inspect [proof scope](formal-proofs/README.md). Joint phases and preparation are inputs. A rotor is not yet a running clock. A static response on a finite chain does not establish metric gravity.
 
-Retain R2d.2, P09d.4, P02b, P04b, O02c and R04. Preserve the T78 mirror test, T79 sum setting, hidden energy, stress, mixed brackets and the T59 delay. Update all ledgers and commit.
+Keep R2d.2, P09d.4, P02b, P04b, O02c, R04 and the T87 rank extension open. Preserve T78, the T79 sum setting, hidden energy, general stress, mixed brackets and the T59 delay. Update the ledgers and commit.
