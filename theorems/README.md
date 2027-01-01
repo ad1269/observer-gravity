@@ -203,7 +203,11 @@ The observer operations and the propagation medium have separate constructions.
 | [T92](order-meter.md) | A95. Compare the orders with finite work stores. A projected phase costs leakage. Stationary histories leave the rate law ambiguous. | Constraint and release, spectral bound and exact shell numerics |
 | [T93](hidden-stress.md) | A96. Making the bonds responsive transmits the hidden load to another register. Universal leading gain can fail at finite coupling. | Perturbation theory and matched ground energies |
 | [T94](split-rigidity.md) | A97. In a product-link class a midpoint test forces axis transport or reversal. A dressed flip restores exact ground-sector partition independence. | Finite spectral proof, bound checks and reduction |
+| [T95](return-clock.md) | A98. Recover a rate at fixed ready energy. Certify an identical whole return qubit at different ranges. Sufficient finite clock under a size bound. | Resolvent, integer certificate, interpolation |
+| [T96](current-witness.md) | A99. Opposite internal currents have equal full energy statistics. A stationary two-copy test identifies the occupied flip and source commutator. | Operator proof, spectral and commutator checks |
+| [T97](moving-exchange.md) | A100. Under an additive internal reaction test the scalar must include exchange energy. A kinetic gain survives. | Three-state proof, Lean, 384-state propagation |
+| [T98](clock-ratio.md) | A101. Two local readings of the same loaded clock give disjoint limiting distance bands and test the kinetic gain. | Asymptotics, propagation and rare-event costs |
 | [Comparison](closed-light.md) | Closed Maxwell waves, topology and a proposed electromagnetic coupling. | Independent geometry and arithmetic checks |
 
-[R1o/R3o](../open-problems/Relational.md) · [P09d.17](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
+[R1p/R3p](../open-problems/Relational.md) · [P09d.18](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
 These results distinguish conditional readings, active gates and genuine histories. The engineered dynamics in T45 still needs a physical selection principle. An independent spatial translation remains open.
