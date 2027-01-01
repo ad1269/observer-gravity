@@ -264,3 +264,12 @@ Run **python3 check.py relational_faces order_meter hidden_stress split_rigidity
 * [order_meter.py](order_meter.py) propagates the [T92](../theorems/order-meter.md) finite reference in its energy shells, checks hidden sector choices, two orientations, blanks, leakage and time ambiguity.
 * [hidden_stress.py](hidden_stress.py) compares [T93](../theorems/hidden-stress.md) analytic response with full quantum spectra, matches relaxed energies and checks the [T94](../theorems/split-rigidity.md) kinetic change independently. Seed 93093 fixes sparse initialization.
 * [split_rigidity.py](split_rigidity.py) checks the [T94](../theorems/split-rigidity.md) spectral bound, 128 product links (seed 9401), the reversal branch and an entangling counterexample.
+
+### T95–98 · Energy transfer on the T91 cycle
+
+Run **python3 check.py return_clock current_witness moving_exchange clock_ratio**. All four are deterministic. The last three import the earlier ring or rail definitions.
+
+* [return_clock.py](return_clock.py) tests the [T95](../theorems/return-clock.md) stationary and captured clocks, certified two-level ambiguity, eight-level separation, local challenge and branching control.
+* [current_witness.py](current_witness.py) checks [T96](../theorems/current-witness.md) held and mobile response orders, gap grouping, two-copy projection and equal energy distributions.
+* [moving_exchange.py](moving_exchange.py) solves [T97](../theorems/moving-exchange.md) symbolically and propagates all 384 states of the loaded sector, including conditional reaction and free kinetic response.
+* [clock_ratio.py](clock_ratio.py) compares [T98](../theorems/clock-ratio.md) shortest powers, spectral integration, quadrature and the high-rate expansion. Rare-event probabilities are computed expectations.
