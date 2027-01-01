@@ -1,6 +1,6 @@
 # Results ledger
 
-The register [A01–A89](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
+The register [A01–A93](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
 
 ## T01 · Energy ambiguity (finite, A01–02)
 
@@ -195,7 +195,11 @@ The observer operations and the propagation medium have separate constructions.
 | [T84](local-clock.md) | A87. A two-head contact reads a finite relative phase. A constant gap fails to identify inverse momenta. | Scattering and packet numerics |
 | [T85](record-transport.md) | A88. A symmetry on sharp records has one common ring map. Three coherent control tests bound residual error including the head. Pooling loses joint records. | Conditional proof and exact elimination |
 | [T86](exchange-loops.md) | A89. Equal-occupation comparisons probe cycles of bounded length. A six-channel example needs three coherent uses. | Exact copy bound and enumeration |
+| [T87](inverse-band.md) | A90. Independent moving profiles fit every finite set of sharp collisions and the pole, yet fail a calibrated packet test. | Analytic obstruction, interpolation and numerical fit |
+| [T88](common-source.md) | A91. A static common source produces a signed delay record. A fixed window loses contrast with distance. | Asymptotic analysis, finite mode deadline and quadrature |
+| [T89](local-loop.md) | A92. Two ports can bound a translation error. Correlating conserved counters with input order restores ideal loop visibility. | Finite proof, optimization and contact simulation |
+| [T90](storage-probe.md) | A93. Equal relaxed sources force one coupling in a scalar family. Identical frozen data allow different quantum transitions. | Analytic converse, energy bound and numerical spectra |
 | [Comparison](closed-light.md) | Closed Maxwell waves, topology and a proposed electromagnetic coupling. | Independent geometry and arithmetic checks |
 
-[R1m/R3m](../open-problems/Relational.md) · [P09d.15](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
+[R1n/R3n](../open-problems/Relational.md) · [P09d.16](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
 These results distinguish conditional readings, active gates and genuine histories. The engineered dynamics in T45 still needs a physical selection principle. An independent spatial translation remains open.
