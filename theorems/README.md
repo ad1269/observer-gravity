@@ -1,6 +1,6 @@
 # Results ledger
 
-The register [A01–A106](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
+The register [A01–A110](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
 
 ## T01 · Energy ambiguity (finite, A01–02)
 
@@ -212,6 +212,10 @@ The observer operations and the propagation medium have separate constructions.
 | [T101](causal-pair.md) | A104. A common scalar history can mask a two-ibit difference in IIT 4.0 system integration at one grain. | Exact basis cuts, projectors and Lean subclaims |
 | [T102](edge-scan.md) | A105. Recover all 36 alternating path metrics with one ternary edge code. A fixed binary table yields at most 23 classes. | Lean recovery, finite search and tap control |
 | [T103](loaded-observer.md) | A106. A local field sees a change in turn energy but may miss a change in computational result. | Path intertwiner, analytic proof and finite propagation |
+| [T104](calibration-drift.md) | A107. Paid diagnostics cost 1.5 expected contacts at the clean optimum from horizon four. | Lean recursion, exact noisy policies and finite propagation |
+| [T105](integration-budget.md) | A108. Fixed norm allows unbounded integration. A directed COPY cycle has system score two and growing structure. | Permutations, partition proof, exact checks and Lean reductions |
+| [T106](integration-geometry.md) | A109. Conditional geometric bounds from causal cuts, optical range and weak influences. | Likelihood argument, Lean graph and line steps, finite controls |
+| [T107](gravity-access.md) | A110. A common intervention code and a light-sheet entropy bound constrain scores, area loss and span. | External entropy inputs, analytic reduction, Lean integer comparisons |
 | [Comparison](closed-light.md) | Closed Maxwell waves, topology and a proposed electromagnetic coupling. | Independent geometry and arithmetic checks |
 
 [R1p/R3p](../open-problems/Relational.md) · [P09d.18](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
