@@ -255,3 +255,12 @@ Run **python3 check.py inverse_band storage_probe common_source local_loop**. No
 * [common_source.py](common_source.py) computes [T88](../theorems/common-source.md) outgoing amplitudes at finite launch separation with two acceptances, packet projection and a finite-time allowance.
 * [local_loop.py](local_loop.py) tests [T89](../theorems/local-loop.md) two-port transport, exact recoil paths, optimal finite counter overlaps, a five-state autonomous circuit and the joint contact.
 * [storage_probe.py](storage_probe.py) compares [T90](../theorems/storage-probe.md) bound bodies with a spectator, a static scalar and a quantum doublet. It combines T88 and T89 for the differential clock readout. The doublet spectrum is tested separately.
+
+### One periodic spin model
+
+Run **python3 check.py relational_faces order_meter hidden_stress split_rigidity**. The four programs use the same ring parameters. The first also tests other graphs.
+
+* [relational_faces.py](relational_faces.py) reconstructs the [T91](../theorems/relational-faces.md) contacts, orientation and phase ratios from exact reduced matrices. Seed 93091.
+* [order_meter.py](order_meter.py) propagates the [T92](../theorems/order-meter.md) finite reference in its energy shells, checks hidden sector choices, two orientations, blanks, leakage and time ambiguity.
+* [hidden_stress.py](hidden_stress.py) compares [T93](../theorems/hidden-stress.md) analytic response with full quantum spectra, matches relaxed energies and checks the [T94](../theorems/split-rigidity.md) kinetic change independently. Seed 93093 fixes sparse initialization.
+* [split_rigidity.py](split_rigidity.py) checks the [T94](../theorems/split-rigidity.md) spectral bound, 128 product links (seed 9401), the reversal branch and an entangling counterexample.
