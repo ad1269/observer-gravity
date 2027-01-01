@@ -248,3 +248,10 @@ Run **python3 check.py role_exchange local_clock record_transport exchange_loops
 * [local_clock.py](local_clock.py) computes [T84](../theorems/local-clock.md) contact resolvents, pole overlaps and the timing signal of a shared load with all failed branches.
 * [record_transport.py](record_transport.py) tests [T85](../theorems/record-transport.md) on shuffled carrier slots, full three-site operators, rational commutants in all six calibration orders, a twisted square torus and a two-qubit pooling channel.
 * [exchange_loops.py](exchange_loops.py) enumerates [T86](../theorems/exchange-loops.md) equal-occupation comparisons and exact total variation through eight channels.
+
+Run **python3 check.py inverse_band storage_probe common_source local_loop**. No stochastic sampling. These use earlier modules in this directory.
+
+* [inverse_band.py](inverse_band.py) constructs two independent positive densities for [T87](../theorems/inverse-band.md), fits five sharp scattering matrices and a bound pole, and compares three packet widths.
+* [common_source.py](common_source.py) computes [T88](../theorems/common-source.md) outgoing amplitudes at finite launch separation with two acceptances, packet projection and a finite-time allowance.
+* [local_loop.py](local_loop.py) tests [T89](../theorems/local-loop.md) two-port transport, exact recoil paths, optimal finite counter overlaps, a five-state autonomous circuit and the joint contact.
+* [storage_probe.py](storage_probe.py) compares [T90](../theorems/storage-probe.md) bound bodies with a spectator, a static scalar and a quantum doublet. It combines T88 and T89 for the differential clock readout. The doublet spectrum is tested separately.
