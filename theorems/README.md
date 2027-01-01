@@ -1,6 +1,6 @@
 # Results ledger
 
-The register [A01–A97](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
+The register [A01–A106](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
 
 ## T01 · Energy ambiguity (finite, A01–02)
 
@@ -207,6 +207,11 @@ The observer operations and the propagation medium have separate constructions.
 | [T96](current-witness.md) | A99. Opposite internal currents have equal full energy statistics. A stationary two-copy test identifies the occupied flip and source commutator. | Operator proof, spectral and commutator checks |
 | [T97](moving-exchange.md) | A100. Under an additive internal reaction test the scalar must include exchange energy. A kinetic gain survives. | Three-state proof, Lean, 384-state propagation |
 | [T98](clock-ratio.md) | A101. Two local readings of the same loaded clock give disjoint limiting distance bands and test the kinetic gain. | Asymptotics, propagation and rare-event costs |
+| [T99](frontier-walk.md) | A102. A reversible finite controller recruits archive cells. Bound a single prefix observation. | Path reduction, spectral argument, local checks, Lean bookkeeping |
+| [T100](self-model.md) | A103. A learned differential body response predicts every five-port modification. All intact tests still leave four choices. | Exact finite counts, Lean steering and channel results |
+| [T101](causal-pair.md) | A104. A common scalar history can mask a two-ibit difference in IIT 4.0 system integration at one grain. | Exact basis cuts, projectors and Lean subclaims |
+| [T102](edge-scan.md) | A105. Recover all 36 alternating path metrics with one ternary edge code. A fixed binary table yields at most 23 classes. | Lean recovery, finite search and tap control |
+| [T103](loaded-observer.md) | A106. A local field sees a change in turn energy but may miss a change in computational result. | Path intertwiner, analytic proof and finite propagation |
 | [Comparison](closed-light.md) | Closed Maxwell waves, topology and a proposed electromagnetic coupling. | Independent geometry and arithmetic checks |
 
 [R1p/R3p](../open-problems/Relational.md) · [P09d.18](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
