@@ -344,3 +344,13 @@ The partial traces, identification of a circle, quantum program, operator norm e
 [MovingExchange.lean](ObserverGravity/MovingExchange.lean) adds 13 statements. The key result **reaction** starts with equality of two explicit three-by-three matrix products and proves proportionality in every entry, including the exchange and conditional reaction. Integers represent common rescalings. Other statements verify reciprocal quadratic injectivity, rail counting and parity, conjugation of a real quadratic form, two-copy subtraction, a finite sum of squares, cancellation and positivity of the response coefficient, a wedge relation and the scalar distance-band separation. The clean Lean 4.19.0 build reports only propext, Quot.sound and, for distanceBands, Classical.choice among these results.
 
 The clock interpolation and contraction proof, spectral averaging, nested operator expansion, limits, numerical tolerances, preparation and physical interpretation remain external.
+
+### T99–103
+
+32 additional statements in Lean 4.19.0 with Std. Six have no axioms, 23 use propext only and three use propext with Quot.sound.
+
+* [SelfModel.lean](ObserverGravity/SelfModel.lean) checks the increment of the write index, saved-state injectivity and finite port arithmetic. **learned** identifies the matching command from two equality scans and one internal comparison scan, for any hidden nonzero body slope and every new context and displacement. **samePassive** and **singleWinner** give a family with identical intact pilots and mutually exclusive displaced solutions. **strictRefinement** and **followUp** check the extra channel.
+* [CausalPair.lean](ObserverGravity/CausalPair.lean) counts fair replacements through the three cuts, checks loss ties, the two-tap readout, the absence of a flagged fixed point, number preservation and odd pulse factors. **allPowers** is an abstract induction given an intertwiner.
+* [EdgeScan.lean](ObserverGravity/EdgeScan.lean) covers the six permutations, proves the 36 allowed two-channel words determine both permutations, counts 23 distinct first-channel words and checks one collision.
+
+The legal path induction, Bessel estimate, memory and prior bounds, 512-table maximum, IIT interpretation, energy spectra, construction of the field intertwiner and continuous propagation remain outside Lean. No theorem assigns subjective experience to a physical system.
