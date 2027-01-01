@@ -1,6 +1,6 @@
-# Relational foundations · R1p and R3p
+# Relational foundations · R1p, R3p and R6e
 
-**Program.** Can a quantum state and its accessible subalgebras support clocks and spatial transport without assumed spacetime? Start with finite tensor factors. Their identification, allowed comparisons and internal symmetry are substantial inputs. The target omits external geometry and time. Distinguish that target from the supplied generator in the R1b dynamics. Use [A41–57](../assumptions/). R1–R5 refer to this track, separate from the old R00–R04 baseline.
+**Program.** Can a quantum state and its accessible subalgebras support clocks and spatial transport without assumed spacetime? Start with finite tensor factors. Their identification, allowed comparisons and internal symmetry are substantial inputs. The target omits external geometry and time. Distinguish that target from the supplied generator in the R1b dynamics. Use [A41–57](../assumptions/). R1–R6 refer to this track, separate from the old R00–R04 baseline.
 
 ## R1a, R3a, R2a · Restricted resolutions
 
@@ -166,3 +166,13 @@ Keep the T79 sum setting, R2d.2, missing parity sectors and the arrow of time se
 1. **R1p.** Replace the exponential detector bath with local resonant memory levels and a finite escape chain. Specify ready energy, record and release. Bound false return, backflow and errors relative to the assumed law on an explicit window. Can a physical flag select the readout without an appointment? Distinguish one-shot records from access to coherent phases across trials.
 2. **R3p.** Test one versus two contacts with the T97 field and the same receiving device. Compare the two-slot count with measurements at rates where a joint success is frequent. Hold launch and detector parameters fixed across unknown weights. Exhibit a new indistinguishable pair or a lower bound on discrimination per launch for a bounded family.
 3. **Common stress test.** Include the energy of the detector and the new exchange in [P09d.18](P09.md). Try to pass every comparison with unequal kinetic and internal gains. Challenge the interpretation of an internal rail switch as motion with a secret local bit.
+
+## R6a–d · Restricted results · Can an observer expand the distinctions it can act on?
+
+A finite controller can [recruit a growing archive](../theorems/frontier-walk.md). The [five-port trial](../theorems/self-model.md) supplies a finite model class and a ruler. It learns the internal differential response needed to predict the effect of a new attachment. Active self calibration closes an exact four-way passive ambiguity. A table compiled from the same evidence passes. [Two registers](../theorems/causal-pair.md) can have different IIT 4.0 system integration at one tick with identical full-energy meter histories on basis inputs. [A six-site reader](../theorems/edge-scan.md) restores an order hidden by binary records. [A loaded turn](../theorems/loaded-observer.md) separates information access and energy response.
+
+## R6e · Active · When should the observer recalibrate?
+
+After one successful installation, change either a body slope or a world slope without an announcement. Let the head choose whether to spend a contact on a pilot, a differential self test or a new data bit. Compare equal total contact counts and equal initial battery. Construct pairs of histories that remain indistinguishable to passive readers but require different repairs. Test both noiseless and noisy comparators. Count missed discoveries and energy spent on calibration, control, blank registers and reading the archive. First test whether the two drift types are even identifiable up to the common choice of origin.
+
+Require the new response to control a subsequent probe. A replay and a compiled table with the same evidence are different controls. Measure integration only on a specified physical transition kernel with stated units and time scale. Include the selector and memory in a second candidate. Require any proposed gravitational signal to survive energy, stress and spatial-support matching. Keep finite internal capture in R1p/R3p and kinetic conversion in P09d.18 distinct.
