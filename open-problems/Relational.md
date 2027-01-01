@@ -1,4 +1,4 @@
-# Relational foundations · R1m and R3m
+# Relational foundations · R1n and R3n
 
 **Program.** Can a quantum state and its accessible subalgebras support clocks and spatial transport without assumed spacetime? Start with finite tensor factors. Their identification, allowed comparisons and internal symmetry are substantial inputs. The target omits external geometry and time. Distinguish that target from the supplied generator in the R1b dynamics. Use [A41–57](../assumptions/). R1–R5 refer to this track, separate from the old R00–R04 baseline.
 
@@ -131,10 +131,20 @@ Pair with [P09d.14](P09.md). The central issue is whether the same transformatio
 
 **Result.** [T84](../theorems/local-clock.md) implements the difference comparison by contact, with a finite shared phase and failed preparations. [T85](../theorems/record-transport.md) separates internal change from transport under sharp address symmetry and prices pooling. [T86](../theorems/exchange-loops.md) classifies bounded parallel uses at fixed occupations.
 
-## R1m/R3m · Active · Which comparisons can local observers actually perform?
+## R1m/R3m · Partial · Which comparisons can local observers actually perform?
 
 1. **Time.** In T84 start with a single common local source and launch two heads. Make them meet again without a timed pulse. Compare the resulting signed records with the incoming scattering calculation as launch distance increases. Bound failure by a finite time or let another outgoing record certify it. Include the unused continuum and phase resource. Keep the T79 sum setting open.
 2. **Space.** Restrict the T85 tests to states that this same source can prepare. Seek a phase twist invisible there but visible in a transported three-copy trial. Bound the translation error on the tested subspace without assuming a global operator-norm certificate. Check both orientations.
 3. **Joint test.** Implement the six-channel T86 loop with local switches. If recoil leaks which order was used, compute how much of the 1/4 ideal total variation survives. Demand a blank comparison whenever a phase is attributed to the moving system.
 
 Pair with [P09d.15](P09.md). Keep R2d.2 and the question of autonomous succession independent of delay discrimination.
+
+**Result.** [T88](../theorems/common-source.md) supplies a static source contact with two encoded alternatives and bounds one finite detector mode. [T89](../theorems/local-loop.md) bounds a restricted translation and reveals which charge correlations preserve contrast. The one-load seed cannot expose a parity twist. [T90](../theorems/storage-probe.md) transmits a static differential clock phase through the same readout with a supplied transfer.
+
+## R1n/R3n · Active · Can a physical reference test two orders of field changes?
+
+1. **R1n.** Replace the prescribed exposure or spectrometer in T90 by a finite clock with a resolvable level gap and a registered stop. Compare rotated and unrotated controls at the same bias. Include timing spread, preparation work, misses and a bound on finite observation time. Do not silently import the T88 traveling analyzer.
+2. **R3n.** At the four configurations of [P09d.16](P09.md) let the same reference take either route to the opposite corner. Keep the clock and recoil in both alternatives. Can a transported relative phase survive tracing the apparatus? Compare a controlled blank, nondegenerate counters and bounded leakage out of the selected levels. Check the reverse orientation.
+3. **Joint falsifier.** If a field-independent device phase mimics the whole effect, vary binding while holding the reference fixed. If edge saturation still permits a sector-dependent phase, identify which microscopic commutation or locality assumption excludes it.
+
+Keep R1m's unsupplied launch and detector, R3m's missing sector, the T79 sum setting and R2d.2 open.
