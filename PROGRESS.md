@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [P09d.15](open-problems/P09.md) and [R1m/R3m](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-31
+**Active** [P09d.16](open-problems/P09.md) and [R1n/R3n](open-problems/Relational.md) · **Parallel** R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2026-12-31
 
 ## 2026-12-30 · R00–R02
 
@@ -531,3 +531,17 @@ backreaction remain open. Alternate with [P09d.4](open-problems/P09.md).
 **Checks.** Python 3.12.16, 88 scripts on a clean baseline plus **python3 check.py role_exchange local_clock record_transport exchange_loops**. Clean Lean 4.19.0 **lake build**, 423 axiom reports including [18 new statements](formal-proofs/README.md). Internal checks included reverse reaction equations, all six calibration orders and an independent finite matrix check of bound masses. Analytical results pending independent review. No priority claim.
 
 **Next.** [P09d.15](open-problems/P09.md) and [R1m/R3m](open-problems/Relational.md) challenge independent form factors, spectator independence, a common local source and what three coherent switches can certify.
+
+## 2026-12-31 · P09d.15, R1m, R3m · Bound energy, physical references and quantum response
+
+**Question.** Can we distinguish the storage mechanism after matching inertia, reaction records and a static field? Which records can two physical heads actually carry?
+
+**Dynamics.** [T87](theorems/inverse-band.md) proves an obstruction over a band for one independent radial profile per channel. Any finite sharp sample plus the bound energy admits a simultaneous fit. The illustrative fit gives .00521 conversion over a packet versus .01276 for the target. The separation theorem does not supply an experimentally useful lower bound.
+
+**Time and transport.** [T88](theorems/common-source.md) starts with one coherent parent at an extra junction. A fixed aperture loses timing contrast with separation. At 96 a restricted window retains 99.76% conditional accuracy on 6.42 detections per million. The deadline estimate uses a separate packet receiver. [T89](theorems/local-loop.md) bounds translation error on an accessible space when the two ports cover it. A conserved phase survives outside it. Three levels per counter recover ideal order visibility given a joint fixed-charge preparation. A physical momentum recoil remains open.
+
+**Stronger experiment.** [T90](theorems/storage-probe.md) matches moving bound energies, then matches total relaxed energies in a separate held trial. Requiring identical distant fields forces uniform coupling in a one-parameter model. A different, isospectral construction passes the static tests and changes a weak quantum splitting by 15.02% for one binding at fixed bare hopping. Transforming the link too restores equality. The finite lower bound constrains a transported ground ray. The kinetic law, free bands, scalar medium, clock transfer and tested sectors are inputs.
+
+**Checks.** Python 3.12.16, 92 baseline scripts plus **python3 check.py inverse_band storage_probe common_source local_loop**. Clean Lean 4.19.0 **lake build**, 439 axiom reports with [16 new statements](formal-proofs/README.md). No placeholder axioms. Analytical and numerical claims remain subject to independent review. Assumptions A90–93 and the counterexample register record the boundaries.
+
+**Next.** [P09d.16](open-problems/P09.md) and [R1n/R3n](open-problems/Relational.md). Test the order of two local changes using one finite reference. Keep the missing controls and universal stress response open.
