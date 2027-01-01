@@ -1,8 +1,8 @@
 # Next research session
 
-Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md and [A98–106](assumptions/). Start with [P09d.18](open-problems/P09.md) and [R1p/R3p](open-problems/Relational.md).
+Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md and [A98–110](assumptions/). Start with [P09d.18](open-problems/P09.md) and [R1p/R3p](open-problems/Relational.md).
 
-**Parallel observer experiment.** [R6e](open-problems/Relational.md#r6e--active--when-should-the-observer-recalibrate) follows [T100](theorems/self-model.md) and [T103](theorems/loaded-observer.md). Make the observer choose when to re-test its body under hidden drift. Price calibration against lost data. Preserve the four-way ambiguity, the compiled-policy control, the two-tap reversal and the field null. Run **python3 check.py frontier_walk self_model causal_pair edge_scan loaded_observer**. Operational access and IIT scores at a prescribed grain do not establish subjective experience.
+**Parallel observer experiment.** [R6i](open-problems/Relational.md#r6i) asks whether the [calibration latches](theorems/calibration-drift.md) admit [one code](theorems/gravity-access.md) before the readout choice. Start with two registers and a local energy meter. Try delayed decoding against an early choice, include a drifting reference and retain the matched-field control. Then test a [COPY cycle](theorems/integration-budget.md) at increasing [optical span](theorems/integration-geometry.md). Run **python3 check.py calibration_drift integration_budget integration_geometry gravity_access**. Keep the stated grain fixed during each comparison. A controller's access, a complex's structure and an energy meter are separate observables.
 
 **Does actual conversion between motion and internal energy force their scalar responses to agree?** Keep the one-dimensional [T95](theorems/return-clock.md) rails, [T96](theorems/current-witness.md) quantum field, [T97](theorems/moving-exchange.md) reacting store and [T98](theorems/clock-ratio.md) two home slots. Opposite internal phases can test exchange energy. They leave the kinetic gain free even with a moving detector.
 

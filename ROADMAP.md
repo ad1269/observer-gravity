@@ -65,7 +65,11 @@ R1–R6 here are relational milestones. The older zero-padded R00–R04 entries 
 - [x] R6b [T100](theorems/self-model.md) Identify a physical response to self-modification from calibration. Exhibit the passive ambiguity and a held-out intervention.
 - [x] R6c [T101–102](theorems/edge-scan.md) Reconstruct six labeled contacts and separate accessible geometry, prescribed-grain integration and scalar sensing.
 - [x] R6d [T103](theorems/loaded-observer.md) Load an active turn with a two-spin field. Isolate a change of energy cost from a change of the inferred distinction.
-- [ ] R6e [Drift and recruitment](open-problems/Relational.md#r6e--active--when-should-the-observer-recalibrate) Distinguish a body change from a world change with paid, internally chosen tests. Keep R1p, R3p and P09d.18 open.
+- [x] R6e.1 [T104](theorems/calibration-drift.md) Optimize paid pilots, self tests and data under a specified hidden change. Test unknown onset and noisy references.
+- [x] R6f.1 [T105](theorems/integration-budget.md) Separate system and structure scores. Test a fixed norm and a local COPY cycle.
+- [x] R6g.1 [T106](theorems/integration-geometry.md) Infer necessary causal cut, range and dimension constraints at a fixed grain.
+- [x] R6h.1 [T107](theorems/gravity-access.md) Combine a common intervention code with a conditional entropy cap and spatial reach. Retain the branch entropy deficit.
+- [ ] R6i [Physical interventions](open-problems/Relational.md#r6i) Load the calibration latches into the same region as their decoder. Test common access, energy and causal range together. Keep R1p, R3p and P09d.18 open.
 - [x] R4a Bound [dimension inference](theorems/record-dimension.md) from finite transcripts at fixed contact degree. Distinguish deterministic and independently seeded backgrounds.
 - [x] R4b Test a [conditional dimension filter](theorems/wave-vacuum.md) for Gaussian records with two supplied dispersions. The full wave model fails the energy test.
 - [ ] R4 Recover locality and dimension without a preassigned chart.

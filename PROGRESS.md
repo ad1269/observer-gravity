@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [P09d.18](open-problems/P09.md) and [R1p/R3p](open-problems/Relational.md) · **Parallel** [R6e](open-problems/Relational.md#r6e--active--when-should-the-observer-recalibrate), R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2027-01-01
+**Active** [P09d.18](open-problems/P09.md) and [R1p/R3p](open-problems/Relational.md) · **Parallel** [R6i](open-problems/Relational.md#r6i), R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2027-01-01
 
 ## 2026-12-30 · R00–R02
 
@@ -580,4 +580,14 @@ backreaction remain open. Alternate with [P09d.4](open-problems/P09.md).
 
 **Checks.** Clean baseline at [6e6eefe](https://github.com/ad1269/observer-gravity/commit/6e6eefe33a332f7fc034475ce8ba76cc2a5bd35b) passed 104 Python scripts. Run **python3 check.py frontier_walk self_model causal_pair edge_scan loaded_observer**. Full **python3 check.py** completed 109 scripts. Clean Lean 4.19.0 **lake build** passed with 500 axiom reports including [32 new statements](formal-proofs/README.md). The propagation argument, the binary maximum and the physical interpretation remain outside Lean.
 
-**Next.** [R6e](open-problems/Relational.md#r6e--active--when-should-the-observer-recalibrate) makes calibration a choice under hidden drift with a finite budget. Test an internal trigger separately from external inspection.
+**Next.** [R6e](open-problems/Relational.md#r6e--restricted-result--when-should-the-observer-recalibrate) makes calibration a choice under hidden drift with a finite budget. Test an internal trigger separately from external inspection.
+
+## 2027-01-01 · R6e.1–R6h.1 · Calibration, integration and geometry
+
+**Starting point.** [T101](theorems/causal-pair.md) and [T103](theorems/loaded-observer.md) let a scalar field miss a change in internal processing. We tested a paid response to drift, then looked for geometric restrictions that survive without assigning an extra gravitational charge to experience. [A107–110](assumptions/) separate the new assumptions.
+
+**Results.** [T104](theorems/calibration-drift.md) obtains 10.5 expected correct second-bit routes from twelve clean contacts. Routine reads carry evidence, and noisy self tests can cease to help. [T105](theorems/integration-budget.md) saturates a known binary system ceiling with a reversible gate at fixed norm. A uniform COPY cycle has a growing structure at fixed system integration. [T106](theorems/integration-geometry.md) bounds the system score through every directed spatial cut. A small separator limits that score even with arbitrarily many units. [T107](theorems/gravity-access.md) gives a conditional lower bound on light-sheet area loss from a common readable intervention code and a branch entropy floor. With six units allowed and four optical steps required, the system ceiling drops from 30 to six ibits.
+
+**Verification.** From [d362aea](https://github.com/ad1269/observer-gravity/commit/d362aea81f72868bda2102d7b8ff54cf090b8a9b), **python3 check.py** completed 113 scripts. The extended **python3 check.py gravity_access** also passed 87,157 endpoint checks. Clean Lean 4.19.0 **lake build** passed with 535 axiom reports including [35 new statements](formal-proofs/README.md). The full IIT reductions, random access argument, optical geometry and gravitational inputs remain outside Lean. No priority or empirical claim is made.
+
+**Next.** [R6i](open-problems/Relational.md#r6i) tests whether the two calibration latches admit delayed decoding on a single paid receiver. Preserve P09d.18, R1p and R3p.
