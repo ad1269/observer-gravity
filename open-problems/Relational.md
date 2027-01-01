@@ -1,4 +1,4 @@
-# Relational foundations · R1n and R3n
+# Relational foundations · R1o and R3o
 
 **Program.** Can a quantum state and its accessible subalgebras support clocks and spatial transport without assumed spacetime? Start with finite tensor factors. Their identification, allowed comparisons and internal symmetry are substantial inputs. The target omits external geometry and time. Distinguish that target from the supplied generator in the R1b dynamics. Use [A41–57](../assumptions/). R1–R5 refer to this track, separate from the old R00–R04 baseline.
 
@@ -141,10 +141,20 @@ Pair with [P09d.15](P09.md). Keep R2d.2 and the question of autonomous successio
 
 **Result.** [T88](../theorems/common-source.md) supplies a static source contact with two encoded alternatives and bounds one finite detector mode. [T89](../theorems/local-loop.md) bounds a restricted translation and reveals which charge correlations preserve contrast. The one-load seed cannot expose a parity twist. [T90](../theorems/storage-probe.md) transmits a static differential clock phase through the same readout with a supplied transfer.
 
-## R1n/R3n · Active · Can a physical reference test two orders of field changes?
+## R1n/R3n · Partial · Can a physical reference test two orders of field changes?
 
 1. **R1n.** Replace the prescribed exposure or spectrometer in T90 by a finite clock with a resolvable level gap and a registered stop. Compare rotated and unrotated controls at the same bias. Include timing spread, preparation work, misses and a bound on finite observation time. Do not silently import the T88 traveling analyzer.
 2. **R3n.** At the four configurations of [P09d.16](P09.md) let the same reference take either route to the opposite corner. Keep the clock and recoil in both alternatives. Can a transported relative phase survive tracing the apparatus? Compare a controlled blank, nondegenerate counters and bounded leakage out of the selected levels. Check the reverse orientation.
 3. **Joint falsifier.** If a field-independent device phase mimics the whole effect, vary binding while holding the reference fixed. If edge saturation still permits a sector-dependent phase, identify which microscopic commutation or locality assumption excludes it.
 
 Keep R1m's unsupplied launch and detector, R3m's missing sector, the T79 sum setting and R2d.2 open.
+
+**Result.** [T91](../theorems/relational-faces.md) reconstructs a contact graph and cyclic pointer order from one stationary state with a specified observable algebra. [T92](../theorems/order-meter.md) implements a stop and distinguishes projection phases from microscopic phases. Relative rates remain unidentified even under a fixed trace budget. [T93](../theorems/hidden-stress.md) reads a distant response on the same marks. The nonzero-coupling active detector uses a spectral idealization.
+
+## R1o/R3o · Active · Can the same physical reference establish succession and distance?
+
+1. **R1o.** Use the T92 ready, middle and finished records. Determine what additional energy or transition correlations fix the relative weights of two updates. Test first with the same ready energy as well as the same stationary data. Require a local record of the elapsed comparison cost. A prescribed interval in a matrix exponential is only a control.
+2. **R3o.** Give the reference a single excitation to carry across the contacts inferred in T91. Remove arbitrary pair access from the operational trial. Compare hop distance with return readings under a local change of load and under a permutation of internal energy storage. Try a branching graph with the same measurement rule.
+3. **Joint falsifier.** If all readings are reproduced by independent rotors with an externally programmed route, identify an internal comparison which excludes that explanation. Allow a swap between the reference and observed body in [P09d.17](P09.md). Check when the comparison apparatus itself reveals the hidden energy or produces the apparent delay.
+
+Keep the T79 sum setting, R2d.2, missing parity sectors and the arrow of time separate.
