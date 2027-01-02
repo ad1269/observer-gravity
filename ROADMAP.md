@@ -10,6 +10,9 @@ The first-person premise is that experience occurs. Memory, action, trustworthy 
 - [x] U2 [T109](theorems/path-calibration.md) Derive the sharp receiver threshold for a common write under bounded drift in any nontrivial group.
 - [ ] U3 [Which interventions can I trust?](open-problems/Inside.md#u3--which-interventions-can-i-trust) Replace independent contacts with a shared faulty link. Pay for a new experiment selected from the evidence. Preserve the matched-history obstruction.
 - [ ] U4 Connect the learning code to [R6i](open-problems/Relational.md#r6i) in one autonomous model. Compare the controller to an equally readable passive archive before drawing gravitational conclusions.
+- [x] U5 [T110–T113](theorems/law-discovery.md) Separate learning each cause, discovering the whole rule and knowing when to stop. Preserve a working gate in both diagonal counterexamples. Test necessity of proposed physical features.
+- [x] U6a [T113](theorems/law-discovery.md#u6a--hide-the-connection-to-the-world) Hide the gate address. Determine when one internal measurement is necessary and sufficient.
+- [ ] U6b [Which part of the instrument is mine?](open-problems/Inside.md#u6--which-part-of-the-instrument-is-mine) Force the observer to choose and implement a discriminating intervention. Compare an autonomous implementation with a staged circuit.
 
 ## M0 · Baseline
 

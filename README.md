@@ -8,6 +8,8 @@ Start with the one thing I can be sure of. *I exist. I’m experiencing somethin
 
 The first experiment lets the observer be wrong twice. It tests its own bias, then tests a prediction about a source. Break the instrument's self-test and it can predict every reading perfectly while misunderstanding both. A different experiment asks whether a change made by one observer reaches another. Two isolated copies of the same scene can pass a comparison of records. With a fresh private choice among three equally likely changes, an isolated copy succeeds only one time in three.
 
+**Can it discover the law that runs it?** On a [binary line](theorems/law-discovery.md), an observer tests the same unknown rule that powers its logic. It can eventually learn whether any particular site can affect a reading. Even with adaptive experiments, it cannot always settle whether the list of such sites ends. If a finite range exists, the observer can learn the full response without knowing that range in advance. It may never know when to stop.
+
 We start with a controller on a one-dimensional line and ask which assumptions it needs to succeed. Whether it experiences anything is outside the test. The longer question is whether the possibility of observers ever forces properties of space, time or gravity. In particular, why must a local change in energy affect gravitational initial data?
 
 **Status** · Finite examples and conditional arguments. A derivation of general relativity from quantum information remains open. No claim of priority. AI-assisted research, pending independent review.
