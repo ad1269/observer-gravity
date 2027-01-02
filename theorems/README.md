@@ -1,6 +1,6 @@
 # Results ledger
 
-The register [A01–A112](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
+The register [A01–A116](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
 
 ## T01 · Energy ambiguity (finite, A01–02)
 
@@ -218,6 +218,10 @@ The observer operations and the propagation medium have separate constructions.
 | [T107](gravity-access.md) | A110. A common intervention code and a light-sheet entropy bound constrain scores, area loss and span. | External entropy inputs, analytic reduction, Lean integer comparisons |
 | [T108](three-readings.md) | A111. A finite history admits replay. A self-test separates body and source. Broken calibration can preserve prediction and write detection. | Lean protocol and trit identities, finite controls, external counting |
 | [T109](path-calibration.md) | A112. A line identifies a common write and locates drift in separate tasks exactly when n > 2t. | Lean equivalence and both directions for all nontrivial groups, permutation checks |
+| [T110](law-discovery.md) | A113. A fixed law preserving the gate defeats each adaptive full-law learner. Finite-support convergence can coexist with no finite stopping certificate. | Lean diagonal, replay and finite-support proofs |
+| [T111](law-discovery.md) | A114. Growing search selects the earliest correct total predictor or escapes every fixed prefix. | Lean finite search, limit and missing law |
+| [T112](law-discovery.md) | A115. Learning survives reversible extension and reordered evidence. A closed finite reversible orbit cannot permanently repair an initial readout error. | Lean recurrence, bijection, retention and prefix equivalence |
+| [T113](law-discovery.md) | A116. Individual influences are learnable. Finite locality is undecidable in the limit across all tables. Unknown finite width suffices for recovery. One internal tap resolves the working gate ambiguity. | Lean intervention, locality, circuit and impossibility results. Exact staged tests |
 | [Comparison](closed-light.md) | Closed Maxwell waves, topology and a proposed electromagnetic coupling. | Independent geometry and arithmetic checks |
 
 [R1p/R3p](../open-problems/Relational.md) · [P09d.18](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).
