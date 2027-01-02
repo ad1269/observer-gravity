@@ -1,6 +1,6 @@
 # Results ledger
 
-The register [A01–A110](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
+The register [A01–A112](../assumptions/) records inputs. Only the statements listed in [Lean](../formal-proofs/) have been kernel checked. The remaining entries are arguments for review.
 
 ## T01 · Energy ambiguity (finite, A01–02)
 
@@ -216,6 +216,8 @@ The observer operations and the propagation medium have separate constructions.
 | [T105](integration-budget.md) | A108. Fixed norm allows unbounded integration. A directed COPY cycle has system score two and growing structure. | Permutations, partition proof, exact checks and Lean reductions |
 | [T106](integration-geometry.md) | A109. Conditional geometric bounds from causal cuts, optical range and weak influences. | Likelihood argument, Lean graph and line steps, finite controls |
 | [T107](gravity-access.md) | A110. A common intervention code and a light-sheet entropy bound constrain scores, area loss and span. | External entropy inputs, analytic reduction, Lean integer comparisons |
+| [T108](three-readings.md) | A111. A finite history admits replay. A self-test separates body and source. Broken calibration can preserve prediction and write detection. | Lean protocol and trit identities, finite controls, external counting |
+| [T109](path-calibration.md) | A112. A line identifies a common write and locates drift in separate tasks exactly when n > 2t. | Lean equivalence and both directions for all nontrivial groups, permutation checks |
 | [Comparison](closed-light.md) | Closed Maxwell waves, topology and a proposed electromagnetic coupling. | Independent geometry and arithmetic checks |
 
 [R1p/R3p](../open-problems/Relational.md) · [P09d.18](../open-problems/P09.md) · [Review through R2a](../open-problems/Relational-review.md).

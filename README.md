@@ -1,12 +1,20 @@
 # Observer Gravity
 
-Can the consistency of physical records, clocks and energy exchange force a dynamical spacetime?
+**What is the simplest universe in which an observer can discover, test and correct its understanding of the universe and itself?**
 
-An open research program on quantum information and gravity. The immediate problem is to explain why a local change in energy must affect gravitational initial data. A quantum model can have reversible records, conserved energy and changing information geometry while failing this test.
+Start with the one thing I can be sure of. *I exist. I’m experiencing something.* What I am, what produces the experience and what I share with anyone else are open questions. If I turn an instrument and the sky seems to move, how can I tell whether the sky moved, the instrument moved, or my picture of either was wrong?
+
+[Start from inside](open-problems/Inside.md) · [Try the 1D experiment](theorems/three-readings.md) · [When a third receiver helps](theorems/path-calibration.md)
+
+The first experiment lets the observer be wrong twice. It tests its own bias, then tests a prediction about a source. Break the instrument's self-test and it can predict every reading perfectly while misunderstanding both. A different experiment asks whether a change made by one observer reaches another. Two isolated copies of the same scene can pass a comparison of records. With a fresh private choice among three equally likely changes, an isolated copy succeeds only one time in three.
+
+We start with a controller on a one-dimensional line and ask which assumptions it needs to succeed. Whether it experiences anything is outside the test. The longer question is whether the possibility of observers ever forces properties of space, time or gravity. In particular, why must a local change in energy affect gravitational initial data?
 
 **Status** · Finite examples and conditional arguments. A derivation of general relativity from quantum information remains open. No claim of priority. AI-assisted research, pending independent review.
 
 [Roadmap](ROADMAP.md) · [Progress](PROGRESS.md) · [P02](open-problems/P02.md) · [O01](open-problems/O01.md) · [Results](theorems/README.md) · [Session prompt](NEXT.md)
+
+## Earlier experiments and open questions
 
 **Does an integrated observer constrain its geometry?** With [paid diagnostics](theorems/calibration-drift.md) the observer sometimes benefits from checking itself before reading a new bit. A [reversible gate](theorems/integration-budget.md) reaches the maximum binary system score at fixed energy norm. A one-dimensional COPY cycle keeps that score at two while its structure grows. [Causal reach](theorems/integration-geometry.md) limits the system score across every spatial cut. If the intervention states are also readable from one common bounded region, an [entropy budget](theorems/gravity-access.md) gives conditional bounds in both directions. The common encoding and gravitational assumptions still need a microscopic realization.
 
@@ -160,22 +168,16 @@ tests two simultaneous couplings.
 
 ## Objectives
 
-1. **Restricted derivation.** Identify independently motivated operational assumptions that force Einstein dynamics in a specified continuum class. Separate inherited hypotheses from derived conclusions.
-2. **Microscopic construction.** Exhibit a quantum model with a controlled 3+1 dimensional limit, interacting matter, universal coupling, propagating helicity ±2 modes and a stable low-energy sector. Account for finite clocks and detectors.
-3. **Selection.** Determine which features of the observed dimension, symmetries, couplings and initial conditions are necessary, which vary between models and which are changes of description.
+1. **Learning from inside.** Find the least resources needed for self-correction under explicit tests. Separate a successful forecast from a successful explanation. Test shared causal influence and the cost of obtaining independent evidence.
+2. **Restricted derivation.** Identify independently motivated operational assumptions that force Einstein dynamics in a specified continuum class. Separate inherited hypotheses from derived conclusions.
+3. **Microscopic construction.** Exhibit a quantum model with a controlled 3+1 dimensional limit, interacting matter, universal coupling, propagating helicity ±2 modes and a stable low-energy sector. Account for finite clocks and detectors.
+4. **Selection.** Determine which features of the observed dimension, symmetries, couplings and initial conditions are necessary, which vary between models and which are changes of description.
 
 ## Research strategy
 
-Work backward from the gravitational constraints and null-boundary charges. Independently build forward from quantum systems, composable processes, recoverable records and finite reference frames. Compare the action of operators on a common set of probes, including their products, commutators and response to changing the apparatus.
+Start in one dimension. Give an observer a record, a possible mistake and a way to act. Ask what else could have produced the very same record. Change one thing the observer can control, commit to a forecast and check it using fresh evidence. Compare how much information was supplied in the laws, in the initial state and in the apparatus.
 
-Search across models by removing one assumption at a time. A counterexample narrows the search. A finite simulation motivates a continuum argument. Only a controlled limit can establish emergence. Seek universality across microscopic implementations before attempting uniqueness.
-
-| Track | Initial effort | Discriminating test |
-|---|---:|---|
-| Physical extensions and arithmetic tensor geometry | 30% | Which local records extend to all constructible intermediate observers? |
-| Operator algebras and holography | 30% | Can the boundary implement relative boosts and distinguish hidden energy? |
-| Microscopic quantum models | 25% | Can matter move while the physical code remains invariant? |
-| Constraint classification | 15% | Which deformation brackets and trace coefficients follow independently? |
+For each proposed law of nature, try to construct a simpler world where the observer succeeds without it. The gravity work also proceeds backward from gravitational constraints and boundary charges to identify the specific microscopic condition that would need to be forced. A finite example can expose a missing premise. A continuum claim needs a controlled limit.
 
 ## Repository map
 
@@ -202,6 +204,7 @@ Use Python 3.11 or 3.12 in a fresh virtual environment. Full runs include dense 
 python -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
+python check.py three_readings path_calibration
 python check.py correspondence overlap_gravity
 python check.py patch_energy weak_port
 python check.py ising_echo orbit_channel phase_action
