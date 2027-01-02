@@ -1,6 +1,10 @@
 # Next research session
 
-Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md and [A98–110](assumptions/). Start with [P09d.18](open-problems/P09.md) and [R1p/R3p](open-problems/Relational.md).
+Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md and [A98–112](assumptions/). Start with [U3](open-problems/Inside.md#u3--which-interventions-can-i-trust).
+
+**What is the simplest universe in which an observer can discover, test and correct its understanding of the universe and itself?** First separate what is experienced from what can be inferred. The [stuck switch](theorems/three-readings.md) predicts every accessible reading while misattributing its cause. The [majority theorem](theorems/path-calibration.md) counts changed receivers. One damaged link can affect several. Try three receivers and a common two-receiver fault. Hold the write secret, test one intervention chosen after a discrepancy and include its cost. Keep a matched replay, an isolated copy and a responsive emulator. Run **python3 check.py three_readings path_calibration** and inspect the Lean axiom reports.
+
+Keep [P09d.18](open-problems/P09.md) and [R1p/R3p](open-problems/Relational.md) active.
 
 **Parallel observer experiment.** [R6i](open-problems/Relational.md#r6i) asks whether the [calibration latches](theorems/calibration-drift.md) admit [one code](theorems/gravity-access.md) before the readout choice. Start with two registers and a local energy meter. Try delayed decoding against an early choice, include a drifting reference and retain the matched-field control. Then test a [COPY cycle](theorems/integration-budget.md) at increasing [optical span](theorems/integration-geometry.md). Run **python3 check.py calibration_drift integration_budget integration_geometry gravity_access**. Keep the stated grain fixed during each comparison. A controller's access, a complex's structure and an energy meter are separate observables.
 

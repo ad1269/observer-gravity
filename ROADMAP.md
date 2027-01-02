@@ -1,6 +1,15 @@
 # Roadmap
 
-Checkboxes refer to the stated evidence only. Begin with [P09d.18](open-problems/P09.md) and [R1p/R3p](open-problems/Relational.md). Retain R2d.2 and the loaded-propagation problem in P09d.4. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
+Checkboxes refer to the stated evidence only. Begin [inside the observer](open-problems/Inside.md). Continue [P09d.18](open-problems/P09.md) and [R1p/R3p](open-problems/Relational.md) alongside it. Retain R2d.2 and the loaded-propagation problem in P09d.4. Keep [P02b](open-problems/P02.md) and [O02c](open-problems/O02.md) in parallel.
+
+## What is the simplest universe in which an observer can discover, test and correct its understanding of the universe and itself?
+
+The first-person premise is that experience occurs. Memory, action, trustworthy interventions and a shared world are separate questions. The U entries record experiments, with no proposed ranking of consciousness.
+
+- [x] U1 [T108](theorems/three-readings.md) Separate replay from response. Learn a source table and instrument bias on a line. Test the broken switch and a private change visible to another observer.
+- [x] U2 [T109](theorems/path-calibration.md) Derive the sharp receiver threshold for a common write under bounded drift in any nontrivial group.
+- [ ] U3 [Which interventions can I trust?](open-problems/Inside.md#u3--which-interventions-can-i-trust) Replace independent contacts with a shared faulty link. Pay for a new experiment selected from the evidence. Preserve the matched-history obstruction.
+- [ ] U4 Connect the learning code to [R6i](open-problems/Relational.md#r6i) in one autonomous model. Compare the controller to an equally readable passive archive before drawing gravitational conclusions.
 
 ## M0 · Baseline
 

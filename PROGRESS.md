@@ -1,6 +1,6 @@
 # Progress
 
-**Active** [P09d.18](open-problems/P09.md) and [R1p/R3p](open-problems/Relational.md) · **Parallel** [R6i](open-problems/Relational.md#r6i), R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2027-01-01
+**Active** [U3](open-problems/Inside.md#u3--which-interventions-can-i-trust), [P09d.18](open-problems/P09.md) and [R1p/R3p](open-problems/Relational.md) · **Parallel** [R6i](open-problems/Relational.md#r6i), R2d.2, [P09d.4](open-problems/P09.md), P04b, [O02c](open-problems/O02.md), [P02b](open-problems/P02.md) and R04 · **Last baseline** 2027-01-02
 
 ## 2026-12-30 · R00–R02
 
@@ -591,3 +591,15 @@ backreaction remain open. Alternate with [P09d.4](open-problems/P09.md).
 **Verification.** From [d362aea](https://github.com/ad1269/observer-gravity/commit/d362aea81f72868bda2102d7b8ff54cf090b8a9b), **python3 check.py** completed 113 scripts. The extended **python3 check.py gravity_access** also passed 87,157 endpoint checks. Clean Lean 4.19.0 **lake build** passed with 535 axiom reports including [35 new statements](formal-proofs/README.md). The full IIT reductions, random access argument, optical geometry and gravitational inputs remain outside Lean. No priority or empirical claim is made.
 
 **Next.** [R6i](open-problems/Relational.md#r6i) tests whether the two calibration latches admit delayed decoding on a single paid receiver. Preserve P09d.18, R1p and R3p.
+
+## 2027-01-02 · U1–U2 · What can an observer learn from inside?
+
+**Decision.** Begin with experience as the motivation. Ask for the [simplest universe](open-problems/Inside.md) permitting discovery, testing and correction of a model of the world and the instrument itself. Make access to records, actions and other observers explicit. Preserve the gravity and clock problems.
+
+**Results.** [T108](theorems/three-readings.md) distinguishes a finite replay from a private intervention. Four three-port shots identify 81 possible rigs under [A111](assumptions/). A stuck switch gives perfect forecasts with wrong explanations on 54 rigs. At one fixed setting two shots still reveal a shared change despite unknown stable bias. A change of bias can imitate that same event. [T109](theorems/path-calibration.md) proves the exact threshold n > 2t for reading a common change or identifying at most t local drifts from faithful neighbor comparisons under A112. The threshold holds for any nontrivial group.
+
+**Scope.** The supplied observer tests a rule within a small family. The tests do not detect subjective experience, force a particular symmetry group, or derive dynamical geometry. See [Lean scope](formal-proofs/README.md) for the boundary between checked statements and the external counting and implementation arguments.
+
+**Verification.** Based on 4b5a435. Lean 4.19.0 clean Lake build passed with 561 axiom reports, including 26 new reports. Only standard Lean axioms appeared. The full `python3 check.py` run completed all 115 scripts. Both new integer checks also passed independently.
+
+**Next.** [U3](open-problems/Inside.md#u3--which-interventions-can-i-trust) tests a failure shared by several receivers. Compare a persistent fault with one that moves between an active calibration and a private intervention. Keep R6i, R1p/R3p and P09d.18 open.
