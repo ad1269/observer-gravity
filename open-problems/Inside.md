@@ -16,7 +16,7 @@ Each sentence introduces a premise. Memory lets me compare. A repeatable setting
 
 Compare models on the same task. Hold fixed the allowed hidden states, questions, interventions, success criterion and access to side information. Report the local update rule and preparation as well as the number of sites. Count internal state alphabets, initialized correlations, memory, clock, communication, resets and, where defined, energy. If one construction needs fewer sites but a larger preloaded table, report both costs. Use a fixed description language before comparing program lengths. A hardwired answer stored in the initial state must be counted.
 
-The current line is a finite counterexample to needing dynamical geometry for this **limited** learning task. Its observer is supplied, and the controller already knows which experiments to try. A simpler universe could concentrate all of this in one large state machine if channels and internal memory were free. A meaningful minimum is relative to a specified interface. The stronger target is a local autonomous system that can find a useful test when the initial family of explanations fails.
+The first line experiment is a finite counterexample to needing dynamical geometry for this **limited** learning task. Its observer is supplied, and the controller already knows which experiments to try. A simpler universe could concentrate all of this in one large state machine if channels and internal memory were free. A meaningful minimum is relative to a specified interface. The stronger target is a local autonomous system that can find a useful test when the initial family of explanations fails.
 
 ## What can many measurements tell us about experience?
 
@@ -43,3 +43,21 @@ For four trits and zero deficit this would require $\Delta A\ge16\ln(3)\ell_P^2$
 3. Replace the schedule with a finite moving head as in [T99](../theorems/frontier-walk.md). Require the observer to choose its next test based on a discrepancy and commit to a previously unobserved consequence. Compare a fixed lookup controller of equal description length. For [R6i](Relational.md#r6i), hide the question until the common code is deposited and include hardware outside the code in the budget.
 
 Keep the [clock and distance](Relational.md), [energy exchange](P09.md) and [gravity](../ROADMAP.md) questions open. A derivation of Einstein dynamics would require excluding alternative dynamics that support the same observations.
+
+## U5 · What if I start with the wrong theory?
+
+In [T110–T113](../theorems/law-discovery.md), each finite intervention eventually gets the right answer. Every actual single-site influence has a finite witness. Yet no deterministic point-query procedure can always stabilize even on the yes/no question of whether a finite range exists. The target is fixed throughout and can leave the observer's own logic untouched.
+
+If the range is finite, the rule is learnable without its range or form being specified. The learner still chooses a way to extrapolate. If instead the observer grows a library of theories, the first exact theory wins eventually when one exists. Ranking a list by simplicity cannot guarantee that it contains the answer.
+
+## U6 · Which part of the instrument is mine?
+
+**U6a.** Hide which block of the world table feeds the raw gate. [T113](../theorems/law-discovery.md#u6a--hide-the-connection-to-the-world) shows that if the finished circuit computes NAND, its raw gate is either NAND or NOR. No external reading can separate those two possibilities when the world contains both. One mixed-input tap suffices. Even then, a swapped pair of symmetric pins or two duplicate blocks can remain indistinguishable.
+
+**U6b.** This result defeats one proposed necessity. A single probe fixed before any experiment is already sufficient in the working case. When would the device actually have to choose a test based on what it saw?
+
+1. Try two observable fault patterns, each leaving two possible internal mechanisms. Force the two pairs to disagree at disjoint sets of accessible settings. Require identical budgets and compare all fixed one-probe policies. Require the test to predict a previously unseen compound response.
+2. Make the observer route a raw bit back to its memory and implement the selection from its own surviving operations. Pay for the switch and selector. Check whether a fixed compound probe with the same resources can defeat the proposed advantage.
+3. Remove the staged schedule. Put the query generator, memory, clock, feedback and logic on a single autonomous line with specified local dynamics. Count prepared cells, blank space, head moves, state alphabet and resets. Compare the same budget with a passive archive. Keep the shared-fault control from U3.
+
+The target is a test that becomes possible only through an action selected by the learner. Require a matched failure without it. No inference about experience follows from passing this test.
