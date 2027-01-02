@@ -1,6 +1,10 @@
 # Next research session
 
-Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md and [A98–112](assumptions/). Start with [U3](open-problems/Inside.md#u3--which-interventions-can-i-trust).
+Read AGENTS.md, README.md, ROADMAP.md, PROGRESS.md and [A98–116](assumptions/). Start with [U6b](open-problems/Inside.md#u6--which-part-of-the-instrument-is-mine).
+
+**When is choosing the experiment essential?** [T113](theorems/law-discovery.md) hides the gate address. One fixed mixed-input tap already resolves the two working possibilities. Find the smallest line device with two possible visible syndromes that need different taps. Require one adaptive read to succeed where every one-tap policy fixed before the syndrome fails. Count the selector, its input records and the physical test action. Match the information, time and memory available to the control. Preserve the unrestricted T110 limit. Run **python3 check.py law_discovery** and **cd formal-proofs && lake build**.
+
+Keep [U3](open-problems/Inside.md#u3--which-interventions-can-i-trust) active.
 
 **What is the simplest universe in which an observer can discover, test and correct its understanding of the universe and itself?** First separate what is experienced from what can be inferred. The [stuck switch](theorems/three-readings.md) predicts every accessible reading while misattributing its cause. The [majority theorem](theorems/path-calibration.md) counts changed receivers. One damaged link can affect several. Try three receivers and a common two-receiver fault. Hold the write secret, test one intervention chosen after a discrepancy and include its cost. Keep a matched replay, an isolated copy and a responsive emulator. Run **python3 check.py three_readings path_calibration** and inspect the Lean axiom reports.
 

@@ -603,3 +603,17 @@ backreaction remain open. Alternate with [P09d.4](open-problems/P09.md).
 **Verification.** Based on 4b5a435. Lean 4.19.0 clean Lake build passed with 561 axiom reports, including 26 new reports. Only standard Lean axioms appeared. The full `python3 check.py` run completed all 115 scripts. Both new integer checks also passed independently.
 
 **Next.** [U3](open-problems/Inside.md#u3--which-interventions-can-i-trust) tests a failure shared by several receivers. Compare a persistent fault with one that moves between an active calibration and a private intervention. Keep R6i, R1p/R3p and P09d.18 open.
+
+## 2027-01-02 · U5–U6a · Discovering the rule that runs the observer
+
+**Decision.** Separate eventual correctness for each intervention, eventual simultaneous correctness for the full response law, and a sound announcement of completion. Leave the experimental interface explicit. See [T110–T113](theorems/law-discovery.md) and [A113–116](assumptions/).
+
+**Results.** A single learner discovers every fixed site's influence in the limit with no range bound. When a finite range exists, exhaustive patch experiments eventually recover the whole response. No finite record certifies that result across unbounded widths. Even classifying whether a finite width exists defeats every proposed deterministic adaptive point-query judge on some static law with unchanged hardware. A ranked program search can settle on the first correct program if present. Reversible learning with a growing archive survives. Permanent correction from error fails on a closed finite reversible orbit.
+
+**Self-test.** The same unknown operation powers the correction circuit and answers world probes. A hidden exception at address 64 defeats an apparently stable two-site fit. In the hidden-port control, two raw gates give identical finished outputs even with the entire external table available. One mixed-input internal reading suffices to separate them. Duplicate addresses remain ambiguous. A fixed intervention wins this test. The case for adaptive experiment selection remains open.
+
+**Scope.** Classical one-dimensional staged experiments suffice for these tasks. Order of arrival, physical duration, logical erasure, higher dimension and gravitational response have different removal tests. The proofs retain prepared inputs and reliable memory. No inference about subjective experience, autonomous construction or physical entropy follows.
+
+**Verification.** Based on 4ae1e42. Clean Lean 4.19.0 Lake build passed with 611 axiom reports, 50 new, all standard. The full `python3 check.py` run passed 116 scripts. After adding the hidden-port control the final `python3 check.py law_discovery` passed separately, including all 17 hidden placements. The [Lean register](formal-proofs/README.md) separates kernel-checked results from physical interpretations.
+
+**Next.** [U6b](open-problems/Inside.md#u6--which-part-of-the-instrument-is-mine) asks when one chosen test can beat every fixed test of the same cost. Keep U3, U4, R6i, R1p/R3p and P09d.18 open.

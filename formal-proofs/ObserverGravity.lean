@@ -1,3 +1,8 @@
+import ObserverGravity.DiscoveryLimit
+import ObserverGravity.RankedLaws
+import ObserverGravity.LearningArrow
+import ObserverGravity.LocalDiscovery
+import ObserverGravity.LocalityTest
 import ObserverGravity.InsideView
 import ObserverGravity.ThreeReadings
 import ObserverGravity.PathCalibration
